@@ -1,0 +1,23 @@
+# Website branding assets
+
+The user-supplied `src/assets/brand/campush-original.png` is the brand source. `public/logo.png` and `public/favicon.png` are resized PNG copies preserving alpha; `public/icon.svg` embeds the same artwork for legacy icon URLs. No solid background was added to the logo.
+
+`public/hero.webp` is the edited transparent hero created with the built-in imagegen tool. The image is shown without CSS mirroring so the hoodie emblem keeps the supplied logo's direction. The same asset is used in the hero and profile preview. `public/share.jpg` is a social-card layout derived from the edited hero and supplied logo.
+
+Local SVG flags in `public/flags/` were downloaded from FlagCDN (`https://flagcdn.com/{gb,kz,ru,am,by,kg}.svg`). They require no third-party requests at runtime. Flags identify the country associated with each available language; English uses the United Kingdom flag.
+
+Hoodie edit inputs: the previous `public/hero.webp` as edit target and `src/assets/brand/campush-original.png` as the exact replacement emblem. Built-in mode was used, with this prompt:
+
+> Use case: precise-object-edit / compositing. Edit target Image 1 is the transparent anime character website hero. Image 2 is the exact replacement brand logo: a cyan/blue running person within four turquoise rounded camera frame corners, on transparency. Replace ONLY the purple R emblem printed on the back of the hoodie in Image 1 with the exact logo from Image 2. Remove the R entirely. Print the full replacement mark at the same location and comparable size, matching the fabric perspective and folds naturally, retaining its cyan/blue colors. Preserve the entire character, face, hair, pose, silhouette, navy hoodie, purple/cyan edge lighting, portrait crop and transparent background. Do not add text, scenery or extra objects. Output one transparent portrait hero asset, same composition as Image 1.
+
+## Fabric-print refinement
+
+The current version increases the print's visibility from the first faded refinement, while retaining its fabric texture. Built-in imagegen was used to replace `public/hero.webp`, and `public/share.jpg` was regenerated. Latest prompt:
+
+> Use case: precise-object-edit. Edit only the existing cyan/blue running-person camera-frame logo on the back of this character's navy hoodie. The current print is too faded and dark. Increase the apparent ink opacity to approximately 80-85%, making the cyan corners and blue runner clearly visible and moderately brighter, about twice the current visible contrast. Keep the matte screen-printed fabric appearance: fine cloth texture must still show through the ink, and the logo must still follow existing fabric folds and shadows. A balanced, readable fabric print, neither faint nor luminous. Preserve the exact logo design, size, placement and orientation. Keep every other part of the image unchanged: character, face, hair, body, pose, navy hoodie, folds, silhouette, purple/cyan rim lighting, portrait crop and composition. Preserve the transparent background and keep the clothing itself opaque. No glow, no sticker finish, no glossy or raised patch, no new objects or text.
+
+The hoodie print was refined with built-in imagegen to soften the ink and show the fabric's shading and folds through the mark. The updated asset replaces `public/hero.webp`; the profile preview uses the same file, and `public/share.jpg` is regenerated from it. The standalone brand logo and icons retain their original appearance.
+
+Refinement prompt, using the previously branded hero as the edit target:
+
+> Use case: precise-object-edit. Asset: existing transparent anime character hero for a website. Edit ONLY the cyan/blue running-person camera-frame logo printed on the back of the navy hoodie. It currently looks like a bright flat sticker. Make it a realistic matte screen print integrated into the cloth: reduce apparent ink opacity to roughly 50-60% so navy fabric shading and fine texture show through the entire mark; lower brightness and saturation noticeably; let the existing fabric folds distort and shade the printed shapes naturally. Darken the ink in the valleys of the folds, retain restrained cyan-blue color on raised fabric. No glossy finish, no glow, no raised patch, no decal edge, no uniform flat fill. Keep the logo recognizable and keep its existing exact design, size, position and orientation. Keep the character's face, hair, body, pose, hoodie, silhouette, purple/cyan rim lighting, portrait composition and crop unchanged. Preserve actual transparent background and opaque character; the requested transparency applies to the appearance of ink over fabric, NOT making holes through the hoodie or fading the whole image. No text or new objects.

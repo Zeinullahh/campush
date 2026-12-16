@@ -1,0 +1,100 @@
+﻿---
+import '@fontsource/barlow-condensed/latin-800-italic.css';
+import '@fontsource-variable/space-grotesk/index.css';
+import './style.css';
+import './legal.css';
+import { useMessages, locales, localizedPath, type Locale } from './i18n/messages';
+import Header from './Header.astro';
+interface Props {
+  locale?: Locale;
+  title?: string;
+  page?: string;
+  landing?: boolean;
+  legal?: boolean;
+}
+const { locale = 'en', page = '' } = Astro.props;
+const m = useMessages(locale),
+  b = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const languageRoutes = Object.fromEntries(locales.map((lang) => [lang, localizedPath(lang, page)]));
+const detectBrowserLanguage = locale === 'en' && (Astro.props.landing || Astro.props.legal);
+---
+
+<!doctype html>
+<html lang={locale}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <script define:vars={{ languageRoutes, detectBrowserLanguage }}>
+      // Explicit locale paths stay shareable; detect only on unprefixed English pages.
+      if (detectBrowserLanguage) {
+        let saved;
+        try {
+          saved = localStorage.getItem('campush-language');
+        } catch {}
+        const explicit = new URLSearchParams(location.search).get('lang');
+        const browserLanguage = (navigator.languages?.[0] || navigator.language || 'en')
+          .toLowerCase()
+          .split(/[-_]/)[0];
+        const supported = (value) => Object.prototype.hasOwnProperty.call(languageRoutes, value);
+        const selected = supported(explicit)
+          ? explicit
+          : supported(saved)
+            ? saved
+            : supported(browserLanguage)
+              ? browserLanguage
+              : 'en';
+        if (selected !== 'en') {
+          const destination = new URL(languageRoutes[selected], location.origin);
+          destination.search = location.search;
+          destination.hash = location.hash;
+          location.replace(destination.href);
+        }
+      }
+    </script>
+    <script is:inline>
+      (() => {
+        let theme;
+        try {
+          theme = localStorage.getItem('campush-theme');
+        } catch {}
+        document.documentElement.dataset.theme =
+          theme === 'light' || theme === 'dark'
+            ? theme
+            : matchMedia('(prefers-color-scheme: light)').matches
+              ? 'light'
+              : 'dark';
+      })();
+    </script>
+    <title>{Astro.props.title||m.title}</title>
+    <meta name="description" content={m.intro} />
+    <meta property="og:title" content={Astro.props.title || m.title} />
+    <meta property="og:description" content={m.intro} />
+    <meta
+      property="og:image"
+      content={Astro.site ? new URL(b + 'share.jpg', Astro.site) : b + 'share.jpg'}
+    />
+    <link rel="icon" type="image/png" href={b + 'favicon.png'} />
+    <link rel="apple-touch-icon" href={b + 'logo.png'} />
+    {Astro.site && (
+      <>
+        <link rel="canonical" href={new URL(localizedPath(locale, page), Astro.site)} />
+        {locales.map((lang) => (
+          <link
+            rel="alternate"
+            hreflang={lang}
+            href={new URL(localizedPath(lang, page), Astro.site!)}
+          />
+        ))}
+        <link
+          rel="alternate"
+          hreflang="x-default"
+          href={new URL(localizedPath('en', page), Astro.site)}
+        />
+      </>
+    )}
+  </head>
+  <body>
+    <Header locale={locale} page={page} landing={Astro.props.landing} />
+    <slot />
+  </body>
+</html>

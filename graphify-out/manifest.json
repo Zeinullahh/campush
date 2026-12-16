@@ -1,0 +1,412 @@
+{
+  "astro.config.mjs": {
+    "mtime": 1797439471.8650424,
+    "ast_hash": "a1d3d23009f5769e7b3a9a2df923516d",
+    "semantic_hash": ""
+  },
+  "package.json": {
+    "mtime": 1797439471.8706357,
+    "ast_hash": "b86ce21409a1fa96b45d4ab5804d8434",
+    "semantic_hash": ""
+  },
+  "smoke.mjs": {
+    "mtime": 1797440814.4415464,
+    "ast_hash": "5f852456a5eb37cff6b2863e75422b1a",
+    "semantic_hash": ""
+  },
+  "src/Home.astro": {
+    "mtime": 1797445374.679337,
+    "ast_hash": "ac0ffaa158bfee1526d087414b71931a",
+    "semantic_hash": ""
+  },
+  "src/Info.astro": {
+    "mtime": 1797442294.6780186,
+    "ast_hash": "e94b0bdfa4f9d414b59b99210da57096",
+    "semantic_hash": ""
+  },
+  "src/Layout.astro": {
+    "mtime": 1797440771.3900235,
+    "ast_hash": "d6a9fe7dc67d6792812a95148c30817e",
+    "semantic_hash": ""
+  },
+  "src/i18n/messages.ts": {
+    "mtime": 1797445280.225589,
+    "ast_hash": "ed073019a3a4e5d9137e759b51909257",
+    "semantic_hash": ""
+  },
+  "src/i18n/translations.ts": {
+    "mtime": 1797445280.227391,
+    "ast_hash": "b5fae608b78e45e4dd1fc868ebfe7ac7",
+    "semantic_hash": ""
+  },
+  "src/motion.ts": {
+    "mtime": 1797445432.943904,
+    "ast_hash": "48c2294ed9ddf4258f38605b416fe946",
+    "semantic_hash": ""
+  },
+  "src/pages/404.astro": {
+    "mtime": 1797442294.6790226,
+    "ast_hash": "4a03caee7c4280708f382b585d5dd69b",
+    "semantic_hash": ""
+  },
+  "src/pages/[info].astro": {
+    "mtime": 1797432516.7439914,
+    "ast_hash": "05565421674a42110c20fc1fe3f44a15",
+    "semantic_hash": ""
+  },
+  "src/pages/[lang]/[info].astro": {
+    "mtime": 1797440771.46759,
+    "ast_hash": "1ffa100ae963bd81fe8265e0b7201fb4",
+    "semantic_hash": ""
+  },
+  "src/pages/[lang]/index.astro": {
+    "mtime": 1797416943.489498,
+    "ast_hash": "57ed9b24a7ba6bb43718a2e34a3cd930",
+    "semantic_hash": ""
+  },
+  "src/pages/index.astro": {
+    "mtime": 1797416943.4588158,
+    "ast_hash": "7afd40ee9dbfafbaa78b54b62bd26f3b",
+    "semantic_hash": ""
+  },
+  "src/pages/robots.txt.ts": {
+    "mtime": 1797416005.6828082,
+    "ast_hash": "c193987b39abae6da74c22727bede0c9",
+    "semantic_hash": ""
+  },
+  "tsconfig.json": {
+    "mtime": 1797416005.8152206,
+    "ast_hash": "03e20c20c237289b36d9d3950afb4993",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1797445490.0882561,
+    "ast_hash": "950e3581ff8d5b23451c06f0de5ff0d3",
+    "semantic_hash": ""
+  },
+  "public/gold_trophy.png": {
+    "mtime": 1797346927.621968,
+    "ast_hash": "c46634b17edcfaa8b12496324e28d456",
+    "semantic_hash": ""
+  },
+  "public/hero.webp": {
+    "mtime": 1797421547.284,
+    "ast_hash": "0ccf8b4e61cb81d608782cadff23cc0f",
+    "semantic_hash": ""
+  },
+  "public/icon.svg": {
+    "mtime": 1797418003.291764,
+    "ast_hash": "fae9ffcc29523942f15c224bbff23742",
+    "semantic_hash": ""
+  },
+  "public/plank_flight.jpg": {
+    "mtime": 1797421811.48,
+    "ast_hash": "d525f9cf3ea732f2e9fe31b227ee8d84",
+    "semantic_hash": ""
+  },
+  "public/pushup_competition.jpg": {
+    "mtime": 1797421812.547,
+    "ast_hash": "0db85a47e190969b08c22ea34199cbe5",
+    "semantic_hash": ""
+  },
+  "public/pushup_duel.jpg": {
+    "mtime": 1797421811.695,
+    "ast_hash": "a15aaea726491bb41a2157011273f6b3",
+    "semantic_hash": ""
+  },
+  "public/rush_roof.jpg": {
+    "mtime": 1797421812.368,
+    "ast_hash": "bb752de50ff89042ca2315acfa91b710",
+    "semantic_hash": ""
+  },
+  "public/share.jpg": {
+    "mtime": 1797421547.395,
+    "ast_hash": "9629dc76e9eb7b50ec5fa48f11833dde",
+    "semantic_hash": ""
+  },
+  "public/snow_tundra.jpg": {
+    "mtime": 1797421812.08,
+    "ast_hash": "824a2a59eda733fc16bfb84df508baa9",
+    "semantic_hash": ""
+  },
+  "public/xp_spark.png": {
+    "mtime": 1797346927.6336524,
+    "ast_hash": "4c37d02570c4f6169a66f166852f94b5",
+    "semantic_hash": ""
+  },
+  "src/Header.astro": {
+    "mtime": 1797445827.6791484,
+    "ast_hash": "2eede96bee7b6b090c986c2fabf30c32",
+    "semantic_hash": ""
+  },
+  "src/header.ts": {
+    "mtime": 1797445824.1736486,
+    "ast_hash": "3ef2b39f0113cd5f3bd2cde1eb3c2130",
+    "semantic_hash": ""
+  },
+  "docs/BRANDING.md": {
+    "mtime": 1797442782.959475,
+    "ast_hash": "278e3f10f2777eac9b1639d8259b7319",
+    "semantic_hash": ""
+  },
+  "public/favicon.png": {
+    "mtime": 1797417827.876,
+    "ast_hash": "9b919d92776832ed87d0351b383a2d58",
+    "semantic_hash": ""
+  },
+  "public/flags/am.svg": {
+    "mtime": 1797417827.7175224,
+    "ast_hash": "69727bec1f2a92340d3a6822131ffc23",
+    "semantic_hash": ""
+  },
+  "public/flags/by.svg": {
+    "mtime": 1797417827.7557492,
+    "ast_hash": "ead4f7a720370251109cf101464e6c88",
+    "semantic_hash": ""
+  },
+  "public/flags/gb.svg": {
+    "mtime": 1797417827.61025,
+    "ast_hash": "f0487cd502c5e2dbdee5be26ffa835c9",
+    "semantic_hash": ""
+  },
+  "public/flags/kg.svg": {
+    "mtime": 1797417827.8155117,
+    "ast_hash": "9de984c716a0d9a539defad3c556372e",
+    "semantic_hash": ""
+  },
+  "public/flags/kz.svg": {
+    "mtime": 1797417827.6473804,
+    "ast_hash": "8596323cadfd261f4d579d472f2138d3",
+    "semantic_hash": ""
+  },
+  "public/flags/ru.svg": {
+    "mtime": 1797417827.6818962,
+    "ast_hash": "14814a48e7284c087eaa9c44fb581302",
+    "semantic_hash": ""
+  },
+  "public/logo.png": {
+    "mtime": 1797417827.853,
+    "ast_hash": "308c4388e5c4f357970deab8feec8493",
+    "semantic_hash": ""
+  },
+  "language-smoke.mjs": {
+    "mtime": 1797444348.6736016,
+    "ast_hash": "defdac0e6d9b07f7e0584d6315d12179",
+    "semantic_hash": ""
+  },
+  "src/GameImage.astro": {
+    "mtime": 1797421828.4149277,
+    "ast_hash": "89140dc9bb249fffee678b8e5d233ba2",
+    "semantic_hash": ""
+  },
+  "docs/GAME_ARTWORK.md": {
+    "mtime": 1797442782.9601116,
+    "ast_hash": "2d46cbee8154962a5bf82e600a3bc10e",
+    "semantic_hash": ""
+  },
+  "src/assets/games/plank_flight.png": {
+    "mtime": 1797421777.4118857,
+    "ast_hash": "07ad539dffa55a489578d7ad241a3447",
+    "semantic_hash": ""
+  },
+  "src/assets/games/pushup_competition.png": {
+    "mtime": 1797421704.0869071,
+    "ast_hash": "d68f6cd2525e84cfe49f8dc08697175a",
+    "semantic_hash": ""
+  },
+  "src/assets/games/pushup_duel.png": {
+    "mtime": 1797421753.5258994,
+    "ast_hash": "a570d1a1432f5ae0cc2b370283bc43e6",
+    "semantic_hash": ""
+  },
+  "src/assets/games/rush_roof.png": {
+    "mtime": 1797421730.816139,
+    "ast_hash": "8cf2f95fda6d654535c8e4a4e0d5d37f",
+    "semantic_hash": ""
+  },
+  "src/assets/games/snow_tundra.png": {
+    "mtime": 1797421682.23434,
+    "ast_hash": "5efa38111fa574578a4976f3488be65a",
+    "semantic_hash": ""
+  },
+  "docs/PARTNERS.md": {
+    "mtime": 1797442785.5742714,
+    "ast_hash": "74b861c728349017e062cda1c1069bd1",
+    "semantic_hash": ""
+  },
+  "public/partners/fitness-formula.png": {
+    "mtime": 1797422092.554,
+    "ast_hash": "9ae49b1b83b631bb3a0ca0561d148765",
+    "semantic_hash": ""
+  },
+  "public/partners/hood-training.png": {
+    "mtime": 1797422092.71,
+    "ast_hash": "935a4777c1c1701a006ff9f66e5b42c4",
+    "semantic_hash": ""
+  },
+  "public/partners/red-bull-kazakhstan.png": {
+    "mtime": 1797422092.488,
+    "ast_hash": "1281e0fe667b87998040e347f44c95e0",
+    "semantic_hash": ""
+  },
+  "public/partners/silence-ai.png": {
+    "mtime": 1797422092.521,
+    "ast_hash": "4c3cf08d890d92637d25ae83dcf0b386",
+    "semantic_hash": ""
+  },
+  "legal-smoke.mjs": {
+    "mtime": 1797440917.8233993,
+    "ast_hash": "2881aede20fbee18011869241de5e756",
+    "semantic_hash": ""
+  },
+  "legal.test.mjs": {
+    "mtime": 1797440917.7985306,
+    "ast_hash": "e59f860c9abd2e9b77251a4b1a7c1dd3",
+    "semantic_hash": ""
+  },
+  "src/env.d.ts": {
+    "mtime": 1797439471.8686335,
+    "ast_hash": "72c584e3bd8b5f007b2beb870517b437",
+    "semantic_hash": ""
+  },
+  "src/legal/documents.mjs": {
+    "mtime": 1797437802.6621182,
+    "ast_hash": "0a248964599cc0d79a1f036088676420",
+    "semantic_hash": ""
+  },
+  "src/legal/editions.ts": {
+    "mtime": 1797437769.9066455,
+    "ast_hash": "21dfd3bd41ef289229cef3e6eb1219e9",
+    "semantic_hash": ""
+  },
+  "src/pages/legal/[document].astro": {
+    "mtime": 1797440771.4399648,
+    "ast_hash": "5b97e332687e3b36bf7d03ac90e1702b",
+    "semantic_hash": ""
+  },
+  "src/pages/legal/index.astro": {
+    "mtime": 1797440771.4450107,
+    "ast_hash": "2cd9ed0ab9fd4af7ced05ca949738af7",
+    "semantic_hash": ""
+  },
+  "src/partners.ts": {
+    "mtime": 1797424503.7346165,
+    "ast_hash": "21481cd3cd08becb72f798d41aab0457",
+    "semantic_hash": ""
+  },
+  "docs/LEGAL.md": {
+    "mtime": 1797440913.4025478,
+    "ast_hash": "eb42c52694d7b6bc987f50a878e5cfb2",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/privacy-policy.ru.md": {
+    "mtime": 1797437769.9102151,
+    "ast_hash": "fdb045f34049076afd850bff0bb5becd",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/terms-of-service.ru.md": {
+    "mtime": 1797437769.9092195,
+    "ast_hash": "b428f51e21ba9d579378d6002059ad1b",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/terms-of-use.ru.md": {
+    "mtime": 1797437769.9082026,
+    "ast_hash": "a3b6d82a21fad6a9d921b04fb41034c1",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/weekly-competition.ru.md": {
+    "mtime": 1797437769.9112122,
+    "ast_hash": "7c3417d7b1fbdf3dcae4d280662983ef",
+    "semantic_hash": ""
+  },
+  "src/Footer.astro": {
+    "mtime": 1797442294.6790226,
+    "ast_hash": "0135515cef2b2c0c6eaacb6ac2206b45",
+    "semantic_hash": ""
+  },
+  "src/LegalDocument.astro": {
+    "mtime": 1797442294.6745265,
+    "ast_hash": "859180988fae931182df365fa42a32d8",
+    "semantic_hash": ""
+  },
+  "src/LegalIndex.astro": {
+    "mtime": 1797442294.6770124,
+    "ast_hash": "ed2a601eda0781e2e4280000c58b659a",
+    "semantic_hash": ""
+  },
+  "src/i18n/legal-messages.ts": {
+    "mtime": 1797440771.503815,
+    "ast_hash": "ad563adb0b6a267afb8a40fe3161b87f",
+    "semantic_hash": ""
+  },
+  "src/pages/[lang]/legal/[document].astro": {
+    "mtime": 1797440771.4530563,
+    "ast_hash": "c1d6e6eb3ce33ddb1c0fc34d5c1065df",
+    "semantic_hash": ""
+  },
+  "src/pages/[lang]/legal/index.astro": {
+    "mtime": 1797440771.4596412,
+    "ast_hash": "226219df06dfb010770712ac4fd9b58f",
+    "semantic_hash": ""
+  },
+  "src/Prizes.astro": {
+    "mtime": 1797443712.8821156,
+    "ast_hash": "01fd98d437a4556e77eec95f3c2c6c0c",
+    "semantic_hash": ""
+  },
+  "docs/PRIZES.md": {
+    "mtime": 1797443712.9160826,
+    "ast_hash": "26c3e26bfbb2d37f4a39a452f4c6bfe2",
+    "semantic_hash": ""
+  },
+  "src/assets/brand/campush-original.png": {
+    "mtime": 1797416433.509663,
+    "ast_hash": "3816195a6bb576ff77bd9ff58bcb706f",
+    "semantic_hash": ""
+  },
+  "src/assets/partners/fitness-formula-original.png": {
+    "mtime": 1797421800.6062286,
+    "ast_hash": "3911b628694ed59ba6ad73f3e5f4f2c8",
+    "semantic_hash": ""
+  },
+  "src/assets/partners/hood-training-original.png": {
+    "mtime": 1797421718.0952036,
+    "ast_hash": "0fa6315b8f50d9b4a3638240fe215340",
+    "semantic_hash": ""
+  },
+  "src/assets/partners/red-bull-original.png": {
+    "mtime": 1797421774.9940264,
+    "ast_hash": "77120b826967a2306f255d9547e26556",
+    "semantic_hash": ""
+  },
+  "src/assets/partners/silence-ai-original.jpg": {
+    "mtime": 1772016310.051633,
+    "ast_hash": "4c16cfd1f351bfe1dfbcda6d8c195c78",
+    "semantic_hash": ""
+  },
+  "src/assets/prizes/champion-box.png": {
+    "mtime": 1797442274.589653,
+    "ast_hash": "abc0d1df8f3887765c76dfdaaecf884c",
+    "semantic_hash": ""
+  },
+  "src/assets/prizes/power-box.png": {
+    "mtime": 1797442274.615247,
+    "ast_hash": "497993ae583feedb428c7b9ec67f32f8",
+    "semantic_hash": ""
+  },
+  "src/assets/prizes/starter-box.png": {
+    "mtime": 1797442274.7046976,
+    "ast_hash": "1e3d17c573f0bb9c4390b6a5b9ebc15a",
+    "semantic_hash": ""
+  },
+  "src/assets/prizes/strength-box.png": {
+    "mtime": 1797442274.6405978,
+    "ast_hash": "05877002a040c71064b948299a3e18b4",
+    "semantic_hash": ""
+  },
+  "src/assets/prizes/wellness-box.png": {
+    "mtime": 1797442274.6793022,
+    "ast_hash": "85210ca510868e0c73b54009fea7beb7",
+    "semantic_hash": ""
+  }
+}

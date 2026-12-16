@@ -1,0 +1,10 @@
+---
+import { base } from '../i18n/messages';
+export function getStaticPaths() {
+  return ['terms', 'privacy'].map((info) => ({ params: { info }, props: { info } }));
+}
+return Astro.redirect(
+  base + 'legal/' + (Astro.props.info === 'privacy' ? 'privacy' : 'terms-of-use'),
+  301,
+);
+---

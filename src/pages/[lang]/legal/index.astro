@@ -1,0 +1,14 @@
+---
+import LegalIndex from '../../../LegalIndex.astro';
+import { locales } from '../../../i18n/messages';
+export function getStaticPaths() {
+  return locales
+    .filter((locale) => locale !== 'en')
+    .map((locale) => ({
+      params: { lang: locale },
+      props: { locale },
+    }));
+}
+---
+
+<LegalIndex locale={Astro.props.locale} />

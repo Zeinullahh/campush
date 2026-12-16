@@ -1,0 +1,20 @@
+---
+import { localizedPath, locales } from '../../i18n/messages';
+export function getStaticPaths() {
+  return locales
+    .filter((locale) => locale !== 'en')
+    .flatMap((locale) =>
+      ['terms', 'privacy'].map((info) => ({
+        params: { lang: locale, info },
+        props: { locale, info },
+      })),
+    );
+}
+return Astro.redirect(
+  localizedPath(
+    Astro.props.locale,
+    'legal/' + (Astro.props.info === 'privacy' ? 'privacy' : 'terms-of-use'),
+  ),
+  301,
+);
+---

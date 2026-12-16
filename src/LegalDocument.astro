@@ -1,0 +1,55 @@
+---
+import Layout from './Layout.astro';
+import { useMessages, base, localizedPath, type Locale } from './i18n/messages';
+import { editions } from './legal/editions';
+import Footer from './Footer.astro';
+import { ArrowLeft } from '@lucide/astro';
+interface Props {
+  locale?: Locale;
+  edition: (typeof editions)[number];
+}
+const { edition, locale = 'en' } = Astro.props;
+const m = useMessages(locale);
+const showContent = edition.approved || import.meta.env.DEV;
+const title = showContent ? edition.frontmatter.title : m[edition.titleKey as keyof typeof m];
+// Only the links change with the interface locale. The Russian document stays intact.
+const content = showContent
+  ? (await edition.compiledContent()).replaceAll(
+      `href="${base}legal/`,
+      `href="${localizedPath(locale, 'legal/')}`,
+    )
+  : '';
+---
+
+<Layout legal locale={locale} page={`legal/${edition.slug}`} title={`${title} | ${m.brand}`}>
+  <main class="wrap legal-page">
+    <a class="legal-back" href={localizedPath(locale, 'legal')}>
+      <ArrowLeft size={20} aria-hidden="true" />
+      {m.legalBack}
+    </a>
+    <h1 lang={showContent ? edition.frontmatter.language : 'en'}>{title}</h1>
+    <p class="legal-status">
+      {m.legalEffectiveDate}:{' '}
+      {edition.approved && edition.frontmatter.effectiveDate ? (
+        <time datetime={edition.frontmatter.effectiveDate!}>
+          {edition.frontmatter.effectiveDate}
+        </time>
+      ) : edition.approved ? (
+        m.legalDatePending
+      ) : (
+        m.legalNotEffective
+      )}
+    </p>
+    {!edition.approved && (
+      <p class="legal-notice">{showContent ? m.legalDraft : m.legalUnpublished}</p>
+    )}
+    {showContent && (
+      <article class="legal-prose" lang={edition.frontmatter.language} set:html={content} />
+    )}
+    <a class="legal-back" href={localizedPath(locale, 'legal')}>
+      <ArrowLeft size={20} aria-hidden="true" />
+      {m.legalBack}
+    </a>
+  </main>
+  <Footer locale={locale} />
+</Layout>

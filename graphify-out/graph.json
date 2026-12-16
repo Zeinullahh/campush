@@ -1,0 +1,4372 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "astro.config.mjs",
+      "file_type": "code",
+      "source_file": "astro.config.mjs",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "astro_config",
+      "community": 11,
+      "norm_label": "astro.config.mjs"
+    },
+    {
+      "label": "{ SITE_URL, BASE_PATH }",
+      "file_type": "code",
+      "source_file": "astro.config.mjs",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "astro_config_site_url_base_path",
+      "community": 11,
+      "norm_label": "{ site_url, base_path }"
+    },
+    {
+      "label": "language-smoke.mjs",
+      "file_type": "code",
+      "source_file": "language-smoke.mjs",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "language_smoke",
+      "community": 16,
+      "norm_label": "language-smoke.mjs"
+    },
+    {
+      "label": "base",
+      "file_type": "code",
+      "source_file": "language-smoke.mjs",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "language_smoke_base",
+      "community": 16,
+      "norm_label": "base"
+    },
+    {
+      "label": "pathFor()",
+      "file_type": "code",
+      "source_file": "language-smoke.mjs",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "language_smoke_pathfor",
+      "community": 16,
+      "norm_label": "pathfor()"
+    },
+    {
+      "label": ".getItem()",
+      "file_type": "code",
+      "source_file": "language-smoke.mjs",
+      "source_location": "L97",
+      "_origin": "ast",
+      "id": "language_smoke_storage_getitem",
+      "community": 18,
+      "norm_label": ".getitem()"
+    },
+    {
+      "label": ".setItem()",
+      "file_type": "code",
+      "source_file": "language-smoke.mjs",
+      "source_location": "L100",
+      "_origin": "ast",
+      "id": "language_smoke_storage_setitem",
+      "community": 19,
+      "norm_label": ".setitem()"
+    },
+    {
+      "label": "legal-smoke.mjs",
+      "file_type": "code",
+      "source_file": "legal-smoke.mjs",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "legal_smoke",
+      "community": 11,
+      "norm_label": "legal-smoke.mjs"
+    },
+    {
+      "label": "base",
+      "file_type": "code",
+      "source_file": "legal-smoke.mjs",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "legal_smoke_base",
+      "community": 11,
+      "norm_label": "base"
+    },
+    {
+      "label": "checkedLinks",
+      "file_type": "code",
+      "source_file": "legal-smoke.mjs",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "legal_smoke_checkedlinks",
+      "community": 11,
+      "norm_label": "checkedlinks"
+    },
+    {
+      "label": "russianBodies",
+      "file_type": "code",
+      "source_file": "legal-smoke.mjs",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "legal_smoke_russianbodies",
+      "community": 11,
+      "norm_label": "russianbodies"
+    },
+    {
+      "label": ".getItem()",
+      "file_type": "code",
+      "source_file": "legal-smoke.mjs",
+      "source_location": "L172",
+      "_origin": "ast",
+      "id": "legal_smoke_storage_getitem",
+      "community": 15,
+      "norm_label": ".getitem()"
+    },
+    {
+      "label": ".setItem()",
+      "file_type": "code",
+      "source_file": "legal-smoke.mjs",
+      "source_location": "L175",
+      "_origin": "ast",
+      "id": "legal_smoke_storage_setitem",
+      "community": 17,
+      "norm_label": ".setitem()"
+    },
+    {
+      "label": "legal.test.mjs",
+      "file_type": "code",
+      "source_file": "legal.test.mjs",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "legal_test",
+      "community": 11,
+      "norm_label": "legal.test.mjs"
+    },
+    {
+      "label": "approved",
+      "file_type": "code",
+      "source_file": "legal.test.mjs",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "legal_test_approved",
+      "community": 11,
+      "norm_label": "approved"
+    },
+    {
+      "label": "scan()",
+      "file_type": "code",
+      "source_file": "legal.test.mjs",
+      "source_location": "L57",
+      "_origin": "ast",
+      "id": "legal_test_scan",
+      "community": 11,
+      "norm_label": "scan()"
+    },
+    {
+      "label": "package.json",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "package",
+      "community": 0,
+      "norm_label": "package.json"
+    },
+    {
+      "label": "name",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L2",
+      "_origin": "ast",
+      "id": "package_name",
+      "community": 0,
+      "norm_label": "name"
+    },
+    {
+      "label": "version",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "package_version",
+      "community": 0,
+      "norm_label": "version"
+    },
+    {
+      "label": "description",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "package_description",
+      "community": 0,
+      "norm_label": "description"
+    },
+    {
+      "label": "scripts",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "package_scripts",
+      "community": 4,
+      "norm_label": "scripts"
+    },
+    {
+      "label": "test",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "package_scripts_test",
+      "community": 4,
+      "norm_label": "test"
+    },
+    {
+      "label": "test:language",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "package_scripts_test_language",
+      "community": 4,
+      "norm_label": "test:language"
+    },
+    {
+      "label": "test:legal",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "package_scripts_test_legal",
+      "community": 4,
+      "norm_label": "test:legal"
+    },
+    {
+      "label": "dev",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "package_scripts_dev",
+      "community": 4,
+      "norm_label": "dev"
+    },
+    {
+      "label": "build",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L10",
+      "_origin": "ast",
+      "id": "package_scripts_build",
+      "community": 4,
+      "norm_label": "build"
+    },
+    {
+      "label": "preview",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L11",
+      "_origin": "ast",
+      "id": "package_scripts_preview",
+      "community": 4,
+      "norm_label": "preview"
+    },
+    {
+      "label": "keywords",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L13",
+      "_origin": "ast",
+      "id": "package_keywords",
+      "community": 0,
+      "norm_label": "keywords"
+    },
+    {
+      "label": "author",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L14",
+      "_origin": "ast",
+      "id": "package_author",
+      "community": 0,
+      "norm_label": "author"
+    },
+    {
+      "label": "type",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "package_type",
+      "community": 0,
+      "norm_label": "type"
+    },
+    {
+      "label": "dependencies",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "package_dependencies",
+      "community": 0,
+      "norm_label": "dependencies"
+    },
+    {
+      "label": "@astrojs/sitemap",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L17",
+      "_origin": "ast",
+      "id": "package_dependencies_astrojs_sitemap",
+      "community": 0,
+      "norm_label": "@astrojs/sitemap"
+    },
+    {
+      "label": "@fontsource-variable/space-grotesk",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L18",
+      "_origin": "ast",
+      "id": "package_dependencies_fontsource_variable_space_grotesk",
+      "community": 0,
+      "norm_label": "@fontsource-variable/space-grotesk"
+    },
+    {
+      "label": "@fontsource/barlow-condensed",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "package_dependencies_fontsource_barlow_condensed",
+      "community": 0,
+      "norm_label": "@fontsource/barlow-condensed"
+    },
+    {
+      "label": "@lucide/astro",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L20",
+      "_origin": "ast",
+      "id": "package_dependencies_lucide_astro",
+      "community": 0,
+      "norm_label": "@lucide/astro"
+    },
+    {
+      "label": "astro",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L21",
+      "_origin": "ast",
+      "id": "package_dependencies_astro",
+      "community": 0,
+      "norm_label": "astro"
+    },
+    {
+      "label": "gsap",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L22",
+      "_origin": "ast",
+      "id": "package_dependencies_gsap",
+      "community": 0,
+      "norm_label": "gsap"
+    },
+    {
+      "label": "sharp",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L23",
+      "_origin": "ast",
+      "id": "package_dependencies_sharp",
+      "community": 0,
+      "norm_label": "sharp"
+    },
+    {
+      "label": "devDependencies",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L25",
+      "_origin": "ast",
+      "id": "package_devdependencies",
+      "community": 0,
+      "norm_label": "devdependencies"
+    },
+    {
+      "label": "playwright",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L26",
+      "_origin": "ast",
+      "id": "package_devdependencies_playwright",
+      "community": 0,
+      "norm_label": "playwright"
+    },
+    {
+      "label": "prettier",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L27",
+      "_origin": "ast",
+      "id": "package_devdependencies_prettier",
+      "community": 0,
+      "norm_label": "prettier"
+    },
+    {
+      "label": "prettier-plugin-astro",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L28",
+      "_origin": "ast",
+      "id": "package_devdependencies_prettier_plugin_astro",
+      "community": 0,
+      "norm_label": "prettier-plugin-astro"
+    },
+    {
+      "label": "private",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L30",
+      "_origin": "ast",
+      "id": "package_private",
+      "community": 0,
+      "norm_label": "private"
+    },
+    {
+      "label": "smoke.mjs",
+      "file_type": "code",
+      "source_file": "smoke.mjs",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "smoke",
+      "community": 12,
+      "norm_label": "smoke.mjs"
+    },
+    {
+      "label": "base",
+      "file_type": "code",
+      "source_file": "smoke.mjs",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "smoke_base",
+      "community": 12,
+      "norm_label": "base"
+    },
+    {
+      "label": "languages",
+      "file_type": "code",
+      "source_file": "smoke.mjs",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "smoke_languages",
+      "community": 12,
+      "norm_label": "languages"
+    },
+    {
+      "label": "home()",
+      "file_type": "code",
+      "source_file": "smoke.mjs",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "smoke_home",
+      "community": 12,
+      "norm_label": "home()"
+    },
+    {
+      "label": "./Footer.astro",
+      "file_type": "code",
+      "source_file": "src/Footer.astro",
+      "source_location": "L1",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "id": "src_footer",
+      "community": 3,
+      "norm_label": "./footer.astro"
+    },
+    {
+      "label": "../../../i18n/messages",
+      "file_type": "code",
+      "source_file": "src/i18n/messages",
+      "confidence": "EXTRACTED",
+      "_origin": "ast",
+      "id": "c_users_zen_yashima_documents_silence_website_kinetic_campush_site_src_i18n_messages",
+      "community": 3,
+      "norm_label": "../../../i18n/messages"
+    },
+    {
+      "label": "documents.mjs",
+      "file_type": "code",
+      "source_file": "src/legal/documents.mjs",
+      "confidence": "EXTRACTED",
+      "_origin": "ast",
+      "source_location": "L1",
+      "id": "src_legal_documents",
+      "community": 11,
+      "norm_label": "documents.mjs"
+    },
+    {
+      "label": "@lucide/astro",
+      "file_type": "code",
+      "source_file": "@lucide/astro",
+      "confidence": "EXTRACTED",
+      "_origin": "ast",
+      "id": "lucide_astro_astro",
+      "community": 23,
+      "norm_label": "@lucide/astro"
+    },
+    {
+      "label": "./GameImage.astro",
+      "file_type": "code",
+      "source_file": "src/GameImage.astro",
+      "source_location": "L1",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "id": "src_gameimage",
+      "community": 20,
+      "norm_label": "./gameimage.astro"
+    },
+    {
+      "label": "ImageMetadata",
+      "file_type": "code",
+      "source_file": "src/GameImage.astro",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "src_gameimage_imagemetadata",
+      "community": 20,
+      "norm_label": "imagemetadata"
+    },
+    {
+      "label": "astro:assets",
+      "file_type": "code",
+      "source_file": "astro:assets",
+      "confidence": "EXTRACTED",
+      "_origin": "ast",
+      "id": "astro_assets",
+      "community": 20,
+      "norm_label": "astro:assets"
+    },
+    {
+      "label": "astro",
+      "file_type": "code",
+      "source_file": "astro",
+      "confidence": "EXTRACTED",
+      "_origin": "ast",
+      "id": "astro_astro",
+      "community": 22,
+      "norm_label": "astro"
+    },
+    {
+      "label": "./assets/games/plank_flight.png",
+      "file_type": "code",
+      "source_file": "src/assets/games/plank_flight.png",
+      "confidence": "EXTRACTED",
+      "_origin": "ast",
+      "id": "c_users_zen_yashima_documents_silence_website_kinetic_campush_site_src_assets_games_plank_flight_png",
+      "community": 20,
+      "norm_label": "./assets/games/plank_flight.png"
+    },
+    {
+      "label": "./assets/games/pushup_duel.png",
+      "file_type": "code",
+      "source_file": "src/assets/games/pushup_duel.png",
+      "confidence": "EXTRACTED",
+      "_origin": "ast",
+      "id": "c_users_zen_yashima_documents_silence_website_kinetic_campush_site_src_assets_games_pushup_duel_png",
+      "community": 20,
+      "norm_label": "./assets/games/pushup_duel.png"
+    },
+    {
+      "label": "./assets/games/snow_tundra.png",
+      "file_type": "code",
+      "source_file": "src/assets/games/snow_tundra.png",
+      "confidence": "EXTRACTED",
+      "_origin": "ast",
+      "id": "c_users_zen_yashima_documents_silence_website_kinetic_campush_site_src_assets_games_snow_tundra_png",
+      "community": 20,
+      "norm_label": "./assets/games/snow_tundra.png"
+    },
+    {
+      "label": "./assets/games/rush_roof.png",
+      "file_type": "code",
+      "source_file": "src/assets/games/rush_roof.png",
+      "confidence": "EXTRACTED",
+      "_origin": "ast",
+      "id": "c_users_zen_yashima_documents_silence_website_kinetic_campush_site_src_assets_games_rush_roof_png",
+      "community": 20,
+      "norm_label": "./assets/games/rush_roof.png"
+    },
+    {
+      "label": "./assets/games/pushup_competition.png",
+      "file_type": "code",
+      "source_file": "src/assets/games/pushup_competition.png",
+      "confidence": "EXTRACTED",
+      "_origin": "ast",
+      "id": "c_users_zen_yashima_documents_silence_website_kinetic_campush_site_src_assets_games_pushup_competition_png",
+      "community": 20,
+      "norm_label": "./assets/games/pushup_competition.png"
+    },
+    {
+      "label": "Header.astro",
+      "file_type": "code",
+      "source_file": "src/Header.astro",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_header_astro_src_header",
+      "community": 3,
+      "norm_label": "header.astro"
+    },
+    {
+      "label": "../Home.astro",
+      "file_type": "code",
+      "source_file": "src/Home.astro",
+      "source_location": "L1",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "id": "src_home",
+      "community": 3,
+      "norm_label": "../home.astro"
+    },
+    {
+      "label": "../Layout.astro",
+      "file_type": "code",
+      "source_file": "src/Layout.astro",
+      "confidence": "EXTRACTED",
+      "_origin": "ast",
+      "source_location": "L1",
+      "id": "src_layout",
+      "community": 3,
+      "norm_label": "../layout.astro"
+    },
+    {
+      "label": "Prizes.astro",
+      "file_type": "code",
+      "source_file": "src/Prizes.astro",
+      "confidence": "EXTRACTED",
+      "_origin": "ast",
+      "source_location": "L1",
+      "id": "src_prizes",
+      "community": 20,
+      "norm_label": "prizes.astro"
+    },
+    {
+      "label": "Info.astro",
+      "file_type": "code",
+      "source_file": "src/Info.astro",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_info",
+      "community": 3,
+      "norm_label": "info.astro"
+    },
+    {
+      "label": "m",
+      "file_type": "code",
+      "source_file": "src/Info.astro",
+      "source_location": "L10",
+      "_origin": "ast",
+      "id": "src_info_m",
+      "community": 3,
+      "norm_label": "m"
+    },
+    {
+      "label": "m",
+      "file_type": "code",
+      "source_file": "src/Layout.astro",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "src_layout_m",
+      "community": 3,
+      "norm_label": "m"
+    },
+    {
+      "label": "b",
+      "file_type": "code",
+      "source_file": "src/Layout.astro",
+      "source_location": "L17",
+      "_origin": "ast",
+      "id": "src_layout_b",
+      "community": 3,
+      "norm_label": "b"
+    },
+    {
+      "label": "languageRoutes",
+      "file_type": "code",
+      "source_file": "src/Layout.astro",
+      "source_location": "L18",
+      "_origin": "ast",
+      "id": "src_layout_languageroutes",
+      "community": 3,
+      "norm_label": "languageroutes"
+    },
+    {
+      "label": "../../LegalDocument.astro",
+      "file_type": "code",
+      "source_file": "src/LegalDocument.astro",
+      "source_location": "L1",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "id": "src_legaldocument",
+      "community": 9,
+      "norm_label": "../../legaldocument.astro"
+    },
+    {
+      "label": "m",
+      "file_type": "code",
+      "source_file": "src/LegalDocument.astro",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "src_legaldocument_m",
+      "community": 9,
+      "norm_label": "m"
+    },
+    {
+      "label": "../../legal/editions",
+      "file_type": "code",
+      "source_file": "src/legal/editions",
+      "confidence": "EXTRACTED",
+      "_origin": "ast",
+      "id": "c_users_zen_yashima_documents_silence_website_kinetic_campush_site_src_legal_editions",
+      "community": 9,
+      "norm_label": "../../legal/editions"
+    },
+    {
+      "label": "../../LegalIndex.astro",
+      "file_type": "code",
+      "source_file": "src/LegalIndex.astro",
+      "source_location": "L1",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "id": "src_legalindex",
+      "community": 3,
+      "norm_label": "../../legalindex.astro"
+    },
+    {
+      "label": "m",
+      "file_type": "code",
+      "source_file": "src/LegalIndex.astro",
+      "source_location": "L11",
+      "_origin": "ast",
+      "id": "src_legalindex_m",
+      "community": 3,
+      "norm_label": "m"
+    },
+    {
+      "label": "./assets/prizes/champion-box.png",
+      "file_type": "code",
+      "source_file": "src/assets/prizes/champion-box.png",
+      "confidence": "EXTRACTED",
+      "_origin": "ast",
+      "id": "c_users_zen_yashima_documents_silence_website_kinetic_campush_site_src_assets_prizes_champion_box_png",
+      "community": 20,
+      "norm_label": "./assets/prizes/champion-box.png"
+    },
+    {
+      "label": "./assets/prizes/power-box.png",
+      "file_type": "code",
+      "source_file": "src/assets/prizes/power-box.png",
+      "confidence": "EXTRACTED",
+      "_origin": "ast",
+      "id": "c_users_zen_yashima_documents_silence_website_kinetic_campush_site_src_assets_prizes_power_box_png",
+      "community": 20,
+      "norm_label": "./assets/prizes/power-box.png"
+    },
+    {
+      "label": "./assets/prizes/strength-box.png",
+      "file_type": "code",
+      "source_file": "src/assets/prizes/strength-box.png",
+      "confidence": "EXTRACTED",
+      "_origin": "ast",
+      "id": "c_users_zen_yashima_documents_silence_website_kinetic_campush_site_src_assets_prizes_strength_box_png",
+      "community": 20,
+      "norm_label": "./assets/prizes/strength-box.png"
+    },
+    {
+      "label": "./assets/prizes/wellness-box.png",
+      "file_type": "code",
+      "source_file": "src/assets/prizes/wellness-box.png",
+      "confidence": "EXTRACTED",
+      "_origin": "ast",
+      "id": "c_users_zen_yashima_documents_silence_website_kinetic_campush_site_src_assets_prizes_wellness_box_png",
+      "community": 20,
+      "norm_label": "./assets/prizes/wellness-box.png"
+    },
+    {
+      "label": "./assets/prizes/starter-box.png",
+      "file_type": "code",
+      "source_file": "src/assets/prizes/starter-box.png",
+      "confidence": "EXTRACTED",
+      "_origin": "ast",
+      "id": "c_users_zen_yashima_documents_silence_website_kinetic_campush_site_src_assets_prizes_starter_box_png",
+      "community": 20,
+      "norm_label": "./assets/prizes/starter-box.png"
+    },
+    {
+      "label": "env.d.ts",
+      "file_type": "code",
+      "source_file": "src/env.d.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_env_d",
+      "community": 7,
+      "norm_label": "env.d.ts"
+    },
+    {
+      "label": "header.ts",
+      "file_type": "code",
+      "source_file": "src/header.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_header_ts_src_header",
+      "community": 5,
+      "norm_label": "header.ts"
+    },
+    {
+      "label": "siteHeader",
+      "file_type": "code",
+      "source_file": "src/header.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_header_siteheader",
+      "community": 5,
+      "norm_label": "siteheader"
+    },
+    {
+      "label": "picker",
+      "file_type": "code",
+      "source_file": "src/header.ts",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "src_header_picker",
+      "community": 5,
+      "norm_label": "picker"
+    },
+    {
+      "label": "filter()",
+      "file_type": "code",
+      "source_file": "src/header.ts",
+      "source_location": "L42",
+      "_origin": "ast",
+      "id": "src_header_filter",
+      "community": 5,
+      "norm_label": "filter()"
+    },
+    {
+      "label": "preference",
+      "file_type": "code",
+      "source_file": "src/header.ts",
+      "source_location": "L93",
+      "_origin": "ast",
+      "id": "src_header_preference",
+      "community": 5,
+      "norm_label": "preference"
+    },
+    {
+      "label": "syncThemeButton()",
+      "file_type": "code",
+      "source_file": "src/header.ts",
+      "source_location": "L98",
+      "_origin": "ast",
+      "id": "src_header_syncthemebutton",
+      "community": 5,
+      "norm_label": "syncthemebutton()"
+    },
+    {
+      "label": "headerMotion",
+      "file_type": "code",
+      "source_file": "src/header.ts",
+      "source_location": "L123",
+      "_origin": "ast",
+      "id": "src_header_headermotion",
+      "community": 5,
+      "norm_label": "headermotion"
+    },
+    {
+      "label": "legal-messages.ts",
+      "file_type": "code",
+      "source_file": "src/i18n/legal-messages.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_i18n_legal_messages",
+      "community": 3,
+      "norm_label": "legal-messages.ts"
+    },
+    {
+      "label": "LegalMessages",
+      "file_type": "code",
+      "source_file": "src/i18n/legal-messages.ts",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "src_i18n_legal_messages_legalmessages",
+      "community": 3,
+      "norm_label": "legalmessages"
+    },
+    {
+      "label": "messages.ts",
+      "file_type": "code",
+      "source_file": "src/i18n/messages.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_i18n_messages",
+      "community": 3,
+      "norm_label": "messages.ts"
+    },
+    {
+      "label": "en",
+      "file_type": "code",
+      "source_file": "src/i18n/messages.ts",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "src_i18n_messages_en",
+      "community": 3,
+      "norm_label": "en"
+    },
+    {
+      "label": "Widen",
+      "file_type": "code",
+      "source_file": "src/i18n/messages.ts",
+      "source_location": "L152",
+      "_origin": "ast",
+      "id": "src_i18n_messages_widen",
+      "community": 3,
+      "norm_label": "widen"
+    },
+    {
+      "label": "Messages",
+      "file_type": "code",
+      "source_file": "src/i18n/messages.ts",
+      "source_location": "L153",
+      "_origin": "ast",
+      "id": "src_i18n_messages_messages",
+      "community": 3,
+      "norm_label": "messages"
+    },
+    {
+      "label": "locales",
+      "file_type": "code",
+      "source_file": "src/i18n/messages.ts",
+      "source_location": "L155",
+      "_origin": "ast",
+      "id": "src_i18n_messages_locales",
+      "community": 3,
+      "norm_label": "locales"
+    },
+    {
+      "label": "Locale",
+      "file_type": "code",
+      "source_file": "src/i18n/messages.ts",
+      "source_location": "L156",
+      "_origin": "ast",
+      "id": "src_i18n_messages_locale",
+      "community": 3,
+      "norm_label": "locale"
+    },
+    {
+      "label": "languageNames",
+      "file_type": "code",
+      "source_file": "src/i18n/messages.ts",
+      "source_location": "L157",
+      "_origin": "ast",
+      "id": "src_i18n_messages_languagenames",
+      "community": 3,
+      "norm_label": "languagenames"
+    },
+    {
+      "label": "languageOptions",
+      "file_type": "code",
+      "source_file": "src/i18n/messages.ts",
+      "source_location": "L165",
+      "_origin": "ast",
+      "id": "src_i18n_messages_languageoptions",
+      "community": 3,
+      "norm_label": "languageoptions"
+    },
+    {
+      "label": "useMessages()",
+      "file_type": "code",
+      "source_file": "src/i18n/messages.ts",
+      "source_location": "L195",
+      "_origin": "ast",
+      "id": "src_i18n_messages_usemessages",
+      "community": 3,
+      "norm_label": "usemessages()"
+    },
+    {
+      "label": "base",
+      "file_type": "code",
+      "source_file": "src/i18n/messages.ts",
+      "source_location": "L200",
+      "_origin": "ast",
+      "id": "src_i18n_messages_base",
+      "community": 3,
+      "norm_label": "base"
+    },
+    {
+      "label": "localizedPath()",
+      "file_type": "code",
+      "source_file": "src/i18n/messages.ts",
+      "source_location": "L201",
+      "_origin": "ast",
+      "id": "src_i18n_messages_localizedpath",
+      "community": 3,
+      "norm_label": "localizedpath()"
+    },
+    {
+      "label": "translations.ts",
+      "file_type": "code",
+      "source_file": "src/i18n/translations.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_i18n_translations",
+      "community": 3,
+      "norm_label": "translations.ts"
+    },
+    {
+      "label": "documents",
+      "file_type": "code",
+      "source_file": "src/legal/documents.mjs",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_legal_documents_documents",
+      "community": 11,
+      "norm_label": "documents"
+    },
+    {
+      "label": "isApproved()",
+      "file_type": "code",
+      "source_file": "src/legal/documents.mjs",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "src_legal_documents_isapproved",
+      "community": 11,
+      "norm_label": "isapproved()"
+    },
+    {
+      "label": "remarkLegalLinks()",
+      "file_type": "code",
+      "source_file": "src/legal/documents.mjs",
+      "source_location": "L41",
+      "_origin": "ast",
+      "id": "src_legal_documents_remarklegallinks",
+      "community": 11,
+      "norm_label": "remarklegallinks()"
+    },
+    {
+      "label": "editions.ts",
+      "file_type": "code",
+      "source_file": "src/legal/editions.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_legal_editions",
+      "community": 9,
+      "norm_label": "editions.ts"
+    },
+    {
+      "label": "Metadata",
+      "file_type": "code",
+      "source_file": "src/legal/editions.ts",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "src_legal_editions_metadata",
+      "community": 9,
+      "norm_label": "metadata"
+    },
+    {
+      "label": "modules",
+      "file_type": "code",
+      "source_file": "src/legal/editions.ts",
+      "source_location": "L13",
+      "_origin": "ast",
+      "id": "src_legal_editions_modules",
+      "community": 9,
+      "norm_label": "modules"
+    },
+    {
+      "label": "editions",
+      "file_type": "code",
+      "source_file": "src/legal/editions.ts",
+      "source_location": "L14",
+      "_origin": "ast",
+      "id": "src_legal_editions_editions",
+      "community": 9,
+      "norm_label": "editions"
+    },
+    {
+      "label": "motion.ts",
+      "file_type": "code",
+      "source_file": "src/motion.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_motion",
+      "community": 2,
+      "norm_label": "motion.ts"
+    },
+    {
+      "label": "el()",
+      "file_type": "code",
+      "source_file": "src/motion.ts",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "src_motion_el",
+      "community": 2,
+      "norm_label": "el()"
+    },
+    {
+      "label": "all()",
+      "file_type": "code",
+      "source_file": "src/motion.ts",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "src_motion_all",
+      "community": 2,
+      "norm_label": "all()"
+    },
+    {
+      "label": "closeMenu()",
+      "file_type": "code",
+      "source_file": "src/motion.ts",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "src_motion_closemenu",
+      "community": 2,
+      "norm_label": "closemenu()"
+    },
+    {
+      "label": "dialogMotion",
+      "file_type": "code",
+      "source_file": "src/motion.ts",
+      "source_location": "L18",
+      "_origin": "ast",
+      "id": "src_motion_dialogmotion",
+      "community": 2,
+      "norm_label": "dialogmotion"
+    },
+    {
+      "label": "dialogs",
+      "file_type": "code",
+      "source_file": "src/motion.ts",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "src_motion_dialogs",
+      "community": 2,
+      "norm_label": "dialogs"
+    },
+    {
+      "label": "closingDialogs",
+      "file_type": "code",
+      "source_file": "src/motion.ts",
+      "source_location": "L23",
+      "_origin": "ast",
+      "id": "src_motion_closingdialogs",
+      "community": 2,
+      "norm_label": "closingdialogs"
+    },
+    {
+      "label": "closeDialog()",
+      "file_type": "code",
+      "source_file": "src/motion.ts",
+      "source_location": "L24",
+      "_origin": "ast",
+      "id": "src_motion_closedialog",
+      "community": 2,
+      "norm_label": "closedialog()"
+    },
+    {
+      "label": "steps",
+      "file_type": "code",
+      "source_file": "src/motion.ts",
+      "source_location": "L113",
+      "_origin": "ast",
+      "id": "src_motion_steps",
+      "community": 2,
+      "norm_label": "steps"
+    },
+    {
+      "label": "select()",
+      "file_type": "code",
+      "source_file": "src/motion.ts",
+      "source_location": "L135",
+      "_origin": "ast",
+      "id": "src_motion_select",
+      "community": 2,
+      "norm_label": "select()"
+    },
+    {
+      "label": "toggle",
+      "file_type": "code",
+      "source_file": "src/motion.ts",
+      "source_location": "L140",
+      "_origin": "ast",
+      "id": "src_motion_toggle",
+      "community": 2,
+      "norm_label": "toggle"
+    },
+    {
+      "label": "gallery",
+      "file_type": "code",
+      "source_file": "src/motion.ts",
+      "source_location": "L145",
+      "_origin": "ast",
+      "id": "src_motion_gallery",
+      "community": 2,
+      "norm_label": "gallery"
+    },
+    {
+      "label": "reduced",
+      "file_type": "code",
+      "source_file": "src/motion.ts",
+      "source_location": "L146",
+      "_origin": "ast",
+      "id": "src_motion_reduced",
+      "community": 2,
+      "norm_label": "reduced"
+    },
+    {
+      "label": "404.astro",
+      "file_type": "code",
+      "source_file": "src/pages/404.astro",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_pages_404",
+      "community": 3,
+      "norm_label": "404.astro"
+    },
+    {
+      "label": "m",
+      "file_type": "code",
+      "source_file": "src/pages/404.astro",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "src_pages_404_m",
+      "community": 3,
+      "norm_label": "m"
+    },
+    {
+      "label": "[info].astro",
+      "file_type": "code",
+      "source_file": "src/pages/[info].astro",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_pages_info",
+      "community": 14,
+      "norm_label": "[info].astro"
+    },
+    {
+      "label": "getStaticPaths()",
+      "file_type": "code",
+      "source_file": "src/pages/[info].astro",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "src_pages_info_getstaticpaths",
+      "community": 14,
+      "norm_label": "getstaticpaths()"
+    },
+    {
+      "label": "[info].astro",
+      "file_type": "code",
+      "source_file": "src/pages/[lang]/[info].astro",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_pages_lang_info",
+      "community": 24,
+      "norm_label": "[info].astro"
+    },
+    {
+      "label": "getStaticPaths()",
+      "file_type": "code",
+      "source_file": "src/pages/[lang]/[info].astro",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "src_pages_lang_info_getstaticpaths",
+      "community": 24,
+      "norm_label": "getstaticpaths()"
+    },
+    {
+      "label": "index.astro",
+      "file_type": "code",
+      "source_file": "src/pages/[lang]/index.astro",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_pages_lang_index",
+      "community": 3,
+      "norm_label": "index.astro"
+    },
+    {
+      "label": "getStaticPaths()",
+      "file_type": "code",
+      "source_file": "src/pages/[lang]/index.astro",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "src_pages_lang_index_getstaticpaths",
+      "community": 3,
+      "norm_label": "getstaticpaths()"
+    },
+    {
+      "label": "[document].astro",
+      "file_type": "code",
+      "source_file": "src/pages/[lang]/legal/[document].astro",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_pages_lang_legal_document",
+      "community": 9,
+      "norm_label": "[document].astro"
+    },
+    {
+      "label": "getStaticPaths()",
+      "file_type": "code",
+      "source_file": "src/pages/[lang]/legal/[document].astro",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "src_pages_lang_legal_document_getstaticpaths",
+      "community": 9,
+      "norm_label": "getstaticpaths()"
+    },
+    {
+      "label": "index.astro",
+      "file_type": "code",
+      "source_file": "src/pages/[lang]/legal/index.astro",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_pages_lang_legal_index",
+      "community": 3,
+      "norm_label": "index.astro"
+    },
+    {
+      "label": "getStaticPaths()",
+      "file_type": "code",
+      "source_file": "src/pages/[lang]/legal/index.astro",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "src_pages_lang_legal_index_getstaticpaths",
+      "community": 3,
+      "norm_label": "getstaticpaths()"
+    },
+    {
+      "label": "index.astro",
+      "file_type": "code",
+      "source_file": "src/pages/index.astro",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_pages_index",
+      "community": 3,
+      "norm_label": "index.astro"
+    },
+    {
+      "label": "[document].astro",
+      "file_type": "code",
+      "source_file": "src/pages/legal/[document].astro",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_pages_legal_document",
+      "community": 9,
+      "norm_label": "[document].astro"
+    },
+    {
+      "label": "getStaticPaths()",
+      "file_type": "code",
+      "source_file": "src/pages/legal/[document].astro",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "src_pages_legal_document_getstaticpaths",
+      "community": 9,
+      "norm_label": "getstaticpaths()"
+    },
+    {
+      "label": "index.astro",
+      "file_type": "code",
+      "source_file": "src/pages/legal/index.astro",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_pages_legal_index",
+      "community": 3,
+      "norm_label": "index.astro"
+    },
+    {
+      "label": "robots.txt.ts",
+      "file_type": "code",
+      "source_file": "src/pages/robots.txt.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_pages_robots_txt",
+      "community": 21,
+      "norm_label": "robots.txt.ts"
+    },
+    {
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "src/pages/robots.txt.ts",
+      "source_location": "L2",
+      "_origin": "ast",
+      "id": "src_pages_robots_txt_get",
+      "community": 21,
+      "norm_label": "get()"
+    },
+    {
+      "label": "partners.ts",
+      "file_type": "code",
+      "source_file": "src/partners.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_partners",
+      "community": 6,
+      "norm_label": "partners.ts"
+    },
+    {
+      "label": "observer",
+      "file_type": "code",
+      "source_file": "src/partners.ts",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "src_partners_observer",
+      "community": 6,
+      "norm_label": "observer"
+    },
+    {
+      "label": "tsconfig.json",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "tsconfig",
+      "community": 10,
+      "norm_label": "tsconfig.json"
+    },
+    {
+      "label": "extends",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "tsconfig_extends",
+      "community": 10,
+      "norm_label": "extends"
+    },
+    {
+      "label": "include",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "tsconfig_include",
+      "community": 10,
+      "norm_label": "include"
+    },
+    {
+      "label": "README.md",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "readme",
+      "community": 8,
+      "norm_label": "readme.md"
+    },
+    {
+      "label": "CamPush site",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "readme_campush_site",
+      "community": 8,
+      "norm_label": "campush site"
+    },
+    {
+      "label": "Publish",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "readme_publish",
+      "community": 8,
+      "norm_label": "publish"
+    },
+    {
+      "label": "Verify",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L51",
+      "_origin": "ast",
+      "id": "readme_verify",
+      "community": 8,
+      "norm_label": "verify"
+    },
+    {
+      "label": "BRANDING.md",
+      "file_type": "document",
+      "source_file": "docs/BRANDING.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_branding",
+      "community": 13,
+      "norm_label": "branding.md"
+    },
+    {
+      "label": "Website branding assets",
+      "file_type": "document",
+      "source_file": "docs/BRANDING.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_branding_website_branding_assets",
+      "community": 13,
+      "norm_label": "website branding assets"
+    },
+    {
+      "label": "Fabric-print refinement",
+      "file_type": "document",
+      "source_file": "docs/BRANDING.md",
+      "source_location": "L13",
+      "_origin": "ast",
+      "id": "docs_branding_fabric_print_refinement",
+      "community": 13,
+      "norm_label": "fabric-print refinement"
+    },
+    {
+      "label": "GAME_ARTWORK.md",
+      "file_type": "document",
+      "source_file": "docs/GAME_ARTWORK.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_game_artwork",
+      "community": 8,
+      "norm_label": "game_artwork.md"
+    },
+    {
+      "label": "Game artwork",
+      "file_type": "document",
+      "source_file": "docs/GAME_ARTWORK.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_game_artwork_game_artwork",
+      "community": 8,
+      "norm_label": "game artwork"
+    },
+    {
+      "label": "Prompts",
+      "file_type": "document",
+      "source_file": "docs/GAME_ARTWORK.md",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "docs_game_artwork_prompts",
+      "community": 8,
+      "norm_label": "prompts"
+    },
+    {
+      "label": "plank_flight",
+      "file_type": "document",
+      "source_file": "docs/GAME_ARTWORK.md",
+      "source_location": "L11",
+      "_origin": "ast",
+      "id": "docs_game_artwork_plank_flight",
+      "community": 8,
+      "norm_label": "plank_flight"
+    },
+    {
+      "label": "pushup_duel",
+      "file_type": "document",
+      "source_file": "docs/GAME_ARTWORK.md",
+      "source_location": "L17",
+      "_origin": "ast",
+      "id": "docs_game_artwork_pushup_duel",
+      "community": 8,
+      "norm_label": "pushup_duel"
+    },
+    {
+      "label": "snow_tundra",
+      "file_type": "document",
+      "source_file": "docs/GAME_ARTWORK.md",
+      "source_location": "L23",
+      "_origin": "ast",
+      "id": "docs_game_artwork_snow_tundra",
+      "community": 8,
+      "norm_label": "snow_tundra"
+    },
+    {
+      "label": "rush_roof",
+      "file_type": "document",
+      "source_file": "docs/GAME_ARTWORK.md",
+      "source_location": "L29",
+      "_origin": "ast",
+      "id": "docs_game_artwork_rush_roof",
+      "community": 8,
+      "norm_label": "rush_roof"
+    },
+    {
+      "label": "pushup_competition",
+      "file_type": "document",
+      "source_file": "docs/GAME_ARTWORK.md",
+      "source_location": "L35",
+      "_origin": "ast",
+      "id": "docs_game_artwork_pushup_competition",
+      "community": 8,
+      "norm_label": "pushup_competition"
+    },
+    {
+      "label": "LEGAL.md",
+      "file_type": "document",
+      "source_file": "docs/LEGAL.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_legal",
+      "community": 8,
+      "norm_label": "legal.md"
+    },
+    {
+      "label": "Legal publishing",
+      "file_type": "document",
+      "source_file": "docs/LEGAL.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_legal_legal_publishing",
+      "community": 8,
+      "norm_label": "legal publishing"
+    },
+    {
+      "label": "PARTNERS.md",
+      "file_type": "document",
+      "source_file": "docs/PARTNERS.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_partners",
+      "community": 8,
+      "norm_label": "partners.md"
+    },
+    {
+      "label": "General partners",
+      "file_type": "document",
+      "source_file": "docs/PARTNERS.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_partners_general_partners",
+      "community": 8,
+      "norm_label": "general partners"
+    },
+    {
+      "label": "PRIZES.md",
+      "file_type": "document",
+      "source_file": "docs/PRIZES.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_prizes",
+      "community": 8,
+      "norm_label": "prizes.md"
+    },
+    {
+      "label": "Weekly competition prizes",
+      "file_type": "document",
+      "source_file": "docs/PRIZES.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_prizes_weekly_competition_prizes",
+      "community": 8,
+      "norm_label": "weekly competition prizes"
+    },
+    {
+      "label": "privacy-policy.ru.md",
+      "file_type": "document",
+      "source_file": "src/legal/editions/privacy-policy.ru.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_legal_editions_privacy_policy_ru",
+      "community": 1,
+      "norm_label": "privacy-policy.ru.md"
+    },
+    {
+      "label": "1. \u041a\u0442\u043e \u043e\u0431\u0440\u0430\u0431\u0430\u0442\u044b\u0432\u0430\u0435\u0442 \u0434\u0430\u043d\u043d\u044b\u0435",
+      "file_type": "document",
+      "source_file": "src/legal/editions/privacy-policy.ru.md",
+      "source_location": "L10",
+      "_origin": "ast",
+      "id": "src_legal_editions_privacy_policy_ru_1_\u043a\u0442\u043e_\u043e\u0431\u0440\u0430\u0431\u0430\u0442\u044b\u0432\u0430\u0435\u0442_\u0434\u0430\u043d\u043d\u044b\u0435",
+      "community": 1,
+      "norm_label": "1. \u043a\u0442\u043e \u043e\u0431\u0440\u0430\u0431\u0430\u0442\u044b\u0432\u0430\u0435\u0442 \u0434\u0430\u043d\u043d\u044b\u0435"
+    },
+    {
+      "label": "2. \u041a\u0430\u043a\u0438\u0435 \u0434\u0430\u043d\u043d\u044b\u0435 \u0438\u0441\u043f\u043e\u043b\u044c\u0437\u0443\u044e\u0442\u0441\u044f \u0438 \u0434\u043b\u044f \u0447\u0435\u0433\u043e",
+      "file_type": "document",
+      "source_file": "src/legal/editions/privacy-policy.ru.md",
+      "source_location": "L14",
+      "_origin": "ast",
+      "id": "src_legal_editions_privacy_policy_ru_2_\u043a\u0430\u043a\u0438\u0435_\u0434\u0430\u043d\u043d\u044b\u0435_\u0438\u0441\u043f\u043e\u043b\u044c\u0437\u0443\u044e\u0442\u0441\u044f_\u0438_\u0434\u043b\u044f_\u0447\u0435\u0433\u043e",
+      "community": 1,
+      "norm_label": "2. \u043a\u0430\u043a\u0438\u0435 \u0434\u0430\u043d\u043d\u044b\u0435 \u0438\u0441\u043f\u043e\u043b\u044c\u0437\u0443\u044e\u0442\u0441\u044f \u0438 \u0434\u043b\u044f \u0447\u0435\u0433\u043e"
+    },
+    {
+      "label": "3. \u041a\u0430\u043c\u0435\u0440\u0430, \u0438\u0433\u0440\u043e\u0432\u044b\u0435 \u0434\u0430\u043d\u043d\u044b\u0435 \u0438 \u0432\u0438\u0434\u0435\u043e\u0437\u0432\u043e\u043d\u043a\u0438",
+      "file_type": "document",
+      "source_file": "src/legal/editions/privacy-policy.ru.md",
+      "source_location": "L26",
+      "_origin": "ast",
+      "id": "src_legal_editions_privacy_policy_ru_3_\u043a\u0430\u043c\u0435\u0440\u0430_\u0438\u0433\u0440\u043e\u0432\u044b\u0435_\u0434\u0430\u043d\u043d\u044b\u0435_\u0438_\u0432\u0438\u0434\u0435\u043e\u0437\u0432\u043e\u043d\u043a\u0438",
+      "community": 1,
+      "norm_label": "3. \u043a\u0430\u043c\u0435\u0440\u0430, \u0438\u0433\u0440\u043e\u0432\u044b\u0435 \u0434\u0430\u043d\u043d\u044b\u0435 \u0438 \u0432\u0438\u0434\u0435\u043e\u0437\u0432\u043e\u043d\u043a\u0438"
+    },
+    {
+      "label": "4. \u0412\u0438\u0434\u0438\u043c\u043e\u0441\u0442\u044c \u0438 \u043f\u043e\u043b\u0443\u0447\u0430\u0442\u0435\u043b\u0438",
+      "file_type": "document",
+      "source_file": "src/legal/editions/privacy-policy.ru.md",
+      "source_location": "L36",
+      "_origin": "ast",
+      "id": "src_legal_editions_privacy_policy_ru_4_\u0432\u0438\u0434\u0438\u043c\u043e\u0441\u0442\u044c_\u0438_\u043f\u043e\u043b\u0443\u0447\u0430\u0442\u0435\u043b\u0438",
+      "community": 1,
+      "norm_label": "4. \u0432\u0438\u0434\u0438\u043c\u043e\u0441\u0442\u044c \u0438 \u043f\u043e\u043b\u0443\u0447\u0430\u0442\u0435\u043b\u0438"
+    },
+    {
+      "label": "5. \u041f\u0440\u0430\u0432\u0430 \u0438 \u0431\u0435\u0437\u043e\u043f\u0430\u0441\u043d\u043e\u0441\u0442\u044c",
+      "file_type": "document",
+      "source_file": "src/legal/editions/privacy-policy.ru.md",
+      "source_location": "L46",
+      "_origin": "ast",
+      "id": "src_legal_editions_privacy_policy_ru_5_\u043f\u0440\u0430\u0432\u0430_\u0438_\u0431\u0435\u0437\u043e\u043f\u0430\u0441\u043d\u043e\u0441\u0442\u044c",
+      "community": 1,
+      "norm_label": "5. \u043f\u0440\u0430\u0432\u0430 \u0438 \u0431\u0435\u0437\u043e\u043f\u0430\u0441\u043d\u043e\u0441\u0442\u044c"
+    },
+    {
+      "label": "terms-of-service.ru.md",
+      "file_type": "document",
+      "source_file": "src/legal/editions/terms-of-service.ru.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_legal_editions_terms_of_service_ru",
+      "community": 1,
+      "norm_label": "terms-of-service.ru.md"
+    },
+    {
+      "label": "1. \u0418\u0441\u043f\u043e\u043b\u043d\u0438\u0442\u0435\u043b\u044c \u0438 \u043f\u0440\u0438\u043d\u044f\u0442\u0438\u0435 \u0443\u0441\u043b\u043e\u0432\u0438\u0439",
+      "file_type": "document",
+      "source_file": "src/legal/editions/terms-of-service.ru.md",
+      "source_location": "L10",
+      "_origin": "ast",
+      "id": "src_legal_editions_terms_of_service_ru_1_\u0438\u0441\u043f\u043e\u043b\u043d\u0438\u0442\u0435\u043b\u044c_\u0438_\u043f\u0440\u0438\u043d\u044f\u0442\u0438\u0435_\u0443\u0441\u043b\u043e\u0432\u0438\u0439",
+      "community": 1,
+      "norm_label": "1. \u0438\u0441\u043f\u043e\u043b\u043d\u0438\u0442\u0435\u043b\u044c \u0438 \u043f\u0440\u0438\u043d\u044f\u0442\u0438\u0435 \u0443\u0441\u043b\u043e\u0432\u0438\u0438"
+    },
+    {
+      "label": "2. \u0427\u0442\u043e \u0432\u0445\u043e\u0434\u0438\u0442 \u0432 \u0441\u0435\u0440\u0432\u0438\u0441",
+      "file_type": "document",
+      "source_file": "src/legal/editions/terms-of-service.ru.md",
+      "source_location": "L14",
+      "_origin": "ast",
+      "id": "src_legal_editions_terms_of_service_ru_2_\u0447\u0442\u043e_\u0432\u0445\u043e\u0434\u0438\u0442_\u0432_\u0441\u0435\u0440\u0432\u0438\u0441",
+      "community": 1,
+      "norm_label": "2. \u0447\u0442\u043e \u0432\u0445\u043e\u0434\u0438\u0442 \u0432 \u0441\u0435\u0440\u0432\u0438\u0441"
+    },
+    {
+      "label": "3. \u0415\u0436\u0435\u043d\u0435\u0434\u0435\u043b\u044c\u043d\u044b\u0435 \u0441\u043e\u0440\u0435\u0432\u043d\u043e\u0432\u0430\u043d\u0438\u044f",
+      "file_type": "document",
+      "source_file": "src/legal/editions/terms-of-service.ru.md",
+      "source_location": "L22",
+      "_origin": "ast",
+      "id": "src_legal_editions_terms_of_service_ru_3_\u0435\u0436\u0435\u043d\u0435\u0434\u0435\u043b\u044c\u043d\u044b\u0435_\u0441\u043e\u0440\u0435\u0432\u043d\u043e\u0432\u0430\u043d\u0438\u044f",
+      "community": 1,
+      "norm_label": "3. \u0435\u0436\u0435\u043d\u0435\u0434\u0435\u043b\u044c\u043d\u044b\u0435 \u0441\u043e\u0440\u0435\u0432\u043d\u043e\u0432\u0430\u043d\u0438\u044f"
+    },
+    {
+      "label": "4. \u0418\u0437\u043c\u0435\u043d\u0435\u043d\u0438\u0435 \u0441\u0435\u0440\u0432\u0438\u0441\u0430 \u0438 \u0434\u043e\u0433\u043e\u0432\u043e\u0440\u0430",
+      "file_type": "document",
+      "source_file": "src/legal/editions/terms-of-service.ru.md",
+      "source_location": "L28",
+      "_origin": "ast",
+      "id": "src_legal_editions_terms_of_service_ru_4_\u0438\u0437\u043c\u0435\u043d\u0435\u043d\u0438\u0435_\u0441\u0435\u0440\u0432\u0438\u0441\u0430_\u0438_\u0434\u043e\u0433\u043e\u0432\u043e\u0440\u0430",
+      "community": 1,
+      "norm_label": "4. \u0438\u0437\u043c\u0435\u043d\u0435\u043d\u0438\u0435 \u0441\u0435\u0440\u0432\u0438\u0441\u0430 \u0438 \u0434\u043e\u0433\u043e\u0432\u043e\u0440\u0430"
+    },
+    {
+      "label": "5. \u041f\u043e\u0434\u0434\u0435\u0440\u0436\u043a\u0430, \u043f\u0440\u0435\u0442\u0435\u043d\u0437\u0438\u0438 \u0438 \u0437\u0430\u043a\u043e\u043d",
+      "file_type": "document",
+      "source_file": "src/legal/editions/terms-of-service.ru.md",
+      "source_location": "L34",
+      "_origin": "ast",
+      "id": "src_legal_editions_terms_of_service_ru_5_\u043f\u043e\u0434\u0434\u0435\u0440\u0436\u043a\u0430_\u043f\u0440\u0435\u0442\u0435\u043d\u0437\u0438\u0438_\u0438_\u0437\u0430\u043a\u043e\u043d",
+      "community": 1,
+      "norm_label": "5. \u043f\u043e\u0434\u0434\u0435\u0440\u0436\u043a\u0430, \u043f\u0440\u0435\u0442\u0435\u043d\u0437\u0438\u0438 \u0438 \u0437\u0430\u043a\u043e\u043d"
+    },
+    {
+      "label": "terms-of-use.ru.md",
+      "file_type": "document",
+      "source_file": "src/legal/editions/terms-of-use.ru.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_legal_editions_terms_of_use_ru",
+      "community": 1,
+      "norm_label": "terms-of-use.ru.md"
+    },
+    {
+      "label": "1. \u0410\u043a\u043a\u0430\u0443\u043d\u0442 \u0438 \u0434\u043e\u0441\u0442\u0443\u043f",
+      "file_type": "document",
+      "source_file": "src/legal/editions/terms-of-use.ru.md",
+      "source_location": "L10",
+      "_origin": "ast",
+      "id": "src_legal_editions_terms_of_use_ru_1_\u0430\u043a\u043a\u0430\u0443\u043d\u0442_\u0438_\u0434\u043e\u0441\u0442\u0443\u043f",
+      "community": 1,
+      "norm_label": "1. \u0430\u043a\u043a\u0430\u0443\u043d\u0442 \u0438 \u0434\u043e\u0441\u0442\u0443\u043f"
+    },
+    {
+      "label": "2. \u0414\u043e\u043f\u0443\u0441\u0442\u0438\u043c\u043e\u0435 \u0438\u0441\u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u043d\u0438\u0435",
+      "file_type": "document",
+      "source_file": "src/legal/editions/terms-of-use.ru.md",
+      "source_location": "L20",
+      "_origin": "ast",
+      "id": "src_legal_editions_terms_of_use_ru_2_\u0434\u043e\u043f\u0443\u0441\u0442\u0438\u043c\u043e\u0435_\u0438\u0441\u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u043d\u0438\u0435",
+      "community": 1,
+      "norm_label": "2. \u0434\u043e\u043f\u0443\u0441\u0442\u0438\u043c\u043e\u0435 \u0438\u0441\u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u043d\u0438\u0435"
+    },
+    {
+      "label": "3. \u041e\u0433\u0440\u0430\u043d\u0438\u0447\u0435\u043d\u0438\u0435 \u0434\u043e\u0441\u0442\u0443\u043f\u0430 \u0438 \u043f\u0435\u0440\u0435\u0441\u043c\u043e\u0442\u0440",
+      "file_type": "document",
+      "source_file": "src/legal/editions/terms-of-use.ru.md",
+      "source_location": "L26",
+      "_origin": "ast",
+      "id": "src_legal_editions_terms_of_use_ru_3_\u043e\u0433\u0440\u0430\u043d\u0438\u0447\u0435\u043d\u0438\u0435_\u0434\u043e\u0441\u0442\u0443\u043f\u0430_\u0438_\u043f\u0435\u0440\u0435\u0441\u043c\u043e\u0442\u0440",
+      "community": 1,
+      "norm_label": "3. \u043e\u0433\u0440\u0430\u043d\u0438\u0447\u0435\u043d\u0438\u0435 \u0434\u043e\u0441\u0442\u0443\u043f\u0430 \u0438 \u043f\u0435\u0440\u0435\u0441\u043c\u043e\u0442\u0440"
+    },
+    {
+      "label": "\u041f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0435. \u0413\u0435\u043e\u0433\u0440\u0430\u0444\u0438\u044f \u0440\u0435\u0433\u0438\u0441\u0442\u0440\u0430\u0446\u0438\u0438 \u043d\u0430 \u0437\u0430\u043f\u0443\u0441\u043a\u0435",
+      "file_type": "document",
+      "source_file": "src/legal/editions/terms-of-use.ru.md",
+      "source_location": "L30",
+      "_origin": "ast",
+      "id": "src_legal_editions_terms_of_use_ru_\u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0435_\u0433\u0435\u043e\u0433\u0440\u0430\u0444\u0438\u044f_\u0440\u0435\u0433\u0438\u0441\u0442\u0440\u0430\u0446\u0438\u0438_\u043d\u0430_\u0437\u0430\u043f\u0443\u0441\u043a\u0435",
+      "community": 1,
+      "norm_label": "\u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0435. \u0433\u0435\u043e\u0433\u0440\u0430\u0444\u0438\u044f \u0440\u0435\u0433\u0438\u0441\u0442\u0440\u0430\u0446\u0438\u0438 \u043d\u0430 \u0437\u0430\u043f\u0443\u0441\u043a\u0435"
+    },
+    {
+      "label": "weekly-competition.ru.md",
+      "file_type": "document",
+      "source_file": "src/legal/editions/weekly-competition.ru.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_legal_editions_weekly_competition_ru",
+      "community": 1,
+      "norm_label": "weekly-competition.ru.md"
+    },
+    {
+      "label": "1. \u041e\u0440\u0433\u0430\u043d\u0438\u0437\u0430\u0442\u043e\u0440 \u0438 \u043e\u0431\u044a\u044f\u0432\u043b\u0435\u043d\u0438\u0435 \u043d\u0435\u0434\u0435\u043b\u0438",
+      "file_type": "document",
+      "source_file": "src/legal/editions/weekly-competition.ru.md",
+      "source_location": "L10",
+      "_origin": "ast",
+      "id": "src_legal_editions_weekly_competition_ru_1_\u043e\u0440\u0433\u0430\u043d\u0438\u0437\u0430\u0442\u043e\u0440_\u0438_\u043e\u0431\u044a\u044f\u0432\u043b\u0435\u043d\u0438\u0435_\u043d\u0435\u0434\u0435\u043b\u0438",
+      "community": 1,
+      "norm_label": "1. \u043e\u0440\u0433\u0430\u043d\u0438\u0437\u0430\u0442\u043e\u0440 \u0438 \u043e\u0431\u044a\u044f\u0432\u043b\u0435\u043d\u0438\u0435 \u043d\u0435\u0434\u0435\u043b\u0438"
+    },
+    {
+      "label": "2. \u0414\u043e\u043f\u0443\u0441\u043a",
+      "file_type": "document",
+      "source_file": "src/legal/editions/weekly-competition.ru.md",
+      "source_location": "L24",
+      "_origin": "ast",
+      "id": "src_legal_editions_weekly_competition_ru_2_\u0434\u043e\u043f\u0443\u0441\u043a",
+      "community": 1,
+      "norm_label": "2. \u0434\u043e\u043f\u0443\u0441\u043a"
+    },
+    {
+      "label": "3. \u0420\u0435\u0437\u0443\u043b\u044c\u0442\u0430\u0442\u044b \u0438 \u043f\u044f\u0442\u044c \u043f\u0440\u0438\u0437\u043e\u0432\u044b\u0445 \u043c\u0435\u0441\u0442",
+      "file_type": "document",
+      "source_file": "src/legal/editions/weekly-competition.ru.md",
+      "source_location": "L28",
+      "_origin": "ast",
+      "id": "src_legal_editions_weekly_competition_ru_3_\u0440\u0435\u0437\u0443\u043b\u044c\u0442\u0430\u0442\u044b_\u0438_\u043f\u044f\u0442\u044c_\u043f\u0440\u0438\u0437\u043e\u0432\u044b\u0445_\u043c\u0435\u0441\u0442",
+      "community": 1,
+      "norm_label": "3. \u0440\u0435\u0437\u0443\u043b\u044c\u0442\u0430\u0442\u044b \u0438 \u043f\u044f\u0442\u044c \u043f\u0440\u0438\u0437\u043e\u0432\u044b\u0445 \u043c\u0435\u0441\u0442"
+    },
+    {
+      "label": "4. \u0423\u0432\u0435\u0434\u043e\u043c\u043b\u0435\u043d\u0438\u0435, \u0434\u043e\u0441\u0442\u0430\u0432\u043a\u0430 \u0438 \u0440\u0430\u0441\u0445\u043e\u0434\u044b",
+      "file_type": "document",
+      "source_file": "src/legal/editions/weekly-competition.ru.md",
+      "source_location": "L34",
+      "_origin": "ast",
+      "id": "src_legal_editions_weekly_competition_ru_4_\u0443\u0432\u0435\u0434\u043e\u043c\u043b\u0435\u043d\u0438\u0435_\u0434\u043e\u0441\u0442\u0430\u0432\u043a\u0430_\u0438_\u0440\u0430\u0441\u0445\u043e\u0434\u044b",
+      "community": 1,
+      "norm_label": "4. \u0443\u0432\u0435\u0434\u043e\u043c\u043b\u0435\u043d\u0438\u0435, \u0434\u043e\u0441\u0442\u0430\u0432\u043a\u0430 \u0438 \u0440\u0430\u0441\u0445\u043e\u0434\u044b"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "astro.config.mjs",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "astro_config",
+      "target": "astro_config_site_url_base_path",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "astro.config.mjs",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "astro_config",
+      "target": "src_legal_documents",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "astro.config.mjs",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "astro_config",
+      "target": "src_legal_documents_remarklegallinks",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "language-smoke.mjs",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "language_smoke",
+      "target": "language_smoke_base",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "language-smoke.mjs",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "language_smoke",
+      "target": "language_smoke_pathfor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "legal-smoke.mjs",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "legal_smoke",
+      "target": "legal_smoke_base",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "legal-smoke.mjs",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "legal_smoke",
+      "target": "legal_smoke_checkedlinks",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "legal-smoke.mjs",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "legal_smoke",
+      "target": "legal_smoke_russianbodies",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "legal-smoke.mjs",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "legal_smoke",
+      "target": "src_legal_documents",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "legal-smoke.mjs",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "legal_smoke",
+      "target": "src_legal_documents_documents",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "legal.test.mjs",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "legal_test",
+      "target": "legal_test_approved",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "legal.test.mjs",
+      "source_location": "L57",
+      "weight": 1.0,
+      "source": "legal_test",
+      "target": "legal_test_scan",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "legal.test.mjs",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "legal_test",
+      "target": "src_legal_documents",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "legal.test.mjs",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "legal_test",
+      "target": "src_legal_documents_documents",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "legal.test.mjs",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "legal_test",
+      "target": "src_legal_documents_isapproved",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "legal.test.mjs",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "legal_test",
+      "target": "src_legal_documents_remarklegallinks",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "package",
+      "target": "package_author",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "package",
+      "target": "package_dependencies",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "package",
+      "target": "package_description",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "package",
+      "target": "package_devdependencies",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "package",
+      "target": "package_keywords",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "package",
+      "target": "package_name",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "package",
+      "target": "package_private",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "package",
+      "target": "package_scripts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "package",
+      "target": "package_type",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "package",
+      "target": "package_version",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "package_scripts",
+      "target": "package_scripts_build",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "package_scripts",
+      "target": "package_scripts_dev",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "package_scripts",
+      "target": "package_scripts_preview",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "package_scripts",
+      "target": "package_scripts_test",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "package_scripts",
+      "target": "package_scripts_test_language",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "package_scripts",
+      "target": "package_scripts_test_legal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "package_dependencies",
+      "target": "package_dependencies_astro",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "package_dependencies",
+      "target": "package_dependencies_astrojs_sitemap",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "package_dependencies",
+      "target": "package_dependencies_fontsource_barlow_condensed",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "package_dependencies",
+      "target": "package_dependencies_fontsource_variable_space_grotesk",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "package_dependencies",
+      "target": "package_dependencies_gsap",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "package_dependencies",
+      "target": "package_dependencies_lucide_astro",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "package_dependencies",
+      "target": "package_dependencies_sharp",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "package_devdependencies",
+      "target": "package_devdependencies_playwright",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "package_devdependencies",
+      "target": "package_devdependencies_prettier",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "package_devdependencies",
+      "target": "package_devdependencies_prettier_plugin_astro",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "smoke.mjs",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "smoke",
+      "target": "smoke_base",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "smoke.mjs",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "smoke",
+      "target": "smoke_home",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "smoke.mjs",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "smoke",
+      "target": "smoke_languages",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Footer.astro",
+      "source": "src_footer",
+      "target": "c_users_zen_yashima_documents_silence_website_kinetic_campush_site_src_i18n_messages",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Footer.astro",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_footer",
+      "target": "src_legal_documents",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Footer.astro",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_footer",
+      "target": "src_legal_documents_documents",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Home.astro",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_home",
+      "target": "src_footer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/LegalDocument.astro",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_legaldocument",
+      "target": "src_footer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/LegalIndex.astro",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_legalindex",
+      "target": "src_footer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Header.astro",
+      "source": "src_header_astro_src_header",
+      "target": "c_users_zen_yashima_documents_silence_website_kinetic_campush_site_src_i18n_messages",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Home.astro",
+      "source": "src_home",
+      "target": "c_users_zen_yashima_documents_silence_website_kinetic_campush_site_src_i18n_messages",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Info.astro",
+      "source": "src_info",
+      "target": "c_users_zen_yashima_documents_silence_website_kinetic_campush_site_src_i18n_messages",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/LegalDocument.astro",
+      "source": "src_legaldocument",
+      "target": "c_users_zen_yashima_documents_silence_website_kinetic_campush_site_src_i18n_messages",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/LegalIndex.astro",
+      "source": "src_legalindex",
+      "target": "c_users_zen_yashima_documents_silence_website_kinetic_campush_site_src_i18n_messages",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/404.astro",
+      "source": "src_pages_404",
+      "target": "c_users_zen_yashima_documents_silence_website_kinetic_campush_site_src_i18n_messages",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/[info].astro",
+      "source": "src_pages_info",
+      "target": "c_users_zen_yashima_documents_silence_website_kinetic_campush_site_src_i18n_messages",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/[lang]/index.astro",
+      "source": "src_pages_lang_index",
+      "target": "c_users_zen_yashima_documents_silence_website_kinetic_campush_site_src_i18n_messages",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/[lang]/[info].astro",
+      "source": "src_pages_lang_info",
+      "target": "c_users_zen_yashima_documents_silence_website_kinetic_campush_site_src_i18n_messages",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/[lang]/legal/[document].astro",
+      "source": "src_pages_lang_legal_document",
+      "target": "c_users_zen_yashima_documents_silence_website_kinetic_campush_site_src_i18n_messages",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/[lang]/legal/index.astro",
+      "source": "src_pages_lang_legal_index",
+      "target": "c_users_zen_yashima_documents_silence_website_kinetic_campush_site_src_i18n_messages",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Prizes.astro",
+      "source": "src_prizes",
+      "target": "c_users_zen_yashima_documents_silence_website_kinetic_campush_site_src_i18n_messages",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/legal/documents.mjs",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "src_legal_documents",
+      "target": "src_legal_documents_documents",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/legal/documents.mjs",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "src_legal_documents",
+      "target": "src_legal_documents_isapproved",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/legal/documents.mjs",
+      "source_location": "L41",
+      "weight": 1.0,
+      "source": "src_legal_documents",
+      "target": "src_legal_documents_remarklegallinks",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/legal/editions.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "src_legal_editions",
+      "target": "src_legal_documents",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/GameImage.astro",
+      "source": "src_gameimage",
+      "target": "astro_assets",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/GameImage.astro",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_gameimage",
+      "target": "c_users_zen_yashima_documents_silence_website_kinetic_campush_site_src_assets_games_plank_flight_png",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/GameImage.astro",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "src_gameimage",
+      "target": "c_users_zen_yashima_documents_silence_website_kinetic_campush_site_src_assets_games_pushup_competition_png",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/GameImage.astro",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_gameimage",
+      "target": "c_users_zen_yashima_documents_silence_website_kinetic_campush_site_src_assets_games_pushup_duel_png",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/GameImage.astro",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "src_gameimage",
+      "target": "c_users_zen_yashima_documents_silence_website_kinetic_campush_site_src_assets_games_rush_roof_png",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/GameImage.astro",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_gameimage",
+      "target": "c_users_zen_yashima_documents_silence_website_kinetic_campush_site_src_assets_games_snow_tundra_png",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/GameImage.astro",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "src_gameimage",
+      "target": "src_gameimage_imagemetadata",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Home.astro",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_home",
+      "target": "src_gameimage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Prizes.astro",
+      "source": "src_prizes",
+      "target": "astro_assets",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Header.astro",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_header_astro_src_header",
+      "target": "src_i18n_messages",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Header.astro",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_header_astro_src_header",
+      "target": "src_i18n_messages_base",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Header.astro",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_header_astro_src_header",
+      "target": "src_i18n_messages_languagenames",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Header.astro",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_header_astro_src_header",
+      "target": "src_i18n_messages_languageoptions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Header.astro",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_header_astro_src_header",
+      "target": "src_i18n_messages_locale",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Header.astro",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_header_astro_src_header",
+      "target": "src_i18n_messages_locales",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Header.astro",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_header_astro_src_header",
+      "target": "src_i18n_messages_localizedpath",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Header.astro",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_header_astro_src_header",
+      "target": "src_i18n_messages_usemessages",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Home.astro",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_home",
+      "target": "src_i18n_messages",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Home.astro",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_home",
+      "target": "src_i18n_messages_base",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Home.astro",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_home",
+      "target": "src_i18n_messages_locale",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Home.astro",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_home",
+      "target": "src_i18n_messages_usemessages",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Home.astro",
+      "source": "src_home",
+      "target": "src_layout",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Home.astro",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_home",
+      "target": "src_prizes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/index.astro",
+      "source": "src_pages_index",
+      "target": "src_home",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/[lang]/index.astro",
+      "source": "src_pages_lang_index",
+      "target": "src_home",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Info.astro",
+      "source": "src_info",
+      "target": "src_layout",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Layout.astro",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_layout",
+      "target": "src_i18n_messages",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Layout.astro",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_layout",
+      "target": "src_i18n_messages_locale",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Layout.astro",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_layout",
+      "target": "src_i18n_messages_locales",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Layout.astro",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_layout",
+      "target": "src_i18n_messages_localizedpath",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Layout.astro",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_layout",
+      "target": "src_i18n_messages_usemessages",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Layout.astro",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "src_layout",
+      "target": "src_layout_b",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Layout.astro",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "src_layout",
+      "target": "src_layout_languageroutes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Layout.astro",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "src_layout",
+      "target": "src_layout_m",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/LegalDocument.astro",
+      "source": "src_legaldocument",
+      "target": "src_layout",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/LegalIndex.astro",
+      "source": "src_legalindex",
+      "target": "src_layout",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/404.astro",
+      "source": "src_pages_404",
+      "target": "src_layout",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Prizes.astro",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_prizes",
+      "target": "c_users_zen_yashima_documents_silence_website_kinetic_campush_site_src_assets_prizes_champion_box_png",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Prizes.astro",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_prizes",
+      "target": "c_users_zen_yashima_documents_silence_website_kinetic_campush_site_src_assets_prizes_power_box_png",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Prizes.astro",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "src_prizes",
+      "target": "c_users_zen_yashima_documents_silence_website_kinetic_campush_site_src_assets_prizes_starter_box_png",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Prizes.astro",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "src_prizes",
+      "target": "c_users_zen_yashima_documents_silence_website_kinetic_campush_site_src_assets_prizes_strength_box_png",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Prizes.astro",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "src_prizes",
+      "target": "c_users_zen_yashima_documents_silence_website_kinetic_campush_site_src_assets_prizes_wellness_box_png",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Prizes.astro",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_prizes",
+      "target": "src_i18n_messages",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Prizes.astro",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_prizes",
+      "target": "src_i18n_messages_locale",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Prizes.astro",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_prizes",
+      "target": "src_i18n_messages_localizedpath",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Prizes.astro",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_prizes",
+      "target": "src_i18n_messages_usemessages",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Info.astro",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_info",
+      "target": "src_i18n_messages",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Info.astro",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_info",
+      "target": "src_i18n_messages_locale",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Info.astro",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_info",
+      "target": "src_i18n_messages_localizedpath",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Info.astro",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_info",
+      "target": "src_i18n_messages_usemessages",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Info.astro",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "src_info",
+      "target": "src_info_m",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/LegalDocument.astro",
+      "source": "src_legaldocument",
+      "target": "c_users_zen_yashima_documents_silence_website_kinetic_campush_site_src_legal_editions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/LegalDocument.astro",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_legaldocument",
+      "target": "src_i18n_messages",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/LegalDocument.astro",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_legaldocument",
+      "target": "src_i18n_messages_base",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/LegalDocument.astro",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_legaldocument",
+      "target": "src_i18n_messages_locale",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/LegalDocument.astro",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_legaldocument",
+      "target": "src_i18n_messages_localizedpath",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/LegalDocument.astro",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_legaldocument",
+      "target": "src_i18n_messages_usemessages",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/LegalDocument.astro",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_legaldocument",
+      "target": "src_legal_editions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/LegalDocument.astro",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_legaldocument",
+      "target": "src_legal_editions_editions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/LegalDocument.astro",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "src_legaldocument",
+      "target": "src_legaldocument_m",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/[lang]/legal/[document].astro",
+      "source": "src_pages_lang_legal_document",
+      "target": "src_legaldocument",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/legal/[document].astro",
+      "source": "src_pages_legal_document",
+      "target": "src_legaldocument",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/LegalIndex.astro",
+      "source": "src_legalindex",
+      "target": "c_users_zen_yashima_documents_silence_website_kinetic_campush_site_src_legal_editions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/[lang]/legal/[document].astro",
+      "source": "src_pages_lang_legal_document",
+      "target": "c_users_zen_yashima_documents_silence_website_kinetic_campush_site_src_legal_editions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/legal/[document].astro",
+      "source": "src_pages_legal_document",
+      "target": "c_users_zen_yashima_documents_silence_website_kinetic_campush_site_src_legal_editions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/LegalIndex.astro",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_legalindex",
+      "target": "src_i18n_messages",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/LegalIndex.astro",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_legalindex",
+      "target": "src_i18n_messages_locale",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/LegalIndex.astro",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_legalindex",
+      "target": "src_i18n_messages_localizedpath",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/LegalIndex.astro",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_legalindex",
+      "target": "src_i18n_messages_usemessages",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/LegalIndex.astro",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_legalindex",
+      "target": "src_legal_editions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/LegalIndex.astro",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_legalindex",
+      "target": "src_legal_editions_editions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/LegalIndex.astro",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "src_legalindex",
+      "target": "src_legalindex_m",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/[lang]/legal/index.astro",
+      "source": "src_pages_lang_legal_index",
+      "target": "src_legalindex",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/legal/index.astro",
+      "source": "src_pages_legal_index",
+      "target": "src_legalindex",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/header.ts",
+      "source_location": "L42",
+      "weight": 1.0,
+      "source": "src_header_ts_src_header",
+      "target": "src_header_filter",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/header.ts",
+      "source_location": "L123",
+      "weight": 1.0,
+      "source": "src_header_ts_src_header",
+      "target": "src_header_headermotion",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/header.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "src_header_ts_src_header",
+      "target": "src_header_picker",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/header.ts",
+      "source_location": "L93",
+      "weight": 1.0,
+      "source": "src_header_ts_src_header",
+      "target": "src_header_preference",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/header.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "src_header_ts_src_header",
+      "target": "src_header_siteheader",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/header.ts",
+      "source_location": "L98",
+      "weight": 1.0,
+      "source": "src_header_ts_src_header",
+      "target": "src_header_syncthemebutton",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/i18n/legal-messages.ts",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "src_i18n_legal_messages",
+      "target": "src_i18n_legal_messages_legalmessages",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/i18n/messages.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "src_i18n_messages",
+      "target": "src_i18n_legal_messages",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/i18n/messages.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "src_i18n_messages",
+      "target": "src_i18n_legal_messages_legalmessages",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/i18n/messages.ts",
+      "source_location": "L200",
+      "weight": 1.0,
+      "source": "src_i18n_messages",
+      "target": "src_i18n_messages_base",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/i18n/messages.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_i18n_messages",
+      "target": "src_i18n_messages_en",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/i18n/messages.ts",
+      "source_location": "L157",
+      "weight": 1.0,
+      "source": "src_i18n_messages",
+      "target": "src_i18n_messages_languagenames",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/i18n/messages.ts",
+      "source_location": "L165",
+      "weight": 1.0,
+      "source": "src_i18n_messages",
+      "target": "src_i18n_messages_languageoptions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/i18n/messages.ts",
+      "source_location": "L156",
+      "weight": 1.0,
+      "source": "src_i18n_messages",
+      "target": "src_i18n_messages_locale",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/i18n/messages.ts",
+      "source_location": "L155",
+      "weight": 1.0,
+      "source": "src_i18n_messages",
+      "target": "src_i18n_messages_locales",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/i18n/messages.ts",
+      "source_location": "L201",
+      "weight": 1.0,
+      "source": "src_i18n_messages",
+      "target": "src_i18n_messages_localizedpath",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/i18n/messages.ts",
+      "source_location": "L153",
+      "weight": 1.0,
+      "source": "src_i18n_messages",
+      "target": "src_i18n_messages_messages",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/i18n/messages.ts",
+      "source_location": "L195",
+      "weight": 1.0,
+      "source": "src_i18n_messages",
+      "target": "src_i18n_messages_usemessages",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/i18n/messages.ts",
+      "source_location": "L152",
+      "weight": 1.0,
+      "source": "src_i18n_messages",
+      "target": "src_i18n_messages_widen",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/i18n/messages.ts",
+      "source_location": "L154",
+      "weight": 1.0,
+      "source": "src_i18n_messages",
+      "target": "src_i18n_translations",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/404.astro",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_pages_404",
+      "target": "src_i18n_messages",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/[lang]/index.astro",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_pages_lang_index",
+      "target": "src_i18n_messages",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/[lang]/legal/[document].astro",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_pages_lang_legal_document",
+      "target": "src_i18n_messages",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/[lang]/legal/index.astro",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_pages_lang_legal_index",
+      "target": "src_i18n_messages",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/i18n/translations.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "src_i18n_translations",
+      "target": "src_i18n_messages_messages",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/[lang]/index.astro",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_pages_lang_index",
+      "target": "src_i18n_messages_locales",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/[lang]/legal/[document].astro",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_pages_lang_legal_document",
+      "target": "src_i18n_messages_locales",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/[lang]/legal/index.astro",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_pages_lang_legal_index",
+      "target": "src_i18n_messages_locales",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/404.astro",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_pages_404",
+      "target": "src_i18n_messages_usemessages",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/legal/editions.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "src_legal_editions",
+      "target": "src_legal_documents_documents",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/legal/editions.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "src_legal_editions",
+      "target": "src_legal_documents_isapproved",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/legal/editions.ts",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "src_legal_editions",
+      "target": "src_legal_editions_editions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/legal/editions.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_legal_editions",
+      "target": "src_legal_editions_metadata",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/legal/editions.ts",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "src_legal_editions",
+      "target": "src_legal_editions_modules",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/[lang]/legal/[document].astro",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_pages_lang_legal_document",
+      "target": "src_legal_editions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/legal/[document].astro",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_pages_legal_document",
+      "target": "src_legal_editions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/[lang]/legal/[document].astro",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_pages_lang_legal_document",
+      "target": "src_legal_editions_editions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/legal/[document].astro",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_pages_legal_document",
+      "target": "src_legal_editions_editions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/motion.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_motion",
+      "target": "src_motion_all",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/motion.ts",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "src_motion",
+      "target": "src_motion_closedialog",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/motion.ts",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "src_motion",
+      "target": "src_motion_closemenu",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/motion.ts",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "src_motion",
+      "target": "src_motion_closingdialogs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/motion.ts",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "src_motion",
+      "target": "src_motion_dialogmotion",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/motion.ts",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "src_motion",
+      "target": "src_motion_dialogs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/motion.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_motion",
+      "target": "src_motion_el",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/motion.ts",
+      "source_location": "L145",
+      "weight": 1.0,
+      "source": "src_motion",
+      "target": "src_motion_gallery",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/motion.ts",
+      "source_location": "L146",
+      "weight": 1.0,
+      "source": "src_motion",
+      "target": "src_motion_reduced",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/motion.ts",
+      "source_location": "L135",
+      "weight": 1.0,
+      "source": "src_motion",
+      "target": "src_motion_select",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/motion.ts",
+      "source_location": "L113",
+      "weight": 1.0,
+      "source": "src_motion",
+      "target": "src_motion_steps",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/motion.ts",
+      "source_location": "L140",
+      "weight": 1.0,
+      "source": "src_motion",
+      "target": "src_motion_toggle",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/motion.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "src_motion_closemenu",
+      "target": "src_motion_el",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/404.astro",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_pages_404",
+      "target": "src_pages_404_m",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/[info].astro",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_pages_info",
+      "target": "src_pages_info_getstaticpaths",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/[lang]/[info].astro",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_pages_lang_info",
+      "target": "src_pages_lang_info_getstaticpaths",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/[lang]/index.astro",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_pages_lang_index",
+      "target": "src_pages_lang_index_getstaticpaths",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/[lang]/legal/[document].astro",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_pages_lang_legal_document",
+      "target": "src_pages_lang_legal_document_getstaticpaths",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/[lang]/legal/index.astro",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_pages_lang_legal_index",
+      "target": "src_pages_lang_legal_index_getstaticpaths",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/legal/[document].astro",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_pages_legal_document",
+      "target": "src_pages_legal_document_getstaticpaths",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/robots.txt.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "src_pages_robots_txt",
+      "target": "src_pages_robots_txt_get",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/partners.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_partners",
+      "target": "src_partners_observer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "tsconfig",
+      "target": "tsconfig_extends",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "tsconfig",
+      "target": "tsconfig_include",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L47",
+      "weight": 1.0,
+      "source": "readme",
+      "target": "docs_game_artwork",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "readme",
+      "target": "docs_legal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L49",
+      "weight": 1.0,
+      "source": "readme",
+      "target": "docs_partners",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L57",
+      "weight": 1.0,
+      "source": "readme",
+      "target": "docs_prizes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "readme",
+      "target": "readme_campush_site",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "readme_campush_site",
+      "target": "readme_publish",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L51",
+      "weight": 1.0,
+      "source": "readme_campush_site",
+      "target": "readme_verify",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/BRANDING.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "docs_branding",
+      "target": "docs_branding_website_branding_assets",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/BRANDING.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "docs_branding_website_branding_assets",
+      "target": "docs_branding_fabric_print_refinement",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/GAME_ARTWORK.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "docs_game_artwork",
+      "target": "docs_game_artwork_game_artwork",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/GAME_ARTWORK.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "docs_game_artwork_game_artwork",
+      "target": "docs_game_artwork_prompts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/GAME_ARTWORK.md",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "docs_game_artwork_prompts",
+      "target": "docs_game_artwork_plank_flight",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/GAME_ARTWORK.md",
+      "source_location": "L35",
+      "weight": 1.0,
+      "source": "docs_game_artwork_prompts",
+      "target": "docs_game_artwork_pushup_competition",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/GAME_ARTWORK.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "docs_game_artwork_prompts",
+      "target": "docs_game_artwork_pushup_duel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/GAME_ARTWORK.md",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "docs_game_artwork_prompts",
+      "target": "docs_game_artwork_rush_roof",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/GAME_ARTWORK.md",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "docs_game_artwork_prompts",
+      "target": "docs_game_artwork_snow_tundra",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/LEGAL.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "docs_legal",
+      "target": "docs_legal_legal_publishing",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/PARTNERS.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "docs_partners",
+      "target": "docs_partners_general_partners",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/PRIZES.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "docs_prizes",
+      "target": "docs_prizes_weekly_competition_prizes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/legal/editions/privacy-policy.ru.md",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "src_legal_editions_privacy_policy_ru",
+      "target": "src_legal_editions_privacy_policy_ru_1_\u043a\u0442\u043e_\u043e\u0431\u0440\u0430\u0431\u0430\u0442\u044b\u0432\u0430\u0435\u0442_\u0434\u0430\u043d\u043d\u044b\u0435",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/legal/editions/privacy-policy.ru.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "src_legal_editions_privacy_policy_ru",
+      "target": "src_legal_editions_privacy_policy_ru_2_\u043a\u0430\u043a\u0438\u0435_\u0434\u0430\u043d\u043d\u044b\u0435_\u0438\u0441\u043f\u043e\u043b\u044c\u0437\u0443\u044e\u0442\u0441\u044f_\u0438_\u0434\u043b\u044f_\u0447\u0435\u0433\u043e",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/legal/editions/privacy-policy.ru.md",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "src_legal_editions_privacy_policy_ru",
+      "target": "src_legal_editions_privacy_policy_ru_3_\u043a\u0430\u043c\u0435\u0440\u0430_\u0438\u0433\u0440\u043e\u0432\u044b\u0435_\u0434\u0430\u043d\u043d\u044b\u0435_\u0438_\u0432\u0438\u0434\u0435\u043e\u0437\u0432\u043e\u043d\u043a\u0438",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/legal/editions/privacy-policy.ru.md",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "src_legal_editions_privacy_policy_ru",
+      "target": "src_legal_editions_privacy_policy_ru_4_\u0432\u0438\u0434\u0438\u043c\u043e\u0441\u0442\u044c_\u0438_\u043f\u043e\u043b\u0443\u0447\u0430\u0442\u0435\u043b\u0438",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/legal/editions/privacy-policy.ru.md",
+      "source_location": "L46",
+      "weight": 1.0,
+      "source": "src_legal_editions_privacy_policy_ru",
+      "target": "src_legal_editions_privacy_policy_ru_5_\u043f\u0440\u0430\u0432\u0430_\u0438_\u0431\u0435\u0437\u043e\u043f\u0430\u0441\u043d\u043e\u0441\u0442\u044c",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "src/legal/editions/terms-of-service.ru.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "src_legal_editions_terms_of_service_ru",
+      "target": "src_legal_editions_privacy_policy_ru",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "src/legal/editions/terms-of-use.ru.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "src_legal_editions_terms_of_use_ru",
+      "target": "src_legal_editions_privacy_policy_ru",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "src/legal/editions/weekly-competition.ru.md",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "src_legal_editions_weekly_competition_ru",
+      "target": "src_legal_editions_privacy_policy_ru",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/legal/editions/terms-of-service.ru.md",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "src_legal_editions_terms_of_service_ru",
+      "target": "src_legal_editions_terms_of_service_ru_1_\u0438\u0441\u043f\u043e\u043b\u043d\u0438\u0442\u0435\u043b\u044c_\u0438_\u043f\u0440\u0438\u043d\u044f\u0442\u0438\u0435_\u0443\u0441\u043b\u043e\u0432\u0438\u0439",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/legal/editions/terms-of-service.ru.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "src_legal_editions_terms_of_service_ru",
+      "target": "src_legal_editions_terms_of_service_ru_2_\u0447\u0442\u043e_\u0432\u0445\u043e\u0434\u0438\u0442_\u0432_\u0441\u0435\u0440\u0432\u0438\u0441",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/legal/editions/terms-of-service.ru.md",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "src_legal_editions_terms_of_service_ru",
+      "target": "src_legal_editions_terms_of_service_ru_3_\u0435\u0436\u0435\u043d\u0435\u0434\u0435\u043b\u044c\u043d\u044b\u0435_\u0441\u043e\u0440\u0435\u0432\u043d\u043e\u0432\u0430\u043d\u0438\u044f",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/legal/editions/terms-of-service.ru.md",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "src_legal_editions_terms_of_service_ru",
+      "target": "src_legal_editions_terms_of_service_ru_4_\u0438\u0437\u043c\u0435\u043d\u0435\u043d\u0438\u0435_\u0441\u0435\u0440\u0432\u0438\u0441\u0430_\u0438_\u0434\u043e\u0433\u043e\u0432\u043e\u0440\u0430",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/legal/editions/terms-of-service.ru.md",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "src_legal_editions_terms_of_service_ru",
+      "target": "src_legal_editions_terms_of_service_ru_5_\u043f\u043e\u0434\u0434\u0435\u0440\u0436\u043a\u0430_\u043f\u0440\u0435\u0442\u0435\u043d\u0437\u0438\u0438_\u0438_\u0437\u0430\u043a\u043e\u043d",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "src/legal/editions/terms-of-service.ru.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "src_legal_editions_terms_of_service_ru",
+      "target": "src_legal_editions_terms_of_use_ru",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "src/legal/editions/terms-of-service.ru.md",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "src_legal_editions_terms_of_service_ru",
+      "target": "src_legal_editions_weekly_competition_ru",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/legal/editions/terms-of-use.ru.md",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "src_legal_editions_terms_of_use_ru",
+      "target": "src_legal_editions_terms_of_use_ru_1_\u0430\u043a\u043a\u0430\u0443\u043d\u0442_\u0438_\u0434\u043e\u0441\u0442\u0443\u043f",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/legal/editions/terms-of-use.ru.md",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "src_legal_editions_terms_of_use_ru",
+      "target": "src_legal_editions_terms_of_use_ru_2_\u0434\u043e\u043f\u0443\u0441\u0442\u0438\u043c\u043e\u0435_\u0438\u0441\u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u043d\u0438\u0435",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/legal/editions/terms-of-use.ru.md",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "src_legal_editions_terms_of_use_ru",
+      "target": "src_legal_editions_terms_of_use_ru_3_\u043e\u0433\u0440\u0430\u043d\u0438\u0447\u0435\u043d\u0438\u0435_\u0434\u043e\u0441\u0442\u0443\u043f\u0430_\u0438_\u043f\u0435\u0440\u0435\u0441\u043c\u043e\u0442\u0440",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/legal/editions/terms-of-use.ru.md",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "src_legal_editions_terms_of_use_ru",
+      "target": "src_legal_editions_terms_of_use_ru_\u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0435_\u0433\u0435\u043e\u0433\u0440\u0430\u0444\u0438\u044f_\u0440\u0435\u0433\u0438\u0441\u0442\u0440\u0430\u0446\u0438\u0438_\u043d\u0430_\u0437\u0430\u043f\u0443\u0441\u043a\u0435",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "src/legal/editions/terms-of-use.ru.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "src_legal_editions_terms_of_use_ru",
+      "target": "src_legal_editions_weekly_competition_ru",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/legal/editions/weekly-competition.ru.md",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "src_legal_editions_weekly_competition_ru",
+      "target": "src_legal_editions_weekly_competition_ru_1_\u043e\u0440\u0433\u0430\u043d\u0438\u0437\u0430\u0442\u043e\u0440_\u0438_\u043e\u0431\u044a\u044f\u0432\u043b\u0435\u043d\u0438\u0435_\u043d\u0435\u0434\u0435\u043b\u0438",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/legal/editions/weekly-competition.ru.md",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "src_legal_editions_weekly_competition_ru",
+      "target": "src_legal_editions_weekly_competition_ru_2_\u0434\u043e\u043f\u0443\u0441\u043a",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/legal/editions/weekly-competition.ru.md",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "src_legal_editions_weekly_competition_ru",
+      "target": "src_legal_editions_weekly_competition_ru_3_\u0440\u0435\u0437\u0443\u043b\u044c\u0442\u0430\u0442\u044b_\u0438_\u043f\u044f\u0442\u044c_\u043f\u0440\u0438\u0437\u043e\u0432\u044b\u0445_\u043c\u0435\u0441\u0442",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/legal/editions/weekly-competition.ru.md",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "src_legal_editions_weekly_competition_ru",
+      "target": "src_legal_editions_weekly_competition_ru_4_\u0443\u0432\u0435\u0434\u043e\u043c\u043b\u0435\u043d\u0438\u0435_\u0434\u043e\u0441\u0442\u0430\u0432\u043a\u0430_\u0438_\u0440\u0430\u0441\u0445\u043e\u0434\u044b",
+      "confidence_score": 1.0
+    }
+  ],
+  "hyperedges": [],
+  "built_at_commit": "5394407524595b16057d22db0d562eddce9a0b48"
+}

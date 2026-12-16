@@ -1,0 +1,95 @@
+export const legalMessages = {
+  legalTitle: 'Legal',
+  legalIntro: 'CamPush terms, privacy policy and weekly competition rules.',
+  legalBack: 'Back to legal',
+  legalEffectiveDate: 'Effective date',
+  legalDatePending: 'To be confirmed',
+  legalNotEffective: 'Not yet in effect',
+  legalUnpublished: 'The approved edition has not been published yet.',
+  legalDraft: 'Development preview · Draft for review. This edition is not in effect.',
+  legalTermsOfUse: 'Terms of Use',
+  legalTermsOfService: 'Terms of Service',
+  legalPrivacy: 'Privacy Policy',
+  legalWeeklyCompetition: 'Weekly Competition and Prize Rules',
+} as const;
+
+export type LegalMessages = { [Key in keyof typeof legalMessages]: string };
+
+export const legalTranslations = {
+  kk: {
+    legalTitle: 'Құқықтық құжаттар',
+    legalIntro: 'CamPush пайдалану шарттары, құпиялылық саясаты және апталық жарыс ережелері.',
+    legalBack: 'Құқықтық құжаттарға оралу',
+    legalEffectiveDate: 'Күшіне ену күні',
+    legalDatePending: 'Нақтыланады',
+    legalNotEffective: 'Әлі күшіне енген жоқ',
+    legalUnpublished: 'Бекітілген нұсқа әлі жарияланған жоқ.',
+    legalDraft:
+      'Әзірлеу кезіндегі алдын ала қарау · Тексеруге арналған жоба. Бұл нұсқа күшіне енген жоқ.',
+    legalTermsOfUse: 'Пайдалану шарттары',
+    legalTermsOfService: 'Қызмет көрсету шарттары',
+    legalPrivacy: 'Құпиялылық саясаты',
+    legalWeeklyCompetition: 'Апталық жарыс және жүлделерді табыстау ережелері',
+  },
+  ru: {
+    legalTitle: 'Правовые документы',
+    legalIntro: 'Условия CamPush, политика конфиденциальности и правила еженедельных соревнований.',
+    legalBack: 'К правовым документам',
+    legalEffectiveDate: 'Дата вступления в силу',
+    legalDatePending: 'Будет уточнена',
+    legalNotEffective: 'Ещё не вступила в силу',
+    legalUnpublished: 'Утверждённая редакция ещё не опубликована.',
+    legalDraft:
+      'Предпросмотр для разработки · Проект для проверки. Эта редакция ещё не вступила в силу.',
+    legalTermsOfUse: 'Условия использования',
+    legalTermsOfService: 'Условия оказания услуг',
+    legalPrivacy: 'Политика конфиденциальности',
+    legalWeeklyCompetition: 'Правила еженедельных соревнований и вручения призов',
+  },
+  hy: {
+    legalTitle: 'Իրավական փաստաթղթեր',
+    legalIntro:
+      'CamPush-ի պայմանները, գաղտնիության քաղաքականությունը և շաբաթական մրցումների կանոնները։',
+    legalBack: 'Վերադառնալ իրավական փաստաթղթերին',
+    legalEffectiveDate: 'Ուժի մեջ մտնելու ամսաթիվ',
+    legalDatePending: 'Կճշտվի',
+    legalNotEffective: 'Դեռ ուժի մեջ չի մտել',
+    legalUnpublished: 'Հաստատված խմբագրությունը դեռ չի հրապարակվել։',
+    legalDraft:
+      'Մշակման նախադիտում · Ստուգման համար նախատեսված նախագիծ։ Այս խմբագրությունը դեռ ուժի մեջ չի մտել։',
+    legalTermsOfUse: 'Օգտագործման պայմաններ',
+    legalTermsOfService: 'Ծառայությունների մատուցման պայմաններ',
+    legalPrivacy: 'Գաղտնիության քաղաքականություն',
+    legalWeeklyCompetition: 'Շաբաթական մրցումների և մրցանակների հանձնման կանոններ',
+  },
+  be: {
+    legalTitle: 'Прававыя дакументы',
+    legalIntro: 'Умовы CamPush, палітыка прыватнасці і правілы штотыднёвых спаборніцтваў.',
+    legalBack: 'Да прававых дакументаў',
+    legalEffectiveDate: 'Дата ўступлення ў сілу',
+    legalDatePending: 'Будзе ўдакладнена',
+    legalNotEffective: 'Яшчэ не ўступіла ў сілу',
+    legalUnpublished: 'Зацверджаная рэдакцыя яшчэ не апублікаваная.',
+    legalDraft:
+      'Папярэдні прагляд для распрацоўкі · Праект для праверкі. Гэтая рэдакцыя яшчэ не ўступіла ў сілу.',
+    legalTermsOfUse: 'Умовы выкарыстання',
+    legalTermsOfService: 'Умовы аказання паслуг',
+    legalPrivacy: 'Палітыка прыватнасці',
+    legalWeeklyCompetition: 'Правілы штотыднёвых спаборніцтваў і ўручэння прызоў',
+  },
+  ky: {
+    legalTitle: 'Укуктук документтер',
+    legalIntro: 'CamPush шарттары, купуялык саясаты жана жумалык мелдештердин эрежелери.',
+    legalBack: 'Укуктук документтерге кайтуу',
+    legalEffectiveDate: 'Күчүнө кирүү күнү',
+    legalDatePending: 'Такталат',
+    legalNotEffective: 'Азырынча күчүнө кире элек',
+    legalUnpublished: 'Бекитилген нуска азырынча жарыялана элек.',
+    legalDraft:
+      'Иштеп чыгуудагы алдын ала көрүү · Текшерүү үчүн долбоор. Бул нуска азырынча күчүнө кире элек.',
+    legalTermsOfUse: 'Колдонуу шарттары',
+    legalTermsOfService: 'Кызмат көрсөтүү шарттары',
+    legalPrivacy: 'Купуялык саясаты',
+    legalWeeklyCompetition: 'Жумалык мелдештердин жана сыйлыктарды тапшыруунун эрежелери',
+  },
+} satisfies Record<'kk' | 'ru' | 'hy' | 'be' | 'ky', LegalMessages>;

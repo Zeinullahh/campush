@@ -1,0 +1,16 @@
+---
+import Layout from '../Layout.astro';
+import { ArrowLeft } from '@lucide/astro';
+import { useMessages } from '../i18n/messages';
+const m = useMessages();
+---
+
+<Layout title={m.missing}>
+  <main class="wrap block">
+    <h1>{m.missing}</h1>
+    <a class="btn" href={import.meta.env.BASE_URL}>
+      <ArrowLeft size={20} aria-hidden="true" />
+      {m.home}
+    </a>
+  </main>
+</Layout>

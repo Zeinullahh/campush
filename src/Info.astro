@@ -1,0 +1,23 @@
+---
+import Layout from './Layout.astro';
+import { ArrowLeft } from '@lucide/astro';
+import { useMessages, localizedPath, type Locale } from './i18n/messages';
+interface Props {
+  locale?: Locale;
+  info: string;
+}
+const locale = Astro.props.locale ?? 'en';
+const m = useMessages(locale),
+  privacy = Astro.props.info === 'privacy';
+---
+
+<Layout locale={locale} page={Astro.props.info + '/'} title={privacy ? m.privacy : m.terms}>
+  <main class="wrap block">
+    <h1>{privacy ? m.privacy : m.terms}</h1>
+    <p>{privacy ? m.privacyText : m.termsText}</p>
+    <a class="btn" href={localizedPath(locale)}>
+      <ArrowLeft size={20} aria-hidden="true" />
+      {m.home}
+    </a>
+  </main>
+</Layout>

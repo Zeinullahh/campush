@@ -1,0 +1,11 @@
+---
+import Home from '../../Home.astro';
+import { locales } from '../../i18n/messages';
+export function getStaticPaths() {
+  return locales
+    .filter((locale) => locale !== 'en')
+    .map((locale) => ({ params: { lang: locale }, props: { locale } }));
+}
+---
+
+<Home locale={Astro.props.locale} />

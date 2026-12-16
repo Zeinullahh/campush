@@ -1,0 +1,17 @@
+---
+import LegalDocument from '../../../LegalDocument.astro';
+import { locales } from '../../../i18n/messages';
+import { editions } from '../../../legal/editions';
+export function getStaticPaths() {
+  return locales
+    .filter((locale) => locale !== 'en')
+    .flatMap((locale) =>
+      editions.map((edition) => ({
+        params: { lang: locale, document: edition.slug },
+        props: { locale, edition },
+      })),
+    );
+}
+---
+
+<LegalDocument locale={Astro.props.locale} edition={Astro.props.edition} />

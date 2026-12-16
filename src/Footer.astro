@@ -1,0 +1,35 @@
+---
+import { useMessages, base, localizedPath, type Locale } from './i18n/messages';
+import { documents } from './legal/documents.mjs';
+import { Mail } from '@lucide/astro';
+interface Props {
+  locale?: Locale;
+}
+const locale = Astro.props.locale ?? 'en';
+const m = useMessages(locale);
+---
+
+<footer class="wrap site-footer">
+  <a class="brand" href={localizedPath(locale)}>
+    <img src={base + 'logo.png'} width="42" height="42" alt="" />
+    {m.brand}
+  </a>
+  <nav class="footer-legal" aria-label={m.legalTitle}>
+    <a class="footer-legal-title" href={localizedPath(locale, 'legal')}>
+      {m.legalTitle}
+    </a>
+    <ul>
+      {documents.map((document) => (
+        <li>
+          <a href={localizedPath(locale, 'legal/' + document.slug)}>
+            {m[document.titleKey as keyof typeof m]}
+          </a>
+        </li>
+      ))}
+    </ul>
+  </nav>
+  <a class="footer-contact" href={`mailto:${m.supportEmail}`}>
+    <span class="footer-contact-label"><Mail size={18} aria-hidden="true" />{m.support}</span>
+    <span>{m.supportEmail}</span>
+  </a>
+</footer>

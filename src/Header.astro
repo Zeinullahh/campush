@@ -1,0 +1,125 @@
+---
+import { ArrowUpRight, Menu, Moon, Sun, Search, Check } from '@lucide/astro';
+import {
+  base,
+  useMessages,
+  locales,
+  languageNames,
+  languageOptions,
+  localizedPath,
+  type Locale,
+} from './i18n/messages';
+interface Props {
+  locale: Locale;
+  page?: string;
+  landing?: boolean;
+}
+const { locale, page = '', landing = false } = Astro.props;
+const m = useMessages(locale);
+---
+
+<header class="wrap site-header">
+  <a class="brand" href={localizedPath(locale)}>
+    <img src={base + 'logo.png'} width="42" height="42" alt="" />
+    <span class="brand-name">{m.brand}</span>
+  </a>
+  {landing && (
+    <nav id="nav">
+      {m.nav.map((item, i) => (
+        <a href={'#' + ['how', 'games', 'progress', 'faq'][i]}>
+          <span>{item}</span>
+        </a>
+      ))}
+    </nav>
+  )}
+  <div class="header-controls">
+    {landing && (
+      <button class="btn header-get" data-get>
+        <span>{m.get}</span>
+        <ArrowUpRight />
+      </button>
+    )}
+    {
+      <details class="language-picker">
+        <summary
+          class="icon-control"
+          aria-label={m.language + ': ' + languageNames[locale]}
+          title={m.language}
+        >
+          <img
+            src={base + 'flags/' + languageOptions[locale].flag + '.svg'}
+            width="24"
+            height="18"
+            alt=""
+          />
+        </summary>
+        <div class="language-panel">
+          <label class="language-search" hidden>
+            <Search size={16} aria-hidden="true" />
+            <input
+              type="search"
+              data-language-search
+              aria-label={m.searchLanguage}
+              placeholder={m.searchLanguage}
+              autocomplete="off"
+              spellcheck="false"
+            />
+          </label>
+          <nav aria-label={m.language} class="language-options">
+            {locales.map((lang, i) => (
+              <a
+                href={localizedPath(lang, page)}
+                lang={lang}
+                hreflang={lang}
+                data-language-option
+                data-search={
+                  languageOptions[lang].search + ' ' + m.countries[i] + ' ' + languageNames[lang]
+                }
+                aria-current={lang === locale ? 'page' : undefined}
+              >
+                <img
+                  src={base + 'flags/' + languageOptions[lang].flag + '.svg'}
+                  width="24"
+                  height="18"
+                  alt=""
+                />
+                <span>
+                  {languageNames[lang]}
+                  <small>{m.countries[i]}</small>
+                </span>
+                {lang === locale && <Check size={16} aria-hidden="true" />}
+              </a>
+            ))}
+          </nav>
+          <p class="language-empty" data-language-empty role="status" hidden>
+            {m.noLanguages}
+          </p>
+        </div>
+      </details>
+    }
+    <button
+      class="icon-control theme-toggle"
+      data-theme-toggle
+      data-light={m.switchToLight}
+      data-dark={m.switchToDark}
+      aria-label={m.switchToLight}
+      title={m.switchToLight}
+      hidden
+    >
+      <Sun class="sun-icon" size={20} aria-hidden="true" />
+      <Moon class="moon-icon" size={20} aria-hidden="true" />
+    </button>
+    {landing && (
+      <button
+        id="menu"
+        class="icon-control"
+        aria-label={m.menu}
+        aria-controls="nav"
+        aria-expanded="false"
+      >
+        <Menu size={22} />
+      </button>
+    )}
+  </div>
+</header>
+<script src="./header.ts"></script>
