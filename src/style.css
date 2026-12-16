@@ -942,9 +942,56 @@ dialog form button {
     font-size: 16px;
   }
 }
+/* Keep desktop artwork independent of the translated copy's height. */
+@media (min-width: 801px) {
+  .hero {
+    min-height: clamp(580px, 45vw, 780px);
+  }
+  .scene {
+    top: 0;
+    right: calc(-1 * min(3vw, 60px));
+    bottom: auto;
+    height: clamp(580px, 45vw, 780px);
+    mask-image: none;
+    background: none;
+  }
+  .scene::before {
+    content: '';
+    position: absolute;
+    inset: -8%;
+    background: radial-gradient(
+      ellipse closest-side at 61% 57%,
+      #904aff 0,
+      #5620be 24%,
+      #24134b 44%,
+      transparent 100%
+    );
+  }
+  .dust {
+    mask-image: radial-gradient(ellipse closest-side, #000 35%, transparent 100%);
+  }
+  .heroArt {
+    height: 94%;
+    max-width: 82%;
+    bottom: 0;
+    left: auto;
+    right: 8%;
+    translate: none;
+    object-fit: contain;
+    object-position: right bottom;
+    mask-image: linear-gradient(#000 82%, transparent 100%);
+  }
+  .orb {
+    inset: 23% 22% 22% 14%;
+  }
+  .beam {
+    inset: 48% 6% 17% 12%;
+  }
+}
 @media (min-width: 801px) and (max-width: 1200px) {
   .heroArt {
-    height: 96%;
+    height: 90%;
+    max-width: 65%;
   }
   .loot {
     right: 13%;
@@ -1268,6 +1315,20 @@ dialog form button {
     #ebe4fa 44%,
     transparent 69%
   );
+}
+@media (min-width: 801px) {
+  [data-theme='light'] .scene {
+    background: none;
+  }
+  [data-theme='light'] .scene::before {
+    background: radial-gradient(
+      ellipse closest-side at 61% 57%,
+      #b89af0 0,
+      #d6c5f5 24%,
+      #ebe4fa 44%,
+      transparent 100%
+    );
+  }
 }
 [data-theme='light'] .dust {
   opacity: 0.55;

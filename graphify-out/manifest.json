@@ -5,8 +5,8 @@
     "semantic_hash": ""
   },
   "package.json": {
-    "mtime": 1797439471.8706357,
-    "ast_hash": "b86ce21409a1fa96b45d4ab5804d8434",
+    "mtime": 1797446616.8818312,
+    "ast_hash": "a788b9f4ceaf3da42eb478998f7b796b",
     "semantic_hash": ""
   },
   "smoke.mjs": {
@@ -25,8 +25,8 @@
     "semantic_hash": ""
   },
   "src/Layout.astro": {
-    "mtime": 1797440771.3900235,
-    "ast_hash": "d6a9fe7dc67d6792812a95148c30817e",
+    "mtime": 1797446202.9316719,
+    "ast_hash": "3613bc8924f73f62553c366836894cfd",
     "semantic_hash": ""
   },
   "src/i18n/messages.ts": {
@@ -40,8 +40,8 @@
     "semantic_hash": ""
   },
   "src/motion.ts": {
-    "mtime": 1797445432.943904,
-    "ast_hash": "48c2294ed9ddf4258f38605b416fe946",
+    "mtime": 1797446525.3025165,
+    "ast_hash": "d6e3ec0f47924f5e694abdbaa8f10d50",
     "semantic_hash": ""
   },
   "src/pages/404.astro": {
@@ -80,8 +80,8 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1797445490.0882561,
-    "ast_hash": "950e3581ff8d5b23451c06f0de5ff0d3",
+    "mtime": 1797446797.839929,
+    "ast_hash": "e496c1710dd8a913a89e0ea15309f50d",
     "semantic_hash": ""
   },
   "public/gold_trophy.png": {
@@ -95,8 +95,8 @@
     "semantic_hash": ""
   },
   "public/icon.svg": {
-    "mtime": 1797418003.291764,
-    "ast_hash": "fae9ffcc29523942f15c224bbff23742",
+    "mtime": 1797446200.5507834,
+    "ast_hash": "548b739087df2146a2f14931dc62ba56",
     "semantic_hash": ""
   },
   "public/plank_flight.jpg": {
@@ -145,13 +145,13 @@
     "semantic_hash": ""
   },
   "docs/BRANDING.md": {
-    "mtime": 1797442782.959475,
-    "ast_hash": "278e3f10f2777eac9b1639d8259b7319",
+    "mtime": 1797446202.932672,
+    "ast_hash": "ac1e96a08ce30002e2cf97e70a74b8ae",
     "semantic_hash": ""
   },
   "public/favicon.png": {
-    "mtime": 1797417827.876,
-    "ast_hash": "9b919d92776832ed87d0351b383a2d58",
+    "mtime": 1797446200.573,
+    "ast_hash": "aad3a264b7831ca076d0b094345b1255",
     "semantic_hash": ""
   },
   "public/flags/am.svg": {
@@ -350,13 +350,13 @@
     "semantic_hash": ""
   },
   "src/Prizes.astro": {
-    "mtime": 1797443712.8821156,
-    "ast_hash": "01fd98d437a4556e77eec95f3c2c6c0c",
+    "mtime": 1797447010.4274738,
+    "ast_hash": "25db12f7c152865710437b85ebb911fc",
     "semantic_hash": ""
   },
   "docs/PRIZES.md": {
-    "mtime": 1797443712.9160826,
-    "ast_hash": "26c3e26bfbb2d37f4a39a452f4c6bfe2",
+    "mtime": 1797447010.427991,
+    "ast_hash": "15dc9e715e8d16fca8e425fa6770c6df",
     "semantic_hash": ""
   },
   "src/assets/brand/campush-original.png": {
@@ -385,28 +385,133 @@
     "semantic_hash": ""
   },
   "src/assets/prizes/champion-box.png": {
-    "mtime": 1797442274.589653,
-    "ast_hash": "abc0d1df8f3887765c76dfdaaecf884c",
+    "mtime": 1797446957.9029891,
+    "ast_hash": "d4dd8ee68a9832cc9caa2f069e13e87d",
     "semantic_hash": ""
   },
   "src/assets/prizes/power-box.png": {
-    "mtime": 1797442274.615247,
-    "ast_hash": "497993ae583feedb428c7b9ec67f32f8",
+    "mtime": 1797446811.2674704,
+    "ast_hash": "ca2ef55db46600b88c90c0b2a5ab0f1c",
     "semantic_hash": ""
   },
   "src/assets/prizes/starter-box.png": {
-    "mtime": 1797442274.7046976,
-    "ast_hash": "1e3d17c573f0bb9c4390b6a5b9ebc15a",
+    "mtime": 1797446805.4601932,
+    "ast_hash": "b9d204521339d7f56f8b8ecbb83434f4",
     "semantic_hash": ""
   },
   "src/assets/prizes/strength-box.png": {
-    "mtime": 1797442274.6405978,
-    "ast_hash": "05877002a040c71064b948299a3e18b4",
+    "mtime": 1797446871.960603,
+    "ast_hash": "f0610f2d5870920dd2938465491de408",
     "semantic_hash": ""
   },
   "src/assets/prizes/wellness-box.png": {
-    "mtime": 1797442274.6793022,
-    "ast_hash": "85210ca510868e0c73b54009fea7beb7",
+    "mtime": 1797446806.5287156,
+    "ast_hash": "9f66be8c50c57bb2ced3eedb2ab21968",
+    "semantic_hash": ""
+  },
+  ".data/download-popup-mobile.png": {
+    "mtime": 1797445423.531722,
+    "ast_hash": "f1f13553611753c209b384be8d54d6b5",
+    "semantic_hash": ""
+  },
+  ".data/header-assembling.png": {
+    "mtime": 1797445873.0892851,
+    "ast_hash": "506b08fbabc1c52e59d3a92d3ca60565",
+    "semantic_hash": ""
+  },
+  "hero-smoke.mjs": {
+    "mtime": 1797446622.8968914,
+    "ast_hash": "c9de42cd454c397574744304e57db395",
+    "semantic_hash": ""
+  },
+  ".data/hero-before-en.png": {
+    "mtime": 1797446470.8905866,
+    "ast_hash": "d4626dd7814d8fa9ae9c3d9728171233",
+    "semantic_hash": ""
+  },
+  ".data/hero-before-kk.png": {
+    "mtime": 1797446473.3552396,
+    "ast_hash": "9e48a075fe346d88b543e8c656b13c52",
+    "semantic_hash": ""
+  },
+  ".data/hero-before-ru.png": {
+    "mtime": 1797446472.1269388,
+    "ast_hash": "2398be08cc3d15f9d73ff6e75f7806cb",
+    "semantic_hash": ""
+  },
+  ".data/hero-en-1280.png": {
+    "mtime": 1797446744.052412,
+    "ast_hash": "9987424ba912d1a7e6ef967c341a2163",
+    "semantic_hash": ""
+  },
+  ".data/hero-en-801.png": {
+    "mtime": 1797446728.2380745,
+    "ast_hash": "a23c2f3aac199e31750e4d56c705f3e6",
+    "semantic_hash": ""
+  },
+  ".data/hero-en-900.png": {
+    "mtime": 1797446735.8311093,
+    "ast_hash": "d354b6a65f22e83dc774595fb35a4d69",
+    "semantic_hash": ""
+  },
+  ".data/hero-narrow-desktop.png": {
+    "mtime": 1797446658.263166,
+    "ast_hash": "fc8447bf19a214a70b80336059b61bd1",
+    "semantic_hash": ""
+  },
+  ".data/hero-ru-1280.png": {
+    "mtime": 1797446746.307899,
+    "ast_hash": "afabed7a0098578b4d1b28b594ad6cf5",
+    "semantic_hash": ""
+  },
+  ".data/hero-ru-801.png": {
+    "mtime": 1797446730.317636,
+    "ast_hash": "50c12db5df54ca8140dee3f40637836f",
+    "semantic_hash": ""
+  },
+  ".data/hero-ru-900.png": {
+    "mtime": 1797446737.9215965,
+    "ast_hash": "c7658f2682f0e55b536dbbb914f6c7f5",
+    "semantic_hash": ""
+  },
+  ".data/hero-dark-1920.png": {
+    "mtime": 1797446806.62352,
+    "ast_hash": "e5c5b02660f041c1382a79afcc3b0c84",
+    "semantic_hash": ""
+  },
+  ".data/hero-en-1440.png": {
+    "mtime": 1797446752.7054124,
+    "ast_hash": "ba973815418d04ee336f17a9c846e7bf",
+    "semantic_hash": ""
+  },
+  ".data/hero-en-1920.png": {
+    "mtime": 1797446761.867161,
+    "ast_hash": "b9a32fd523dad000f9db3f702ba90959",
+    "semantic_hash": ""
+  },
+  ".data/hero-en-2560.png": {
+    "mtime": 1797446770.8085957,
+    "ast_hash": "9a7bfb38fb330d3bf0080fb4bc7c15e6",
+    "semantic_hash": ""
+  },
+  ".data/hero-light-1920.png": {
+    "mtime": 1797446804.3660796,
+    "ast_hash": "e027aa0644b681e57a43b5c7c486ae81",
+    "semantic_hash": ""
+  },
+  ".data/hero-ru-1440.png": {
+    "mtime": 1797446755.3696964,
+    "ast_hash": "bc4cc74c190dd1c22b1cd5b1bcd38c17",
+    "semantic_hash": ""
+  },
+  ".data/hero-ru-1920.png": {
+    "mtime": 1797446764.8087091,
+    "ast_hash": "64f9cc7b4ae18661680c395c21c3304e",
+    "semantic_hash": ""
+  },
+  ".data/hero-ru-2560.png": {
+    "mtime": 1797446773.6457143,
+    "ast_hash": "c4fc4374e2d845ebda849082348712a3",
     "semantic_hash": ""
   }
 }

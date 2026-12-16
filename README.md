@@ -54,5 +54,7 @@ After building, run `npm run preview` then `npm test` in a second terminal. The 
 
 Run `npm run test:language` against the same preview to check browser locales, unsupported-language fallback, regional tags, saved manual choices, explicit URLs and restricted browser storage.
 
+Run `npm run test:hero` to verify stable desktop character positioning across all six languages and complete ring visibility from 801 to 2560 pixels, including pointer movement at both screen edges.
+
 The weekly prize showcase sits directly below the hero. Original prize posters are in `src/assets/prizes/`; the build generates responsive WebP copies. See [prize asset notes](docs/PRIZES.md).
 # campush

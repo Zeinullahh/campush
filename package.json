@@ -4,6 +4,7 @@
   "description": "",
   "scripts": {
     "test": "node smoke.mjs",
+    "test:hero": "node hero-smoke.mjs",
     "test:language": "node language-smoke.mjs",
     "test:legal": "node --test legal.test.mjs && node legal-smoke.mjs",
     "dev": "astro dev",

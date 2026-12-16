@@ -73,7 +73,7 @@ const detectBrowserLanguage = locale === 'en' && (Astro.props.landing || Astro.p
       property="og:image"
       content={Astro.site ? new URL(b + 'share.jpg', Astro.site) : b + 'share.jpg'}
     />
-    <link rel="icon" type="image/png" href={b + 'favicon.png'} />
+    <link rel="icon" type="image/png" href={b + 'favicon.png?v=black'} />
     <link rel="apple-touch-icon" href={b + 'logo.png'} />
     {Astro.site && (
       <>

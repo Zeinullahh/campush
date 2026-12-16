@@ -1,6 +1,6 @@
 # Website branding assets
 
-The user-supplied `src/assets/brand/campush-original.png` is the brand source. `public/logo.png` and `public/favicon.png` are resized PNG copies preserving alpha; `public/icon.svg` embeds the same artwork for legacy icon URLs. No solid background was added to the logo.
+The user-supplied `src/assets/brand/campush-original.png` is the brand source. `public/logo.png` is a resized PNG copy preserving alpha. `public/icon.svg` embeds the same artwork over a solid black background for legacy icon URLs; `public/favicon.png` is its opaque 64 × 64 PNG version for browser tabs. The favicon URL includes a version query so browsers refresh previously cached transparent icons. The site logo retains its transparent background.
 
 `public/hero.webp` is the edited transparent hero created with the built-in imagegen tool. The image is shown without CSS mirroring so the hoodie emblem keeps the supplied logo's direction. The same asset is used in the hero and profile preview. `public/share.jpg` is a social-card layout derived from the edited hero and supplied logo.
 
