@@ -836,8 +836,11 @@ dialog form button {
   }
 }
 @media (max-width: 800px) {
+  :root {
+    --mobile-header-height: 68px;
+  }
   header {
-    height: 68px;
+    height: var(--mobile-header-height);
     gap: 14px;
   }
   header .btn {
@@ -870,17 +873,29 @@ dialog form button {
     display: flex;
   }
   .hero {
-    display: block;
-    padding: 38px 0 44px;
+    width: 100%;
+    min-height: calc(100vh - var(--mobile-header-height));
+    min-height: calc(100svh - var(--mobile-header-height));
+    padding: 38px 4.5% max(32px, env(safe-area-inset-bottom));
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto minmax(165px, 1fr) auto auto;
+  }
+  .hero .copy {
+    display: contents;
+  }
+  .hero .actions {
+    grid-row: 5;
   }
   .scene {
-    inset: -70px 0 auto 0;
-    height: clamp(490px, 111vw, 670px);
-    mask-image: linear-gradient(transparent, #000 15%, #000 67%, transparent);
+    /* Anchor the artwork between the translated headline and intro. */
+    grid-row: 3 / 4;
+    inset: -200px 0 -55px;
+    mask-image: linear-gradient(transparent, #000 25%, #000 72%, transparent calc(100% - 55px));
   }
   .heroArt {
-    height: 78%;
-    width: 75%;
+    height: calc(100% - 185px);
+    width: 90%;
     left: auto;
     right: 0;
     bottom: 0;
@@ -902,7 +917,8 @@ dialog form button {
     margin: 20px 0 0;
   }
   .copy p {
-    margin: clamp(140px, 32vw, 210px) 0 22px;
+    grid-row: 4;
+    margin: 0 0 22px;
     max-width: 400px;
   }
   .tag {
@@ -967,9 +983,6 @@ dialog form button {
   header .btn svg {
     display: none;
   }
-  .copy p {
-    margin-top: 175px;
-  }
   .cards span {
     font-size: 16px;
   }
@@ -1028,11 +1041,6 @@ dialog form button {
   .loot {
     right: 13%;
     width: 12%;
-  }
-}
-@media (max-width: 800px) {
-  .scene {
-    mask-image: linear-gradient(transparent, #000 15%, #000 63%, transparent 94%);
   }
 }
 @media (prefers-reduced-motion: reduce) {

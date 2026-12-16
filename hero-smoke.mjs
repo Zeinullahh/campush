@@ -4,6 +4,41 @@ import assert from 'node:assert/strict';
 const base = (process.env.TEST_URL || 'http://localhost:4321/').replace(/\/?$/, '/');
 const browser = await chromium.launch({ channel: process.env.BROWSER_CHANNEL || 'chrome' });
 try {
+  for (const [width, height] of [
+    [375, 667],
+    [414, 715],
+    [414, 896],
+    [430, 932],
+  ]) {
+    const page = await browser.newPage({
+      viewport: { width, height },
+      isMobile: true,
+      locale: 'en-US',
+    });
+    for (const language of ['en', 'kk', 'ru', 'hy', 'be', 'ky']) {
+      await page.goto(base + (language === 'en' ? '' : language + '/'));
+      await page.evaluate(() => document.fonts.ready);
+      const scene = await page.locator('.scene').boundingBox();
+      const hero = await page.locator('.hero').boundingBox();
+      assert.ok(Math.abs(scene.x) < 1 && Math.abs(scene.width - width) < 1);
+      assert.ok(hero.y + hero.height >= height - 1);
+      if (height >= 715)
+        assert.ok(
+          hero.y + hero.height <= height + 1,
+          `${language} ${width}x${height}: hero ends at ${hero.y + hero.height}`,
+        );
+      assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), width);
+    }
+    await page.evaluate(() => window.scrollTo({ top: 120, behavior: 'instant' }));
+    await page.waitForFunction(() =>
+      ['.heroArt', '.orb'].every(
+        (selector) =>
+          new DOMMatrix(getComputedStyle(document.querySelector(selector)).transform).m42 > 0,
+      ),
+    );
+    await page.close();
+    console.log(width, height, 'full-width mobile scene and scroll motion');
+  }
   for (const width of [801, 900, 1280, 1440, 1920, 2560]) {
     let reference;
     for (const language of ['en', 'kk', 'ru', 'hy', 'be', 'ky']) {
