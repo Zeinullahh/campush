@@ -156,6 +156,9 @@ all('.prev,.next').forEach(
     }),
 );
 gsap.matchMedia().add('(prefers-reduced-motion:no-preference)', () => {
+  const hero = { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true };
+  gsap.to('.orb', { yPercent: 30, scrollTrigger: hero });
+  gsap.to('.heroArt', { yPercent: 12, scrollTrigger: hero });
   gsap.to('.loot', {
     y: 16,
     duration: 2,

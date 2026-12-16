@@ -35,6 +35,14 @@ const m = useMessages(locale);
           <i></i>
         </div>
         <img class="heroArt" fetchpriority="high" src={base + 'hero.webp'} alt="" />
+        <script is:inline>
+          (() => {
+            const art = document.currentScript.previousElementSibling;
+            art.classList.add('loading');
+            const reveal = () => art.classList.replace('loading', 'ready');
+            art.decode().then(reveal, reveal);
+          })();
+        </script>
         <div class="beam"></div>
         <img class="loot" src={base + 'gold_trophy.png'} alt="" />
         <img class="loot spark" src={base + 'xp_spark.png'} alt="" />
