@@ -570,6 +570,13 @@ html:not([lang='en']) .partners h2 {
   --partner-width: clamp(180px, 19vw, 230px);
   margin-top: 40px;
   overflow: hidden;
+  cursor: grab;
+  touch-action: pan-y pinch-zoom;
+  -webkit-user-select: none;
+  user-select: none;
+}
+.partner-marquee[data-dragging] {
+  cursor: grabbing;
 }
 .partner-track {
   display: flex;
@@ -584,8 +591,13 @@ html:not([lang='en']) .partners h2 {
   padding: 0 var(--partner-gap) 0 0;
   margin: 0;
 }
-.partner-marquee:hover .partner-track,
-.partner-marquee:focus-within .partner-track,
+@media (hover: hover) {
+  .partner-marquee:hover .partner-track {
+    animation-play-state: paused;
+  }
+}
+.partner-marquee[data-dragging] .partner-track,
+.partner-marquee:focus-visible .partner-track,
 .partner-marquee[data-paused='true'] .partner-track,
 .partner-marquee[data-in-view='false'] .partner-track {
   animation-play-state: paused;
@@ -608,6 +620,7 @@ html:not([lang='en']) .partners h2 {
   gap: 24px;
 }
 .partner-card img {
+  pointer-events: none;
   display: block;
   width: 100%;
   height: 80px;
@@ -648,6 +661,7 @@ html:not([data-theme='light']) .partner-card img[data-monochrome] {
   }
   .partner-marquee {
     overflow-x: auto;
+    touch-action: auto;
   }
   .partners .partner-pause {
     display: none;
