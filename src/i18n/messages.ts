@@ -16,8 +16,6 @@ export const en = {
     ],
   },
   partners: 'General partners',
-  pausePartners: 'Pause partner logos',
-  playPartners: 'Resume partner logos',
   partnerNames: ['Fitness Formula', 'Red Bull Kazakhstan', 'Silence AI', 'HOOD Training'],
   title: 'CamPush | Your body. Your controller.',
   intro:

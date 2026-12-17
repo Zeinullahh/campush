@@ -542,28 +542,7 @@ form button {
 .partners h2,
 html:not([lang='en']) .partners h2 {
   font-size: clamp(32px, 4.4vw, 62px);
-  margin-top: 0;
-}
-.partners-heading {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-}
-.partners-heading h2 {
-  margin-bottom: 0;
-}
-.partner-pause[hidden] {
-  display: none;
-}
-.partner-pause .resume-icon {
-  display: none;
-}
-.partner-pause[aria-pressed='true'] .pause-icon {
-  display: none;
-}
-.partner-pause[aria-pressed='true'] .resume-icon {
-  display: block;
+  margin: 0;
 }
 .partner-marquee {
   --partner-gap: clamp(40px, 6vw, 96px);
@@ -571,7 +550,6 @@ html:not([lang='en']) .partners h2 {
   margin-top: 40px;
   overflow: hidden;
   cursor: grab;
-  touch-action: pan-y pinch-zoom;
   -webkit-user-select: none;
   user-select: none;
 }
@@ -598,7 +576,6 @@ html:not([lang='en']) .partners h2 {
 }
 .partner-marquee[data-dragging] .partner-track,
 .partner-marquee:focus-visible .partner-track,
-.partner-marquee[data-paused='true'] .partner-track,
 .partner-marquee[data-in-view='false'] .partner-track {
   animation-play-state: paused;
 }
@@ -661,10 +638,6 @@ html:not([data-theme='light']) .partner-card img[data-monochrome] {
   }
   .partner-marquee {
     overflow-x: auto;
-    touch-action: auto;
-  }
-  .partners .partner-pause {
-    display: none;
   }
 }
 details {

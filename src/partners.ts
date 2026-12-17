@@ -1,6 +1,4 @@
-const button = document.querySelector<HTMLButtonElement>('[data-partner-pause]')!;
 const marquee = document.querySelector<HTMLElement>('.partner-marquee')!;
-button.hidden = false;
 const observer = new IntersectionObserver(([entry]) => {
   marquee.dataset.inView = String(entry.isIntersecting);
 });
@@ -26,10 +24,46 @@ function moveLogos(pixels: number) {
   return true;
 }
 
+// Choose the axis once so vertical drift can't interrupt a horizontal swipe.
+let swipe: { x: number; y: number; horizontal: boolean } | undefined;
+function endSwipe() {
+  if (swipe?.horizontal) delete marquee.dataset.dragging;
+  swipe = undefined;
+}
+marquee.addEventListener(
+  'touchstart',
+  (event) => {
+    if (reduced.matches || drag || event.touches.length !== 1) return endSwipe();
+    const touch = event.touches[0];
+    swipe = { x: touch.clientX, y: touch.clientY, horizontal: false };
+  },
+  { passive: true },
+);
+marquee.addEventListener(
+  'touchmove',
+  (event) => {
+    if (!swipe) return;
+    if (!event.cancelable || event.touches.length !== 1) return endSwipe();
+    const touch = event.touches[0];
+    const dx = swipe.x - touch.clientX;
+    if (!swipe.horizontal) {
+      if (Math.abs(touch.clientY - swipe.y) > Math.abs(dx)) return endSwipe();
+      swipe.horizontal = true;
+      marquee.dataset.dragging = '';
+    }
+    event.preventDefault();
+    moveLogos(dx);
+    swipe.x = touch.clientX;
+  },
+  { passive: false },
+);
+marquee.addEventListener('touchend', endSwipe);
+marquee.addEventListener('touchcancel', endSwipe);
+
 let drag: { id: number; x: number } | undefined;
 marquee.addEventListener('pointerdown', (event) => {
   if (!event.isPrimary || event.button !== 0 || drag) return;
-  if (reduced.matches && event.pointerType === 'touch') return;
+  if (event.pointerType === 'touch' || swipe) return;
   marquee.setPointerCapture(event.pointerId);
   drag = { id: event.pointerId, x: event.clientX };
   marquee.dataset.dragging = '';
@@ -61,13 +95,4 @@ marquee.addEventListener('keydown', (event) => {
   const step = group.getBoundingClientRect().width / group.childElementCount;
   moveLogos(event.key === 'ArrowLeft' ? -step : step);
   event.preventDefault();
-});
-
-button.addEventListener('click', () => {
-  const paused = button.getAttribute('aria-pressed') !== 'true';
-  button.setAttribute('aria-pressed', String(paused));
-  marquee.dataset.paused = String(paused);
-  const label = paused ? button.dataset.play! : button.dataset.pause!;
-  button.setAttribute('aria-label', label);
-  button.title = label;
 });
