@@ -91,6 +91,8 @@ if (picker) {
 const root = document.documentElement;
 const themeToggle = document.querySelector<HTMLButtonElement>('[data-theme-toggle]')!;
 const preference = matchMedia('(prefers-color-scheme: light)');
+const headerMotion = matchMedia('(prefers-reduced-motion: reduce)');
+let themeTransition: ViewTransition | undefined;
 let explicitChoice = false;
 try {
   explicitChoice = ['light', 'dark'].includes(localStorage.getItem('campush-theme') || '');
@@ -103,7 +105,7 @@ function syncThemeButton() {
 }
 themeToggle.hidden = false;
 syncThemeButton();
-themeToggle.addEventListener('click', () => {
+function switchTheme() {
   const theme = root.dataset.theme === 'light' ? 'dark' : 'light';
   root.dataset.theme = theme;
   explicitChoice = true;
@@ -111,6 +113,34 @@ themeToggle.addEventListener('click', () => {
     localStorage.setItem('campush-theme', theme);
   } catch {}
   syncThemeButton();
+}
+themeToggle.addEventListener('click', () => {
+  if (headerMotion.matches || !document.startViewTransition) {
+    switchTheme();
+    return;
+  }
+
+  // Expand from the control to the farthest corner, including on tall screens.
+  const bounds = themeToggle.getBoundingClientRect();
+  const x = bounds.left + bounds.width / 2;
+  const y = bounds.top + bounds.height / 2;
+  const radius = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
+  root.style.setProperty('--theme-origin', `${x}px ${y}px`);
+  root.style.setProperty('--theme-radius', `${Math.ceil(radius)}px`);
+  const transition = document.startViewTransition(() => {
+    root.classList.add('theme-changing');
+    switchTheme();
+  });
+  themeTransition = transition;
+  // A second tap can skip the reveal before the browser captures the new theme.
+  transition.ready.catch(() => {});
+  transition.finished.finally(() => {
+    if (themeTransition !== transition) return;
+    themeTransition = undefined;
+    root.classList.remove('theme-changing');
+    root.style.removeProperty('--theme-origin');
+    root.style.removeProperty('--theme-radius');
+  });
 });
 preference.addEventListener('change', () => {
   if (!explicitChoice) {
@@ -120,7 +150,6 @@ preference.addEventListener('change', () => {
 });
 
 // Assemble the header once, using transforms so its layout stays in place.
-const headerMotion = matchMedia('(prefers-reduced-motion: reduce)');
 if (siteHeader && !headerMotion.matches && window.scrollY <= 24) {
   const entrance: Animation[] = [];
   const assemble = (node: Element | null, x: number, y: number, delay: number, rotate = 0) => {
