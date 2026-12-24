@@ -1,10 +1,13 @@
 import { chromium } from 'playwright';
 import assert from 'node:assert/strict';
-import { documents } from './src/legal/documents.mjs';
+import { documentLanguage, documents } from './src/legal/documents.mjs';
 
 const base = (process.env.TEST_URL || 'http://localhost:4321/').replace(/\/?$/, '/');
 const checkedLinks = new Set();
-const russianBodies = new Map();
+const englishBodies = new Map();
+// Email and Telegram links are cited; they are not requested during the test.
+const external = /^(mailto:|https:\/\/(t\.me|telegram\.org)\/)/;
+const published = 'https://campush.online/';
 const browser = await chromium.launch({ channel: process.env.BROWSER_CHANNEL || 'chrome' });
 try {
   for (const javaScriptEnabled of [true, false]) {
@@ -28,14 +31,15 @@ try {
         assert.equal(await page.locator('header .language-picker').count(), 1);
         assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), width);
         {
-          assert.equal(await page.locator('article[lang="ru"]').count(), 1);
-          russianBodies.set(document.slug, await page.locator('article').innerText());
+          assert.equal(await page.locator('article[lang="en"]').count(), 1);
+          englishBodies.set(document.slug, await page.locator('article').innerText());
           assert.equal(await page.locator('main .legal-notice').count(), 0);
-          assert.match(await page.locator('main > .legal-status').innerText(), /To be confirmed/);
+          assert.match(await page.locator('main > .legal-status').innerText(), /2026-12-24/);
           const links = await page
             .locator('article a')
             .evaluateAll((nodes) => nodes.map((node) => node.href));
           for (const href of links) {
+            if (external.test(href) || href.startsWith(published)) continue;
             assert.ok(href.startsWith(base + 'legal/'), href);
             if (!checkedLinks.has(href)) {
               assert.equal((await context.request.get(href)).status(), 200);
@@ -44,8 +48,8 @@ try {
           }
           if (document.slug === 'weekly-competition') {
             const text = await page.locator('article').innerText();
-            assert.match(text, /Состав призов на сайте CamPush не публикуется/);
-            assert.match(text, /с первого по пятое.*до подтверждения участия/);
+            assert.match(text, /prizes are not published on the CamPush website/);
+            assert.match(text, /from first to fifth.*before participation is confirmed/);
           }
         }
         if (javaScriptEnabled) {
@@ -76,15 +80,16 @@ try {
     assert.equal(await page.locator('main > h1').innerText(), 'Legal');
     await context.close();
   }
-  assert.equal(checkedLinks.size, 4);
+  // The Terms of Use are cited only by absolute URL, so three relative targets remain.
+  assert.equal(checkedLinks.size, 3);
 
   const labels = {
-    en: ['Legal', 'Back to legal', 'To be confirmed'],
-    kk: ['Құқықтық құжаттар', 'Құқықтық құжаттарға оралу', 'Нақтыланады'],
-    ru: ['Правовые документы', 'К правовым документам', 'Будет уточнена'],
-    hy: ['Իրավական փաստաթղթեր', 'Վերադառնալ իրավական փաստաթղթերին', 'Կճշտվի'],
-    be: ['Прававыя дакументы', 'Да прававых дакументаў', 'Будзе ўдакладнена'],
-    ky: ['Укуктук документтер', 'Укуктук документтерге кайтуу', 'Такталат'],
+    en: ['Legal', 'Back to legal'],
+    kk: ['Құқықтық құжаттар', 'Құқықтық құжаттарға оралу'],
+    ru: ['Правовые документы', 'К правовым документам'],
+    hy: ['Իրավական փաստաթղթեր', 'Վերադառնալ իրավական փաստաթղթերին'],
+    be: ['Прававыя дакументы', 'Да прававых дакументаў'],
+    ky: ['Укуктук документтер', 'Укуктук документтерге кайтуу'],
   };
   const languages = Object.keys(labels);
   const localeBase = (locale) => base + (locale === 'en' ? '' : locale + '/');
@@ -112,12 +117,9 @@ try {
       for (const document of documents) {
         assert.equal((await page.goto(root + 'legal/' + document.slug + explicit)).status(), 200);
         assert.equal(await page.locator('html').getAttribute('lang'), locale);
-        assert.equal(await page.locator('article').getAttribute('lang'), 'ru');
-        assert.equal(await page.locator('article').innerText(), russianBodies.get(document.slug));
+        assert.equal(await page.locator('article').getAttribute('lang'), documentLanguage(locale));
         assert.equal(await page.locator('.legal-back').first().innerText(), labels[locale][1]);
-        assert.ok(
-          (await page.locator('main > .legal-status').innerText()).includes(labels[locale][2]),
-        );
+        assert.ok((await page.locator('main > .legal-status').innerText()).includes('2026-12-24'));
         assert.equal(
           await page.evaluate(() => document.documentElement.scrollWidth),
           javaScriptEnabled ? 390 : 320,
@@ -125,6 +127,7 @@ try {
         for (const href of await page
           .locator('article a')
           .evaluateAll((nodes) => nodes.map((node) => node.href))) {
+          if (external.test(href) || href.startsWith(published)) continue;
           assert.ok(href.startsWith(root + 'legal/'), href);
         }
         await page.locator('.language-picker summary').click();
@@ -133,7 +136,7 @@ try {
         assert.ok(panel.x >= 0 && panel.x + panel.width <= (javaScriptEnabled ? 390 : 320));
         await page.locator('.language-picker summary').click();
       }
-      // Changing the interface keeps the reader on the same Russian policy.
+      // Changing the interface keeps the reader on the same policy.
       const next = languages[(index + 1) % languages.length];
       await page.locator('.language-picker summary').click();
       await page.locator(`[data-language-option][lang="${next}"]`).click();
@@ -143,10 +146,7 @@ try {
           new URL(localeBase(next) + 'legal/weekly-competition').pathname,
       );
       assert.equal(await page.locator('html').getAttribute('lang'), next);
-      assert.equal(
-        await page.locator('article').innerText(),
-        russianBodies.get('weekly-competition'),
-      );
+      assert.equal(await page.locator('article').getAttribute('lang'), documentLanguage(next));
       if (javaScriptEnabled) {
         // A subsequent canonical app link retains the selected interface language.
         await page.goto(base + 'legal/terms-of-use?source=app#1-account');
@@ -189,7 +189,7 @@ try {
       url.searchParams.get('lang') === 'en',
   );
   assert.equal(await page.locator('html').getAttribute('lang'), 'en');
-  assert.equal(await page.locator('article').innerText(), russianBodies.get('privacy'));
+  assert.equal(await page.locator('article').innerText(), englishBodies.get('privacy'));
   await blocked.close();
 } finally {
   await browser.close();

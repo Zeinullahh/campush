@@ -1,18 +1,18 @@
 ---
 import Layout from './Layout.astro';
 import { useMessages, base, localizedPath, type Locale } from './i18n/messages';
-import { editions } from './legal/editions';
+import type { Edition } from './legal/editions';
 import Footer from './Footer.astro';
 import { ArrowLeft } from '@lucide/astro';
 interface Props {
   locale?: Locale;
-  edition: (typeof editions)[number];
+  edition: Edition;
 }
 const { edition, locale = 'en' } = Astro.props;
 const m = useMessages(locale);
 const showContent = edition.approved || import.meta.env.DEV;
 const title = showContent ? edition.frontmatter.title : m[edition.titleKey as keyof typeof m];
-// Only the links change with the interface locale. The Russian document stays intact.
+// Links between documents keep the reader in the selected interface language.
 const content = showContent
   ? (await edition.compiledContent()).replaceAll(
       `href="${base}legal/`,

@@ -608,6 +608,13 @@ html:not([lang='en']) .partners h2 {
 html:not([data-theme='light']) .partner-card img[data-monochrome] {
   filter: url('#partner-transparent') invert(1);
 }
+.partner-card img[data-logo-theme] {
+  filter: none;
+}
+html[data-theme='light'] .partner-card img[data-logo-theme='dark'],
+html:not([data-theme='light']) .partner-card img[data-logo-theme='light'] {
+  display: none;
+}
 .partner-name {
   color: var(--muted);
   font-size: 12px;

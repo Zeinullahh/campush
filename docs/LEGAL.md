@@ -11,8 +11,11 @@ URLs redirect to `/legal/privacy` and `/legal/terms-of-use`, respectively;
 localized variants keep their interface locale prefix. Static hosts receive HTML redirects; configure
 HTTP redirects at the host if required. There are no separate summary policies.
 
-The four self-contained legal sources are in `src/legal/editions/`. Edit and version
-them in this website repository. There is no import or synchronization step from
+The legal sources are in `src/legal/editions/` as `<document>.<language>.md`: four
+Russian originals (`ru`) and their English (`en`), Armenian (`hy`) and Belarusian
+(`be`) translations. When a Russian original changes, update all three translations in
+the same change; `legal.test.mjs` compares their structure, links, numbers and dates.
+Edit and version them in this website repository. There is no import or synchronization step from
 another project. The internal launch review is not included in this repository or
 the website output.
 
@@ -37,7 +40,7 @@ status: approved
 effectiveDate: '2027-01-01' # replace with the actual approved effective date
 version: '1.0' # replace with the actual edition
 approvedBy: 'Approver' # actual internal approval reference, never rendered
-language: ru
+language: ru # must match the file suffix: ru, en, hy or be
 ```
 
 Without the explicit per-edition exception, approved editions with missing metadata,
@@ -48,7 +51,7 @@ Validation does not provide legal approval.
 Dates are explicit approved dates, never the build date. Preserve versioned copies
 of past approved editions in source control when replacing the current text.
 
-Relative links between the four source documents become their permanent public
+Relative links between the source documents become their permanent public
 URLs at build time, including deployment prefixes and heading fragments. Links to
 other Markdown files fail the build. Prize contents belong exclusively in CamPush;
 the website rules state that prizes for places one through five appear in the app
@@ -56,11 +59,11 @@ before participation is confirmed.
 
 Legal UI copy comes from the local typed catalogue in `src/i18n/legal-messages.ts`
 through `useMessages()`. The selector appears on the index and every document.
-English, Kazakh, Russian, Armenian, Belarusian and Kyrgyz interfaces share the same
-Russian policy text. `/legal/...` URLs remain available; `/{locale}/legal/...` routes
+English, Russian, Armenian and Belarusian interfaces show the document in their own
+language. Kazakh and Kyrgyz interfaces have no translated editions and show the Russian
+original. `/legal/...` URLs remain available; `/{locale}/legal/...` routes
 select another interface language. Explicit locale routes also work without JavaScript.
-Only navigation, document-link labels, status labels and site controls are translated;
-the document heading and body remain Russian and carry `lang="ru"`.
+The document heading and body carry the `lang` attribute of the edition shown.
 
 On unprefixed legal URLs, JavaScript selects the saved preference or browser's primary
 language, just as on the home page. `?lang=en` explicitly selects English. Switching
@@ -70,5 +73,5 @@ returns to that language's home page. All routes and links respect `BASE_PATH`.
 
 Verification: build, start `npm run preview`, then run `npm run test:legal`.
 The browser checks require the four approved texts, their cross-links and the
-unconfirmed effective-date labels to be visible in the public build. `TEST_URL`
+effective date to be visible in the public build. `TEST_URL`
 supports another port or deployment prefix, including the development server.

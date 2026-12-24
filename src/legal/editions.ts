@@ -1,5 +1,6 @@
 import type { MarkdownInstance } from 'astro';
-import { documents, isApproved } from './documents.mjs';
+import type { Locale } from '../i18n/messages';
+import { documentLanguage, documents, isApproved, sourceFor } from './documents.mjs';
 
 interface Metadata {
   title: string;
@@ -8,11 +9,36 @@ interface Metadata {
   version: string | null;
   approvedBy: string | null;
   publicationApprovedWithUnresolvedFields?: boolean;
-  language: 'en' | 'ru';
+  language:
+    | 'en'
+    | 'ru'
+    | 'hy'
+    | 'be'
+    | 'es'
+    | 'pt'
+    | 'it'
+    | 'ja'
+    | 'ko'
+    | 'de'
+    | 'ar'
+    | 'tr'
+    | 'pl'
+    | 'ms'
+    | 'id';
 }
 const modules = import.meta.glob<MarkdownInstance<Metadata>>('./editions/*.md', { eager: true });
-export const editions = documents.map((document) => {
-  const module = modules[`./editions/${document.source}`];
-  if (!module) throw new Error(`Missing legal edition: ${document.source}`);
-  return { ...document, ...module, approved: isApproved(module.frontmatter, module.rawContent()) };
-});
+export type Edition = ReturnType<typeof editionsFor>[number];
+export const editionsFor = (locale: Locale = 'en') =>
+  documents.map((document) => {
+    const language = documentLanguage(locale);
+    const source = sourceFor(document, language);
+    const module = modules[`./editions/${source}`];
+    if (!module) throw new Error(`Missing legal edition: ${source}`);
+    if (module.frontmatter.language !== language)
+      throw new Error(`Legal edition ${source} must declare language: ${language}`);
+    return {
+      ...document,
+      ...module,
+      approved: isApproved(module.frontmatter, module.rawContent()),
+    };
+  });

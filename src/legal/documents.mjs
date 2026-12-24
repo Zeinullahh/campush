@@ -1,3 +1,4 @@
+// `source` is the original Russian edition; translations sit beside it as `<name>.<language>.md`.
 export const documents = [
   { slug: 'terms-of-use', source: 'terms-of-use.ru.md', titleKey: 'legalTermsOfUse' },
   { slug: 'terms-of-service', source: 'terms-of-service.ru.md', titleKey: 'legalTermsOfService' },
@@ -8,6 +9,28 @@ export const documents = [
     titleKey: 'legalWeeklyCompetition',
   },
 ];
+
+export const documentLanguages = [
+  'ru',
+  'en',
+  'hy',
+  'be',
+  'es',
+  'pt',
+  'it',
+  'ja',
+  'ko',
+  'de',
+  'ar',
+  'tr',
+  'pl',
+  'ms',
+  'id',
+];
+// Kazakh and Kyrgyz interfaces have no translated editions and show the Russian original.
+export const documentLanguage = (locale) => (documentLanguages.includes(locale) ? locale : 'ru');
+export const sourceFor = (document, language) =>
+  document.source.replace(/\.ru\.md$/, `.${language}.md`);
 
 export function isApproved(metadata, content) {
   if (metadata.status === 'draft') return false;
@@ -25,7 +48,7 @@ export function isApproved(metadata, content) {
     !metadata.title?.trim() ||
     !metadata.version?.trim() ||
     !metadata.approvedBy?.trim() ||
-    !['en', 'ru'].includes(metadata.language) ||
+    !documentLanguages.includes(metadata.language) ||
     (!allowUnresolved &&
       /\[(?:УТОЧНИТЬ|TODO|TBD)[^\]]*\]|рабочий проект|черновик|working draft/i.test(
         JSON.stringify(metadata) + content,
@@ -43,8 +66,10 @@ export function remarkLegalLinks({ base = '/' } = {}) {
     function visit(node) {
       if ((node.type === 'link' || node.type === 'definition') && node.url) {
         const [file, fragment] = node.url.split('#');
-        const document = documents.find(
-          (entry) => file === entry.source || file === './' + entry.source,
+        const document = documents.find((entry) =>
+          documentLanguages.some(
+            (language) => file.replace(/^\.\//, '') === sourceFor(entry, language),
+          ),
         );
         if (document)
           node.url = `${base.replace(/\/?$/, '/')}legal/${document.slug}${fragment ? '#' + fragment : ''}`;

@@ -3,7 +3,7 @@ import type { Messages } from './messages';
 export const translations = {
   kk: {
     weeklyPrizes: {
-      eyebrow: 'Апталық жарыс жүлделері',
+      eyebrow: 'Жарыс жүлделері',
       title: 'Еңбегіңе лайық жүлде.',
       intro: 'Үздік бестікке кіріп, Fitness Formula ұсынған жүлделі жиынтықты ұтып ал.',
       rules: 'Жарыс ережелері',
@@ -16,7 +16,7 @@ export const translations = {
       ],
     },
     partners: 'Бас серіктестер',
-    partnerNames: ['Fitness Formula', 'Red Bull Kazakhstan', 'Silence AI', 'HOOD Training'],
+    partnerNames: ['Fitness Formula', 'Red Bull Kazakhstan', 'Silence AI', 'Федерация Street Workout Казахстан'],
     searchLanguage: 'Елді немесе тілді іздеу',
     noLanguages: 'Тілдер табылмады',
     switchToLight: 'Ашық тақырыпқа ауысу',
@@ -145,7 +145,7 @@ export const translations = {
   },
   ru: {
     weeklyPrizes: {
-      eyebrow: 'Призы еженедельных соревнований',
+      eyebrow: 'Призы соревнований',
       title: 'Твои усилия. Твоя награда.',
       intro: 'Попади в пятёрку лучших и выиграй призовой набор от Fitness Formula.',
       rules: 'Правила соревнований',
@@ -158,7 +158,7 @@ export const translations = {
       ],
     },
     partners: 'Генеральные партнёры',
-    partnerNames: ['Fitness Formula', 'Red Bull Kazakhstan', 'Silence AI', 'HOOD Training'],
+    partnerNames: ['Fitness Formula', 'Red Bull Kazakhstan', 'Silence AI', 'Федерация Street Workout Казахстан'],
     searchLanguage: 'Поиск страны или языка',
     noLanguages: 'Языки не найдены',
     switchToLight: 'Включить светлую тему',
@@ -287,7 +287,7 @@ export const translations = {
   },
   hy: {
     weeklyPrizes: {
-      eyebrow: 'Շաբաթական մրցումների մրցանակներ',
+      eyebrow: 'Մրցումների մրցանակներ',
       title: 'Քո ջանքը։ Քո պարգևը։',
       intro: 'Հայտնվիր լավագույն հնգյակում և շահիր Fitness Formula-ի մրցանակային հավաքածուն։',
       rules: 'Մրցույթի կանոններ',
@@ -300,7 +300,7 @@ export const translations = {
       ],
     },
     partners: 'Գլխավոր գործընկերներ',
-    partnerNames: ['Fitness Formula', 'Red Bull Kazakhstan', 'Silence AI', 'HOOD Training'],
+    partnerNames: ['Fitness Formula', 'Red Bull Kazakhstan', 'Silence AI', 'Федерация Street Workout Казахстан'],
     searchLanguage: 'Որոնել երկիրը կամ լեզուն',
     noLanguages: 'Լեզուներ չեն գտնվել',
     switchToLight: 'Միացնել լուսավոր թեման',
@@ -436,7 +436,7 @@ export const translations = {
   },
   be: {
     weeklyPrizes: {
-      eyebrow: 'Прызы штотыднёвых спаборніцтваў',
+      eyebrow: 'Прызы спаборніцтваў',
       title: 'Твае намаганні. Твая ўзнагарода.',
       intro: 'Трапі ў пяцёрку найлепшых і выйграй прызавы набор ад Fitness Formula.',
       rules: 'Правілы спаборніцтваў',
@@ -449,7 +449,7 @@ export const translations = {
       ],
     },
     partners: 'Генеральныя партнёры',
-    partnerNames: ['Fitness Formula', 'Red Bull Kazakhstan', 'Silence AI', 'HOOD Training'],
+    partnerNames: ['Fitness Formula', 'Red Bull Kazakhstan', 'Silence AI', 'Федерация Street Workout Казахстан'],
     searchLanguage: 'Пошук краіны або мовы',
     noLanguages: 'Мовы не знойдзены',
     switchToLight: 'Уключыць светлую тэму',
@@ -578,7 +578,7 @@ export const translations = {
   },
   ky: {
     weeklyPrizes: {
-      eyebrow: 'Жумалык мелдештердин сыйлыктары',
+      eyebrow: 'Мелдештердин сыйлыктары',
       title: 'Аракетиңе татыктуу сыйлык.',
       intro: 'Мыкты бештикке кирип, Fitness Formula сунуштаган сыйлык топтомун утуп ал.',
       rules: 'Мелдештин эрежелери',
@@ -591,7 +591,7 @@ export const translations = {
       ],
     },
     partners: 'Башкы өнөктөштөр',
-    partnerNames: ['Fitness Formula', 'Red Bull Kazakhstan', 'Silence AI', 'HOOD Training'],
+    partnerNames: ['Fitness Formula', 'Red Bull Kazakhstan', 'Silence AI', 'Федерация Street Workout Казахстан'],
     searchLanguage: 'Өлкөнү же тилди издөө',
     noLanguages: 'Тилдер табылган жок',
     switchToLight: 'Ачык темага өтүү',

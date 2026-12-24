@@ -1,12 +1,12 @@
 ---
 import LegalDocument from '../../../LegalDocument.astro';
 import { locales } from '../../../i18n/messages';
-import { editions } from '../../../legal/editions';
+import { editionsFor } from '../../../legal/editions';
 export function getStaticPaths() {
   return locales
     .filter((locale) => locale !== 'en')
     .flatMap((locale) =>
-      editions.map((edition) => ({
+      editionsFor(locale).map((edition) => ({
         params: { lang: locale, document: edition.slug },
         props: { locale, edition },
       })),

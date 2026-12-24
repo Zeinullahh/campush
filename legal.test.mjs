@@ -1,7 +1,29 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile, readdir } from 'node:fs/promises';
-import { documents, isApproved, remarkLegalLinks } from './src/legal/documents.mjs';
+import {
+  documentLanguage,
+  documentLanguages,
+  documents,
+  isApproved,
+  remarkLegalLinks,
+  sourceFor,
+} from './src/legal/documents.mjs';
+
+const locales = ['en', 'kk', 'ru', 'hy', 'be', 'ky'];
+const readEdition = (document, language) =>
+  readFile(
+    new URL(`./src/legal/editions/${sourceFor(document, language)}`, import.meta.url),
+    'utf8',
+  );
+const readPage = (document, locale) =>
+  readFile(
+    new URL(
+      `./dist/${locale === 'en' ? '' : locale + '/'}legal/${document.slug}/index.html`,
+      import.meta.url,
+    ),
+    'utf8',
+  );
 
 const approved = {
   title: 'Approved edition',
@@ -28,9 +50,12 @@ test('only complete explicitly approved editions are publishable', () => {
 test('all document links retain their targets, fragments and deployment prefix', () => {
   for (const base of ['/', '/campush/']) {
     for (const document of documents) {
-      const tree = { children: [{ type: 'link', url: document.source + '#section' }] };
-      remarkLegalLinks({ base })(tree);
-      assert.equal(tree.children[0].url, `${base}legal/${document.slug}#section`);
+      for (const language of documentLanguages) {
+        const url = sourceFor(document, language) + '#section';
+        const tree = { children: [{ type: 'link', url }] };
+        remarkLegalLinks({ base })(tree);
+        assert.equal(tree.children[0].url, `${base}legal/${document.slug}#section`);
+      }
     }
   }
   assert.throws(() =>
@@ -66,21 +91,18 @@ test('production artifacts show approved documents and exclude the internal repo
     }
   }
   await scan(new URL('./dist/', import.meta.url));
-  for (const document of documents) {
-    const edition = await readFile(
-      new URL(`./src/legal/editions/${document.source}`, import.meta.url),
-      'utf8',
-    );
-    const html = await readFile(
-      new URL(`./dist/legal/${document.slug}/index.html`, import.meta.url),
-      'utf8',
-    );
+  for (const [document, locale] of documents.flatMap((d) => locales.map((l) => [d, l]))) {
+    const edition = await readEdition(document, documentLanguage(locale));
+    const html = await readPage(document, locale);
     if (/^status: draft$/m.test(edition)) {
       assert.ok(!html.includes('<article'), 'Draft body must be absent from production HTML');
     } else {
       assert.ok(html.includes('<article'), 'Approved body must be visible in production HTML');
-      assert.ok(html.includes('УТОЧНИТЬ'), 'Owner-approved unresolved fields must remain visible');
-      assert.ok(html.includes('To be confirmed'), 'Unknown effective date must not be invented');
+      assert.ok(!html.includes('УТОЧНИТЬ'), 'Published editions must have no unresolved fields');
+      assert.ok(
+        !html.includes('To be confirmed'),
+        'Published editions must show a confirmed effective date',
+      );
       assert.ok(
         !html.includes('legal-notice'),
         'Approved editions must not show a draft or unpublished notice',
@@ -89,22 +111,56 @@ test('production artifacts show approved documents and exclude the internal repo
   }
 });
 
-test('all interface languages keep the exact Russian document body', async () => {
+test('each interface language shows its own edition, or Russian without a translation', async () => {
+  assert.deepEqual(locales.map(documentLanguage), ['en', 'ru', 'ru', 'hy', 'be', 'ru']);
   for (const document of documents) {
-    const original = await readFile(
-      new URL(`./dist/legal/${document.slug}/index.html`, import.meta.url),
-      'utf8',
-    );
-    const article = original.match(/<article\b[^>]*>([\s\S]*?)<\/article>/)[1];
-    for (const locale of ['kk', 'ru', 'hy', 'be', 'ky']) {
-      const localized = await readFile(
-        new URL(`./dist/${locale}/legal/${document.slug}/index.html`, import.meta.url),
-        'utf8',
-      );
-      assert.ok(localized.includes(`<html lang="${locale}"`));
-      assert.ok(localized.includes('lang="ru"'));
-      const localizedArticle = localized.match(/<article\b[^>]*>([\s\S]*?)<\/article>/)[1];
-      assert.equal(localizedArticle.replaceAll(`/${locale}/legal/`, '/legal/'), article);
+    for (const locale of locales) {
+      const language = documentLanguage(locale);
+      const edition = await readEdition(document, language);
+      const html = await readPage(document, locale);
+      assert.ok(html.includes(`<html lang="${locale}"`));
+      assert.match(html, new RegExp(`<article\\b[^>]*lang="${language}"`));
+      const title = edition.match(/^title: ['"](.+)['"]$/m)[1];
+      assert.equal(html.match(/<h1[^>]*>([^<]*)<\/h1>/)[1], title);
+    }
+  }
+});
+
+test('translations keep the structure, links, dates and contacts of the Russian original', async () => {
+  const shape = (text) => {
+    const body = text.replaceAll('\r', '').split('\n---\n').slice(1).join('\n---\n');
+    const all = (pattern) => (body.match(pattern) ?? []).sort();
+    return {
+      frontmatter: ['status', 'effectiveDate', 'version'].map((key) =>
+        text.match(new RegExp(`^${key}: .*$`, 'm'))[0].trim(),
+      ),
+      blocks: body
+        .split(/\n\s*\n/)
+        .map((block) => block.trim())
+        .filter(Boolean)
+        .map((block) => block.match(/^(#+|\|)/)?.[0] ?? 'p'),
+      rows: all(/^\|/gm).length,
+      cities: all(/^\|[^|\n]*\|[^|\n]*\|$/gm)
+        .map((row) => row.split(',').length)
+        .sort(),
+      links: all(/\]\([^)]+\)/g)
+        .map((link) =>
+          link
+            .replace(/\.(ru|en|hy|be|es|pt|it|ja|ko|de|ar|tr|pl|ms|id)\.md/, '.md')
+            .replace(/online\/(ru|hy|be)\//, 'online/'),
+        )
+        .sort(),
+      numbers: all(/\d[\d /]*/g)
+        .map((number) => number.trim())
+        .sort(),
+      emails: all(/info@campush\.online/g).length,
+    };
+  };
+  for (const document of documents) {
+    const original = shape(await readEdition(document, 'ru'));
+    for (const language of documentLanguages.filter((value) => value !== 'ru')) {
+      const translated = shape(await readEdition(document, language));
+      assert.deepEqual(translated, original, sourceFor(document, language));
     }
   }
 });

@@ -21,6 +21,7 @@ interface Props {
 }
 const locale = Astro.props.locale ?? 'en';
 const m = useMessages(locale);
+const partnerLogos = ['fitness-formula', 'red-bull-kazakhstan', 'silence-ai', 'street-workout-kazakhstan-light'];
 ---
 
 <Layout locale={locale} landing>
@@ -120,19 +121,26 @@ const m = useMessages(locale);
               {m.partnerNames.map((name, i) => (
                 <li class="partner-card">
                   <img
-                    data-monochrome={i >= 2 ? 'true' : undefined}
-                    src={
-                      base +
-                      'partners/' +
-                      ['fitness-formula', 'red-bull-kazakhstan', 'silence-ai', 'hood-training'][i] +
-                      '.png'
-                    }
+                    data-monochrome={i === 2 ? 'true' : undefined}
+                    data-logo-theme={i === 3 ? 'light' : undefined}
+                    src={base + 'partners/' + partnerLogos[i] + '.png'}
                     alt={duplicate ? '' : name}
                     loading="lazy"
                     decoding="async"
                     width="240"
                     height="80"
                   />
+                  {i === 3 && (
+                    <img
+                      data-logo-theme="dark"
+                      src={base + 'partners/street-workout-kazakhstan-dark.png'}
+                      alt={duplicate ? '' : name}
+                      loading="lazy"
+                      decoding="async"
+                      width="240"
+                      height="80"
+                    />
+                  )}
                   <span class="partner-name" aria-hidden="true">
                     {name}
                   </span>

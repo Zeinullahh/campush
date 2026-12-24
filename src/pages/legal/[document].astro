@@ -1,8 +1,8 @@
 ---
 import LegalDocument from '../../LegalDocument.astro';
-import { editions } from '../../legal/editions';
+import { editionsFor } from '../../legal/editions';
 export function getStaticPaths() {
-  return editions.map((edition) => ({ params: { document: edition.slug }, props: { edition } }));
+  return editionsFor('en').map((edition) => ({ params: { document: edition.slug }, props: { edition } }));
 }
 ---
 

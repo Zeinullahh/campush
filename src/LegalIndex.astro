@@ -1,7 +1,7 @@
 ---
 import Layout from './Layout.astro';
 import { useMessages, localizedPath, type Locale } from './i18n/messages';
-import { editions } from './legal/editions';
+import { editionsFor } from './legal/editions';
 import Footer from './Footer.astro';
 import { ArrowLeft } from '@lucide/astro';
 interface Props {
@@ -9,6 +9,7 @@ interface Props {
 }
 const locale = Astro.props.locale ?? 'en';
 const m = useMessages(locale);
+const editions = editionsFor(locale);
 ---
 
 <Layout legal locale={locale} page="legal" title={`${m.legalTitle} | ${m.brand}`}>

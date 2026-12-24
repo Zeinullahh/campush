@@ -1,6 +1,6 @@
 export const legalMessages = {
   legalTitle: 'Legal',
-  legalIntro: 'CamPush terms, privacy policy and weekly competition rules.',
+  legalIntro: 'CamPush terms, privacy policy and competition rules.',
   legalBack: 'Back to legal',
   legalEffectiveDate: 'Effective date',
   legalDatePending: 'To be confirmed',
@@ -10,7 +10,7 @@ export const legalMessages = {
   legalTermsOfUse: 'Terms of Use',
   legalTermsOfService: 'Terms of Service',
   legalPrivacy: 'Privacy Policy',
-  legalWeeklyCompetition: 'Weekly Competition and Prize Rules',
+  legalWeeklyCompetition: 'Competition and Prize Rules',
 } as const;
 
 export type LegalMessages = { [Key in keyof typeof legalMessages]: string };
@@ -18,7 +18,7 @@ export type LegalMessages = { [Key in keyof typeof legalMessages]: string };
 export const legalTranslations = {
   kk: {
     legalTitle: 'Құқықтық құжаттар',
-    legalIntro: 'CamPush пайдалану шарттары, құпиялылық саясаты және апталық жарыс ережелері.',
+    legalIntro: 'CamPush пайдалану шарттары, құпиялылық саясаты және жарыс ережелері.',
     legalBack: 'Құқықтық құжаттарға оралу',
     legalEffectiveDate: 'Күшіне ену күні',
     legalDatePending: 'Нақтыланады',
@@ -29,11 +29,11 @@ export const legalTranslations = {
     legalTermsOfUse: 'Пайдалану шарттары',
     legalTermsOfService: 'Қызмет көрсету шарттары',
     legalPrivacy: 'Құпиялылық саясаты',
-    legalWeeklyCompetition: 'Апталық жарыс және жүлделерді табыстау ережелері',
+    legalWeeklyCompetition: 'Жарыс және жүлделерді табыстау ережелері',
   },
   ru: {
     legalTitle: 'Правовые документы',
-    legalIntro: 'Условия CamPush, политика конфиденциальности и правила еженедельных соревнований.',
+    legalIntro: 'Условия CamPush, политика конфиденциальности и правила соревнований.',
     legalBack: 'К правовым документам',
     legalEffectiveDate: 'Дата вступления в силу',
     legalDatePending: 'Будет уточнена',
@@ -44,12 +44,12 @@ export const legalTranslations = {
     legalTermsOfUse: 'Условия использования',
     legalTermsOfService: 'Условия оказания услуг',
     legalPrivacy: 'Политика конфиденциальности',
-    legalWeeklyCompetition: 'Правила еженедельных соревнований и вручения призов',
+    legalWeeklyCompetition: 'Правила соревнований и вручения призов',
   },
   hy: {
     legalTitle: 'Իրավական փաստաթղթեր',
     legalIntro:
-      'CamPush-ի պայմանները, գաղտնիության քաղաքականությունը և շաբաթական մրցումների կանոնները։',
+      'CamPush-ի պայմանները, գաղտնիության քաղաքականությունը և մրցումների կանոնները։',
     legalBack: 'Վերադառնալ իրավական փաստաթղթերին',
     legalEffectiveDate: 'Ուժի մեջ մտնելու ամսաթիվ',
     legalDatePending: 'Կճշտվի',
@@ -60,11 +60,11 @@ export const legalTranslations = {
     legalTermsOfUse: 'Օգտագործման պայմաններ',
     legalTermsOfService: 'Ծառայությունների մատուցման պայմաններ',
     legalPrivacy: 'Գաղտնիության քաղաքականություն',
-    legalWeeklyCompetition: 'Շաբաթական մրցումների և մրցանակների հանձնման կանոններ',
+    legalWeeklyCompetition: 'Մրցումների և մրցանակների հանձնման կանոններ',
   },
   be: {
     legalTitle: 'Прававыя дакументы',
-    legalIntro: 'Умовы CamPush, палітыка прыватнасці і правілы штотыднёвых спаборніцтваў.',
+    legalIntro: 'Умовы CamPush, палітыка прыватнасці і правілы спаборніцтваў.',
     legalBack: 'Да прававых дакументаў',
     legalEffectiveDate: 'Дата ўступлення ў сілу',
     legalDatePending: 'Будзе ўдакладнена',
@@ -75,7 +75,7 @@ export const legalTranslations = {
     legalTermsOfUse: 'Умовы выкарыстання',
     legalTermsOfService: 'Умовы аказання паслуг',
     legalPrivacy: 'Палітыка прыватнасці',
-    legalWeeklyCompetition: 'Правілы штотыднёвых спаборніцтваў і ўручэння прызоў',
+    legalWeeklyCompetition: 'Правілы спаборніцтваў і ўручэння прызоў',
   },
   ky: {
     legalTitle: 'Укуктук документтер',
@@ -90,6 +90,6 @@ export const legalTranslations = {
     legalTermsOfUse: 'Колдонуу шарттары',
     legalTermsOfService: 'Кызмат көрсөтүү шарттары',
     legalPrivacy: 'Купуялык саясаты',
-    legalWeeklyCompetition: 'Жумалык мелдештердин жана сыйлыктарды тапшыруунун эрежелери',
+    legalWeeklyCompetition: 'Мелдештердин жана сыйлыктарды тапшыруунун эрежелери',
   },
 } satisfies Record<'kk' | 'ru' | 'hy' | 'be' | 'ky', LegalMessages>;
