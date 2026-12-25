@@ -1,5 +1,5 @@
 ---
-title: "Termini d'uso di CamPush"
+title: 'Condizioni di utilizzo di CamPush'
 status: approved
 effectiveDate: '2026-12-24'
 version: 'publication-1'

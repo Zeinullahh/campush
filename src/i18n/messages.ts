@@ -145,12 +145,48 @@ export const en = {
   noLanguages: 'No languages found',
   switchToLight: 'Switch to light theme',
   switchToDark: 'Switch to dark theme',
-  countries: ['United Kingdom', 'Kazakhstan', 'Russia', 'Armenia', 'Belarus', 'Kyrgyzstan'],
+  countries: [
+    'United Kingdom',
+    'Kazakhstan',
+    'Russia',
+    'Armenia',
+    'Belarus',
+    'Kyrgyzstan',
+    'Spain',
+    'Portugal',
+    'Italy',
+    'Japan',
+    'South Korea',
+    'Germany',
+    'Saudi Arabia',
+    'Turkey',
+    'Poland',
+    'Malaysia',
+    'Indonesia',
+  ],
 } as const;
 type Widen<T> = T extends string ? string : { readonly [K in keyof T]: Widen<T[K]> };
 export type Messages = Widen<typeof en>;
 import { translations } from './translations';
-export const locales = ['en', 'kk', 'ru', 'hy', 'be', 'ky'] as const;
+export const locales = [
+  'en',
+  'kk',
+  'ru',
+  'hy',
+  'be',
+  'ky',
+  'es',
+  'pt',
+  'it',
+  'ja',
+  'ko',
+  'de',
+  'ar',
+  'tr',
+  'pl',
+  'ms',
+  'id',
+] as const;
 export type Locale = (typeof locales)[number];
 export const languageNames: Record<Locale, string> = {
   en: 'English',
@@ -159,6 +195,17 @@ export const languageNames: Record<Locale, string> = {
   hy: 'Հայերեն',
   be: 'Беларуская',
   ky: 'Кыргызча',
+  es: 'Español',
+  pt: 'Português',
+  it: 'Italiano',
+  ja: '日本語',
+  ko: '한국어',
+  de: 'Deutsch',
+  ar: 'العربية',
+  tr: 'Türkçe',
+  pl: 'Polski',
+  ms: 'Bahasa Melayu',
+  id: 'Bahasa Indonesia',
 };
 export const languageOptions: Record<Locale, { flag: string; search: string }> = {
   en: {
@@ -188,6 +235,50 @@ export const languageOptions: Record<Locale, { flag: string; search: string }> =
     flag: 'kg',
     search:
       'Kyrgyz Kirgiz Kyrgyzcha Kyrgyzstan Kirghizstan Кыргыз Кыргызча Кыргызстан Киргизия киргизский',
+  },
+  es: {
+    flag: 'es',
+    search: 'Spanish Español Espana Spain España испанский испанская Іспанія Hispania',
+  },
+  pt: {
+    flag: 'pt',
+    search: 'Portuguese Português Portugal Português португальский Партугалія Portugali',
+  },
+  it: {
+    flag: 'it',
+    search: 'Italian Italiano Italy Italia итальянский Італія Itali',
+  },
+  ja: {
+    flag: 'jp',
+    search: 'Japanese Japan Nihon Nippon 日本 日本語 японский Японія Japon',
+  },
+  ko: {
+    flag: 'kr',
+    search: 'Korean Hangugeo South Korea 한국 한국어 корейский Карэя Koryo',
+  },
+  de: {
+    flag: 'de',
+    search: 'German Deutsch Germany Deutschland немецкий Нямеччына Germaniya',
+  },
+  ar: {
+    flag: 'sa',
+    search: 'Arabic Arabia العربية Saudi Arabia арабский Аравія Arabistan',
+  },
+  tr: {
+    flag: 'tr',
+    search: 'Turkish Türkçe Turkey Türkiye турецкий Турцыя Turkiye',
+  },
+  pl: {
+    flag: 'pl',
+    search: 'Polish Polski Poland Polska польский Польшча Polsha',
+  },
+  ms: {
+    flag: 'my',
+    search: 'Malay Melayu Bahasa Malaysia малайский Малайзія Malezya',
+  },
+  id: {
+    flag: 'id',
+    search: 'Indonesian Bahasa Indonesia индонезийский Інданезія Indoneziya',
   },
 };
 export const useMessages = (locale: Locale = 'en'): Messages & LegalMessages => ({

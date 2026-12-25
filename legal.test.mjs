@@ -10,7 +10,7 @@ import {
   sourceFor,
 } from './src/legal/documents.mjs';
 
-const locales = ['en', 'kk', 'ru', 'hy', 'be', 'ky'];
+const locales = ['en', 'kk', 'ru', 'hy', 'be', 'ky', 'es', 'pt', 'it', 'ja', 'ko', 'de', 'ar', 'tr', 'pl', 'ms', 'id'];
 const readEdition = (document, language) =>
   readFile(
     new URL(`./src/legal/editions/${sourceFor(document, language)}`, import.meta.url),
@@ -112,7 +112,10 @@ test('production artifacts show approved documents and exclude the internal repo
 });
 
 test('each interface language shows its own edition, or Russian without a translation', async () => {
-  assert.deepEqual(locales.map(documentLanguage), ['en', 'ru', 'ru', 'hy', 'be', 'ru']);
+  assert.deepEqual(
+    locales.map(documentLanguage),
+    ['en', 'ru', 'ru', 'hy', 'be', 'ru', 'es', 'pt', 'it', 'ja', 'ko', 'de', 'ar', 'tr', 'pl', 'ms', 'id'],
+  );
   for (const document of documents) {
     for (const locale of locales) {
       const language = documentLanguage(locale);

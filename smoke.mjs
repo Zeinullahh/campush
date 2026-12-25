@@ -2,7 +2,7 @@ import { chromium } from 'playwright';
 import assert from 'node:assert/strict';
 const browser = await chromium.launch({ channel: process.env.BROWSER_CHANNEL || 'chrome' });
 const base = (process.env.TEST_URL || 'http://localhost:4321/').replace(/\/?$/, '/');
-const languages = ['en', 'kk', 'ru', 'hy', 'be', 'ky'];
+const languages = ['en', 'kk', 'ru', 'hy', 'be', 'ky', 'es', 'pt', 'it', 'ja', 'ko', 'de', 'ar', 'tr', 'pl', 'ms', 'id'];
 const home = (language) => base + (language === 'en' ? '' : language + '/');
 try {
   for (const language of languages) {
@@ -54,6 +54,11 @@ try {
       for (const theme of ['dark', 'light']) {
         if ((await page.locator('html').getAttribute('data-theme')) !== theme)
           await page.locator('[data-theme-toggle]').click();
+        // The theme switch may animate through a view transition; wait for it to settle.
+        await page.waitForFunction(
+          (expected) => document.documentElement.dataset.theme === expected,
+          theme,
+        );
         assert.equal(await page.locator('html').getAttribute('data-theme'), theme);
         assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), width);
         await assertHeader();
@@ -67,7 +72,7 @@ try {
         );
       assert.deepEqual(clipped, [], `${language} ${width}: clipped text`);
       await page.locator('.language-picker summary').click();
-      assert.equal(await page.locator('.language-options a:visible').count(), 6);
+      assert.equal(await page.locator('.language-options a:visible').count(), languages.length);
       const panel = await page.locator('.language-panel').boundingBox();
       assert.ok(
         panel.x >= 0 && panel.x + panel.width <= width,

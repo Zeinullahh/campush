@@ -1,4 +1,15 @@
 import type { Messages } from './messages';
+import { es } from './locales/es';
+import { pt } from './locales/pt';
+import { it } from './locales/it';
+import { ja } from './locales/ja';
+import { ko } from './locales/ko';
+import { de } from './locales/de';
+import { ar } from './locales/ar';
+import { tr } from './locales/tr';
+import { pl } from './locales/pl';
+import { ms } from './locales/ms';
+import { id } from './locales/id';
 
 export const translations = {
   kk: {
@@ -21,7 +32,25 @@ export const translations = {
     noLanguages: 'Тілдер табылмады',
     switchToLight: 'Ашық тақырыпқа ауысу',
     switchToDark: 'Қараңғы тақырыпқа ауысу',
-    countries: ['Ұлыбритания', 'Қазақстан', 'Ресей', 'Армения', 'Беларусь', 'Қырғызстан'],
+    countries: [
+      'Ұлыбритания',
+      'Қазақстан',
+      'Ресей',
+      'Армения',
+      'Беларусь',
+      'Қырғызстан',
+      'Испания',
+      'Португалия',
+      'Италия',
+      'Жапония',
+      'Оңтүстік Корея',
+      'Германия',
+      'Сауд Арабиясы',
+      'Түркия',
+      'Польша',
+      'Малайзия',
+      'Индонезия',
+    ],
     brand: 'CamPush',
     title: 'CamPush | Денең — ойын тетігің.',
     intro:
@@ -163,7 +192,25 @@ export const translations = {
     noLanguages: 'Языки не найдены',
     switchToLight: 'Включить светлую тему',
     switchToDark: 'Включить тёмную тему',
-    countries: ['Великобритания', 'Казахстан', 'Россия', 'Армения', 'Беларусь', 'Кыргызстан'],
+    countries: [
+      'Великобритания',
+      'Казахстан',
+      'Россия',
+      'Армения',
+      'Беларусь',
+      'Кыргызстан',
+      'Испания',
+      'Португалия',
+      'Италия',
+      'Япония',
+      'Южная Корея',
+      'Германия',
+      'Саудовская Аравия',
+      'Турция',
+      'Польша',
+      'Малайзия',
+      'Индонезия',
+    ],
     brand: 'CamPush',
     title: 'CamPush | Твоё тело. Твой контроллер.',
     intro:
@@ -312,6 +359,17 @@ export const translations = {
       'Հայաստան',
       'Բելառուս',
       'Ղրղզստան',
+      'Իսպանիա',
+      'Պորտուգալիա',
+      'Իտալիա',
+      'Ճապոնիա',
+      'Հարավային Կորեա',
+      'Գերմանիա',
+      'Սաուդյան Արաբիա',
+      'Թուրքիա',
+      'Լեհաստան',
+      'Մալայզիա',
+      'Ինդոնեզիա',
     ],
     brand: 'CamPush',
     title: 'CamPush | Քո մարմինը՝ քո կառավարիչը։',
@@ -454,7 +512,25 @@ export const translations = {
     noLanguages: 'Мовы не знойдзены',
     switchToLight: 'Уключыць светлую тэму',
     switchToDark: 'Уключыць цёмную тэму',
-    countries: ['Вялікабрытанія', 'Казахстан', 'Расія', 'Арменія', 'Беларусь', 'Кыргызстан'],
+    countries: [
+      'Вялікабрытанія',
+      'Казахстан',
+      'Расія',
+      'Арменія',
+      'Беларусь',
+      'Кыргызстан',
+      'Іспанія',
+      'Партугалія',
+      'Італія',
+      'Японія',
+      'Паўднёвая Карэя',
+      'Германія',
+      'Саудаўская Аравія',
+      'Турцыя',
+      'Польшча',
+      'Малайзія',
+      'Інданезія',
+    ],
     brand: 'CamPush',
     title: 'CamPush | Тваё цела. Твой кантролер.',
     intro:
@@ -596,7 +672,25 @@ export const translations = {
     noLanguages: 'Тилдер табылган жок',
     switchToLight: 'Ачык темага өтүү',
     switchToDark: 'Караңгы темага өтүү',
-    countries: ['Улуу Британия', 'Казакстан', 'Орусия', 'Армения', 'Беларусь', 'Кыргызстан'],
+    countries: [
+      'Улуу Британия',
+      'Казакстан',
+      'Орусия',
+      'Армения',
+      'Беларусь',
+      'Кыргызстан',
+      'Испания',
+      'Португалия',
+      'Италия',
+      'Жапония',
+      'Түштүк Корея',
+      'Германия',
+      'Сауд Арабиясы',
+      'Түркия',
+      'Польша',
+      'Малайзия',
+      'Индонезия',
+    ],
     brand: 'CamPush',
     title: 'CamPush | Денең — оюн башкаргычың.',
     intro:
@@ -718,4 +812,18 @@ export const translations = {
     home: 'CamPush барагына кайтуу',
     language: 'Тил',
   },
-} as const satisfies Record<'kk' | 'ru' | 'hy' | 'be' | 'ky', Omit<Messages, 'download'>>;
+  es,
+  pt,
+  it,
+  ja,
+  ko,
+  de,
+  ar,
+  tr,
+  pl,
+  ms,
+  id,
+} as const satisfies Record<
+  'kk' | 'ru' | 'hy' | 'be' | 'ky' | 'es' | 'pt' | 'it' | 'ja' | 'ko' | 'de' | 'ar' | 'tr' | 'pl' | 'ms' | 'id',
+  Omit<Messages, 'download'>
+>;

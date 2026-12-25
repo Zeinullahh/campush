@@ -90,6 +90,17 @@ try {
     hy: ['Իրավական փաստաթղթեր', 'Վերադառնալ իրավական փաստաթղթերին'],
     be: ['Прававыя дакументы', 'Да прававых дакументаў'],
     ky: ['Укуктук документтер', 'Укуктук документтерге кайтуу'],
+    es: ['Documentos legales', 'Volver a documentos legales'],
+    pt: ['Documentos legais', 'Voltar aos documentos legais'],
+    it: ['Note legali', 'Torna alle note legali'],
+    ja: ['法務', '法務へ戻る'],
+    ko: ['법적 문서', '법적 문서로 돌아가기'],
+    de: ['Rechtliches', 'Zurück zu Rechtliches'],
+    ar: ['الشؤون القانونية', 'العودة إلى الشؤون القانونية'],
+    tr: ['Hukuki belgeler', 'Hukuki belgelere geri dön'],
+    pl: ['Informacje prawne', 'Powrót do informacji prawnych'],
+    ms: ['Perundangan', 'Kembali ke perundangan'],
+    id: ['Hukum', 'Kembali ke halaman hukum'],
   };
   const languages = Object.keys(labels);
   const localeBase = (locale) => base + (locale === 'en' ? '' : locale + '/');
@@ -131,7 +142,7 @@ try {
           assert.ok(href.startsWith(root + 'legal/'), href);
         }
         await page.locator('.language-picker summary').click();
-        assert.equal(await page.locator('[data-language-option]:visible').count(), 6);
+        assert.equal(await page.locator('[data-language-option]:visible').count(), languages.length);
         const panel = await page.locator('.language-panel').boundingBox();
         assert.ok(panel.x >= 0 && panel.x + panel.width <= (javaScriptEnabled ? 390 : 320));
         await page.locator('.language-picker summary').click();

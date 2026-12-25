@@ -1,3 +1,15 @@
+import { esLegal } from './locales/es';
+import { ptLegal } from './locales/pt';
+import { itLegal } from './locales/it';
+import { jaLegal } from './locales/ja';
+import { koLegal } from './locales/ko';
+import { deLegal } from './locales/de';
+import { arLegal } from './locales/ar';
+import { trLegal } from './locales/tr';
+import { plLegal } from './locales/pl';
+import { msLegal } from './locales/ms';
+import { idLegal } from './locales/id';
+
 export const legalMessages = {
   legalTitle: 'Legal',
   legalIntro: 'CamPush terms, privacy policy and competition rules.',
@@ -92,4 +104,18 @@ export const legalTranslations = {
     legalPrivacy: 'Купуялык саясаты',
     legalWeeklyCompetition: 'Мелдештердин жана сыйлыктарды тапшыруунун эрежелери',
   },
-} satisfies Record<'kk' | 'ru' | 'hy' | 'be' | 'ky', LegalMessages>;
+  es: esLegal,
+  pt: ptLegal,
+  it: itLegal,
+  ja: jaLegal,
+  ko: koLegal,
+  de: deLegal,
+  ar: arLegal,
+  tr: trLegal,
+  pl: plLegal,
+  ms: msLegal,
+  id: idLegal,
+} satisfies Record<
+  'kk' | 'ru' | 'hy' | 'be' | 'ky' | 'es' | 'pt' | 'it' | 'ja' | 'ko' | 'de' | 'ar' | 'tr' | 'pl' | 'ms' | 'id',
+  LegalMessages
+>;
