@@ -121,8 +121,8 @@ const partnerLogos = ['fitness-formula', 'silence-ai', 'street-workout-kazakhsta
               {m.partnerNames.map((name, i) => (
                 <li class="partner-card">
                   <img
-                    data-monochrome={i === 2 ? 'true' : undefined}
-                    data-logo-theme={i === 3 ? 'light' : undefined}
+                    data-monochrome={partnerLogos[i] === 'silence-ai' ? 'true' : undefined}
+                    data-logo-theme={partnerLogos[i] === 'street-workout-kazakhstan-light' ? 'light' : undefined}
                     src={base + 'partners/' + partnerLogos[i] + '.png'}
                     alt={duplicate ? '' : name}
                     loading="lazy"
@@ -130,7 +130,7 @@ const partnerLogos = ['fitness-formula', 'silence-ai', 'street-workout-kazakhsta
                     width="240"
                     height="80"
                   />
-                  {i === 3 && (
+                  {partnerLogos[i] === 'street-workout-kazakhstan-light' && (
                     <img
                       data-logo-theme="dark"
                       src={base + 'partners/street-workout-kazakhstan-dark.png'}
