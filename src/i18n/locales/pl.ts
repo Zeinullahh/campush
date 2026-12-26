@@ -13,7 +13,7 @@ export const pl = {
     ],
   },
   partners: 'Główni partnerzy',
-  partnerNames: ['Fitness Formula', 'Red Bull Kazakhstan', 'Silence AI', 'Федерация Street Workout Казахстан'],
+  partnerNames: ['Fitness Formula', 'Silence AI', 'Федерация Street Workout Казахстан'],
   searchLanguage: 'Szukaj kraju lub języka',
   noLanguages: 'Nie znaleziono języków',
   switchToLight: 'Przełącz na jasny motyw',

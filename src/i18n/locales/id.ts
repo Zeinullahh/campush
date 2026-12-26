@@ -13,7 +13,7 @@ export const id = {
     ],
   },
   partners: 'Mitra utama',
-  partnerNames: ['Fitness Formula', 'Red Bull Kazakhstan', 'Silence AI', 'Федерация Street Workout Казахстан'],
+  partnerNames: ['Fitness Formula', 'Silence AI', 'Федерация Street Workout Казахстан'],
   searchLanguage: 'Cari negara atau bahasa',
   noLanguages: 'Tidak ada bahasa ditemukan',
   switchToLight: 'Beralih ke tema terang',

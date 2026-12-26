@@ -14,7 +14,7 @@ export const de = {
     ],
   },
   partners: 'Generalpartner',
-  partnerNames: ['Fitness Formula', 'Red Bull Kazakhstan', 'Silence AI', 'Федерация Street Workout Казахстан'],
+  partnerNames: ['Fitness Formula', 'Silence AI', 'Федерация Street Workout Казахстан'],
   title: 'CamPush | Dein Körper. Dein Controller.',
   intro:
     'Verwandle echtes Training in Spiele – mit der Kamera deines Handys. Trainiere allein oder fordere deine Freunde heraus.',
