@@ -12,7 +12,7 @@ try {
     const page = await context.newPage();
     await page.goto(base + (locale === 'en' ? '' : locale + '/'));
     const prizes = page.locator('#prizes');
-    assert.equal(await prizes.locator('li').count(), 5);
+    assert.equal(await prizes.locator('.prize-card').count(), 5);
     const text = await prizes.innerText();
     assert.doesNotMatch(text, /[?]{2,}/, locale + ': corrupted prize translation');
     if (locale !== 'en') {

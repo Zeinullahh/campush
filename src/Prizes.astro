@@ -2,17 +2,18 @@
 import { Image } from 'astro:assets';
 import { ArrowUpRight } from '@lucide/astro';
 import { useMessages, localizedPath, type Locale } from './i18n/messages';
-import champion from './assets/prizes/champion-box.png';
-import power from './assets/prizes/power-box.png';
-import strength from './assets/prizes/strength-box.png';
-import wellness from './assets/prizes/wellness-box.png';
-import starter from './assets/prizes/starter-box.png';
+import firstPlace from './assets/prizes/first-place.png';
+import secondPlace from './assets/prizes/second-place.png';
+import thirdPlace from './assets/prizes/third-place.png';
+import fourthPlace from './assets/prizes/fourth-place.png';
+import fifthPlace from './assets/prizes/fifth-place.png';
 interface Props {
   locale?: Locale;
 }
 const locale = Astro.props.locale ?? 'en';
 const m = useMessages(locale).weeklyPrizes;
-const images = [champion, power, strength, wellness, starter];
+const medals = ['🥇', '🥈', '🥉'];
+const images = [firstPlace, secondPlace, thirdPlace, fourthPlace, fifthPlace];
 ---
 
 <section class="wrap prizes" id="prizes" aria-labelledby="prizes-title">
@@ -28,7 +29,7 @@ const images = [champion, power, strength, wellness, starter];
     </a>
   </div>
   <ol class="prize-grid">
-    {m.boxes.map(([place, name], i) => (
+    {m.boxes.map(([place, name, contents], i) => (
       <li class="prize-card">
         <Image
           src={images[i]}
@@ -41,7 +42,11 @@ const images = [champion, power, strength, wellness, starter];
           decoding="async"
         />
         <div class="prize-caption">
-          <h3>{place}</h3>
+          <h3>{medals[i] && <span aria-hidden="true">{medals[i]} </span>}{place}</h3>
+          <p class="prize-name">{name}</p>
+          <ul class="prize-contents">
+            {contents.map((item) => <li>{item}</li>)}
+          </ul>
         </div>
       </li>
     ))}
@@ -104,6 +109,18 @@ const images = [champion, power, strength, wellness, starter];
     font-size: clamp(22px, 1.8vw, 28px);
     font-weight: 750;
     line-height: 1.2;
+  }
+  .prize-name {
+    margin: 8px 0 0;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+  }
+  .prize-contents {
+    margin: 8px 0 0;
+    padding-inline-start: 1.2em;
+    color: var(--muted);
+    line-height: 1.5;
+    overflow-wrap: anywhere;
   }
   @media (max-width: 1000px) {
     .prize-grid {
