@@ -114,7 +114,7 @@ test('production artifacts show approved documents and exclude the internal repo
 test('each interface language shows its own edition, or Russian without a translation', async () => {
   assert.deepEqual(
     locales.map(documentLanguage),
-    ['en', 'ru', 'ru', 'hy', 'be', 'ru', 'es', 'pt', 'it', 'ja', 'ko', 'de', 'ar', 'tr', 'pl', 'ms', 'id'],
+    ['en', 'kk', 'ru', 'hy', 'be', 'ru', 'es', 'pt', 'it', 'ja', 'ko', 'de', 'ar', 'tr', 'pl', 'ms', 'id'],
   );
   for (const document of documents) {
     for (const locale of locales) {
@@ -149,7 +149,7 @@ test('translations keep the structure, links, dates and contacts of the Russian 
       links: all(/\]\([^)]+\)/g)
         .map((link) =>
           link
-            .replace(/\.(ru|en|hy|be|es|pt|it|ja|ko|de|ar|tr|pl|ms|id)\.md/, '.md')
+            .replace(/\.(ru|en|kk|hy|be|es|pt|it|ja|ko|de|ar|tr|pl|ms|id)\.md/, '.md')
             .replace(/online\/(ru|hy|be)\//, 'online/'),
         )
         .sort(),

@@ -60,8 +60,8 @@ before participation is confirmed.
 Legal UI copy comes from the local typed catalogue in `src/i18n/legal-messages.ts`
 through `useMessages()`. The selector appears on the index and every document.
 English, Russian, Armenian and Belarusian interfaces show the document in their own
-language. Kazakh and Kyrgyz interfaces have no translated editions and show the Russian
-original. `/legal/...` URLs remain available; `/{locale}/legal/...` routes
+language. The Kazakh interface shows Kazakh editions. The Kyrgyz interface shows the Russian
+original for these four documents. `/legal/...` URLs remain available; `/{locale}/legal/...` routes
 select another interface language. Explicit locale routes also work without JavaScript.
 The document heading and body carry the `lang` attribute of the edition shown.
 

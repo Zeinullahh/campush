@@ -11,7 +11,10 @@ interface Props {
 const { edition, locale = 'en' } = Astro.props;
 const m = useMessages(locale);
 const showContent = edition.approved || import.meta.env.DEV;
-const title = showContent ? edition.frontmatter.title : m[edition.titleKey as keyof typeof m];
+const title = showContent || !edition.titleKey
+  ? edition.frontmatter.title
+  : m[edition.titleKey as keyof typeof m];
+const effectiveDate = edition.frontmatter.effectiveDate;
 // Links between documents keep the reader in the selected interface language.
 const content = showContent
   ? (await edition.compiledContent()).replaceAll(
@@ -28,18 +31,18 @@ const content = showContent
       {m.legalBack}
     </a>
     <h1 lang={showContent ? edition.frontmatter.language : 'en'}>{title}</h1>
-    <p class="legal-status">
+    {edition.titleKey && <p class="legal-status">
       {m.legalEffectiveDate}:{' '}
-      {edition.approved && edition.frontmatter.effectiveDate ? (
-        <time datetime={edition.frontmatter.effectiveDate!}>
-          {edition.frontmatter.effectiveDate}
+      {edition.approved && effectiveDate ? (
+        <time datetime={effectiveDate}>
+          {effectiveDate}
         </time>
       ) : edition.approved ? (
         m.legalDatePending
       ) : (
         m.legalNotEffective
       )}
-    </p>
+    </p>}
     {!edition.approved && (
       <p class="legal-notice">{showContent ? m.legalDraft : m.legalUnpublished}</p>
     )}

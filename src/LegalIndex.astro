@@ -24,7 +24,7 @@ const editions = editionsFor(locale);
       {editions.map((edition) => (
         <li>
           <a href={localizedPath(locale, 'legal/' + edition.slug)}>
-            {m[edition.titleKey as keyof typeof m]}
+            {edition.titleKey ? m[edition.titleKey as keyof typeof m] : edition.frontmatter.title}
           </a>
           {!edition.approved && <p class="legal-status">{m.legalUnpublished}</p>}
         </li>

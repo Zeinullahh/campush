@@ -13,6 +13,7 @@ export const documents = [
 export const documentLanguages = [
   'ru',
   'en',
+  'kk',
   'hy',
   'be',
   'es',
@@ -27,7 +28,7 @@ export const documentLanguages = [
   'ms',
   'id',
 ];
-// Kazakh and Kyrgyz interfaces have no translated editions and show the Russian original.
+// The Kyrgyz interface shows the Russian original when it has no translated edition.
 export const documentLanguage = (locale) => (documentLanguages.includes(locale) ? locale : 'ru');
 export const sourceFor = (document, language) =>
   document.source.replace(/\.ru\.md$/, `.${language}.md`);

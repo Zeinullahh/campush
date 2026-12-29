@@ -22,7 +22,7 @@ try {
       await page.setViewportSize({ width, height: 900 });
       assert.equal((await page.goto(base + 'legal')).status(), 200);
       assert.equal(await page.locator('html').getAttribute('lang'), 'en');
-      assert.equal(await page.locator('.legal-list a').count(), 4);
+      assert.equal(await page.locator('.legal-list a').count(), documents.length + 1);
       for (const document of documents) {
         assert.equal((await page.goto(base + 'legal/' + document.slug)).status(), 200);
         assert.equal(await page.locator('main > h1').count(), 1);
@@ -62,16 +62,27 @@ try {
         );
         if (document === documents.at(-1)) {
           await page.locator('.legal-back').last().click();
-          assert.equal(await page.locator('.legal-list a').count(), 4);
+          assert.equal(await page.locator('.legal-list a').count(), documents.length + 1);
         }
       }
       console.log(`Legal ${width}px, JavaScript ${javaScriptEnabled}: OK`);
+    }
+    await page.locator('.legal-list a[href$="/legal/refund-policy"]').click();
+    assert.equal(await page.locator('main > h1').innerText(), 'CamPush Refund Policy');
+    assert.match(await page.locator('article[lang="en"]').innerText(), /will not be charged for the following month/);
+    if (javaScriptEnabled) {
+      const html = page.locator('html');
+      const originalTheme = await html.getAttribute('data-theme');
+      assert.ok(['light', 'dark'].includes(originalTheme));
+      await page.locator('[data-theme-toggle]').click();
+      const nextTheme = originalTheme === 'light' ? 'dark' : 'light';
+      await page.locator(`html[data-theme="${nextTheme}"]`).waitFor({ state: 'attached' });
     }
     assert.deepEqual(errors, []);
     // Test the footer without the existing home-page locale detection.
     await page.goto(base + '?lang=en');
     assert.equal(await page.locator('footer a[href$="/legal"]').count(), 1);
-    assert.equal(await page.locator('footer .footer-legal li a').count(), 4);
+    assert.equal(await page.locator('footer .footer-legal li a').count(), documents.length + 1);
     assert.equal(
       await page.locator('footer a[href$="/terms/"], footer a[href$="/privacy/"]').count(),
       0,
