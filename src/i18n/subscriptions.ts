@@ -1,6 +1,7 @@
 ﻿import type { Locale } from './messages';
 
 type SubscriptionCopy = {
+  pricing: string;
   title: string;
   benefits: [string, string];
   monthly: [name: string, interval: string];
@@ -9,6 +10,7 @@ type SubscriptionCopy = {
 
 export const subscriptions: Record<Locale, SubscriptionCopy> = {
   en: {
+    pricing: 'Pricing',
     title: 'Subscription',
     benefits: [
       'No ads.',
@@ -18,6 +20,7 @@ export const subscriptions: Record<Locale, SubscriptionCopy> = {
     yearly: ['Yearly', 'per year', '2 months free'],
   },
   kk: {
+    pricing: 'Бағалар',
     title: 'Жазылым',
     benefits: [
       'Жарнамасыз.',
@@ -27,6 +30,7 @@ export const subscriptions: Record<Locale, SubscriptionCopy> = {
     yearly: ['Жылдық', 'жылына', '2 ай тегін'],
   },
   ru: {
+    pricing: 'Цены',
     title: 'Подписка',
     benefits: [
       'Без рекламы.',
@@ -36,6 +40,7 @@ export const subscriptions: Record<Locale, SubscriptionCopy> = {
     yearly: ['Годовая', 'в год', '2 месяца бесплатно'],
   },
   hy: {
+    pricing: 'Գներ',
     title: 'Բաժանորդագրություն',
     benefits: [
       'Առանց գովազդի։',
@@ -45,6 +50,7 @@ export const subscriptions: Record<Locale, SubscriptionCopy> = {
     yearly: ['Տարեկան', 'տարեկան', '2 ամիս անվճար'],
   },
   be: {
+    pricing: 'Цэны',
     title: 'Падпіска',
     benefits: [
       'Без рэкламы.',
@@ -54,6 +60,7 @@ export const subscriptions: Record<Locale, SubscriptionCopy> = {
     yearly: ['Гадавая', 'у год', '2 месяцы бясплатна'],
   },
   ky: {
+    pricing: 'Баалар',
     title: 'Жазылуу',
     benefits: [
       'Жарнамасыз.',
@@ -63,6 +70,7 @@ export const subscriptions: Record<Locale, SubscriptionCopy> = {
     yearly: ['Жылдык', 'жылына', '2 ай акысыз'],
   },
   es: {
+    pricing: 'Precios',
     title: 'Suscripción',
     benefits: [
       'Sin anuncios.',
@@ -72,6 +80,7 @@ export const subscriptions: Record<Locale, SubscriptionCopy> = {
     yearly: ['Anual', 'al año', '2 meses gratis'],
   },
   pt: {
+    pricing: 'Preços',
     title: 'Subscrição',
     benefits: [
       'Sem anúncios.',
@@ -81,6 +90,7 @@ export const subscriptions: Record<Locale, SubscriptionCopy> = {
     yearly: ['Anual', 'por ano', '2 meses grátis'],
   },
   it: {
+    pricing: 'Prezzi',
     title: 'Abbonamento',
     benefits: [
       'Senza pubblicità.',
@@ -90,6 +100,7 @@ export const subscriptions: Record<Locale, SubscriptionCopy> = {
     yearly: ['Annuale', 'all’anno', '2 mesi gratis'],
   },
   ja: {
+    pricing: '料金',
     title: 'サブスクリプション',
     benefits: [
       '広告なし。',
@@ -99,6 +110,7 @@ export const subscriptions: Record<Locale, SubscriptionCopy> = {
     yearly: ['年額プラン', '年額', '2か月分無料'],
   },
   ko: {
+    pricing: '요금',
     title: '구독',
     benefits: [
       '광고 없음.',
@@ -108,6 +120,7 @@ export const subscriptions: Record<Locale, SubscriptionCopy> = {
     yearly: ['연간', '연', '2개월 무료'],
   },
   de: {
+    pricing: 'Preise',
     title: 'Abonnement',
     benefits: [
       'Werbefrei.',
@@ -117,6 +130,7 @@ export const subscriptions: Record<Locale, SubscriptionCopy> = {
     yearly: ['Jährlich', 'pro Jahr', '2 Monate gratis'],
   },
   ar: {
+    pricing: 'الأسعار',
     title: 'الاشتراك',
     benefits: [
       'بدون إعلانات.',
@@ -126,6 +140,7 @@ export const subscriptions: Record<Locale, SubscriptionCopy> = {
     yearly: ['سنوي', 'سنويًا', 'شهران مجانًا'],
   },
   tr: {
+    pricing: 'Fiyatlar',
     title: 'Abonelik',
     benefits: [
       'Reklamsız kullanım.',
@@ -135,6 +150,7 @@ export const subscriptions: Record<Locale, SubscriptionCopy> = {
     yearly: ['Yıllık', 'yılda', '2 ay ücretsiz'],
   },
   pl: {
+    pricing: 'Cennik',
     title: 'Subskrypcja',
     benefits: [
       'Bez reklam.',
@@ -144,6 +160,7 @@ export const subscriptions: Record<Locale, SubscriptionCopy> = {
     yearly: ['Roczna', 'rocznie', '2 miesiące gratis'],
   },
   ms: {
+    pricing: 'Harga',
     title: 'Langganan',
     benefits: [
       'Tanpa iklan.',
@@ -153,6 +170,7 @@ export const subscriptions: Record<Locale, SubscriptionCopy> = {
     yearly: ['Tahunan', 'setahun', '2 bulan percuma'],
   },
   id: {
+    pricing: 'Harga',
     title: 'Langganan',
     benefits: [
       'Tanpa iklan.',

@@ -9,6 +9,7 @@ import {
   localizedPath,
   type Locale,
 } from './i18n/messages';
+import { subscriptions } from './i18n/subscriptions';
 interface Props {
   locale: Locale;
   page?: string;
@@ -30,6 +31,9 @@ const m = useMessages(locale);
           <span>{item}</span>
         </a>
       ))}
+      <a href="#subscription">
+        <span>{subscriptions[locale].pricing}</span>
+      </a>
     </nav>
   )}
   <div class="header-controls">

@@ -1,10 +1,13 @@
 ---
-import { base } from '../i18n/messages';
+import { localizedPath } from '../i18n/messages';
+import { infoRedirects } from '../info-redirects';
+
 export function getStaticPaths() {
-  return ['terms', 'privacy'].map((info) => ({ params: { info }, props: { info } }));
+  return Object.entries(infoRedirects).map(([info, destination]) => ({
+    params: { info },
+    props: { destination },
+  }));
 }
-return Astro.redirect(
-  base + 'legal/' + (Astro.props.info === 'privacy' ? 'privacy' : 'terms-of-use'),
-  301,
-);
+
+return Astro.redirect(localizedPath('en', Astro.props.destination), 301);
 ---
