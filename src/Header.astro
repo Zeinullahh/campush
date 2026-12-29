@@ -31,7 +31,7 @@ const m = useMessages(locale);
           <span>{item}</span>
         </a>
       ))}
-      <a href="#subscription">
+      <a href={localizedPath(locale, 'price/')}>
         <span>{subscriptions[locale].pricing}</span>
       </a>
     </nav>

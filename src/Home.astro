@@ -1,7 +1,6 @@
 ---
 import Layout from './Layout.astro';
 import Prizes from './Prizes.astro';
-import Subscription from './Subscription.astro';
 import GameImage from './GameImage.astro';
 import Footer from './Footer.astro';
 import { useMessages, base, type Locale } from './i18n/messages';
@@ -267,7 +266,6 @@ const partnerLogos = ['fitness-formula', 'silence-ai', 'street-workout-kazakhsta
         ))}
       </div>
     </section>
-    <Subscription locale={locale} />
     <section class="wrap block" id="faq">
       <div class="tag">{m.nav[3]}</div>
       <h2>{m.faq}</h2>
