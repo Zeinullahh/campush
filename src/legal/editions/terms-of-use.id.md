@@ -15,7 +15,7 @@ Anda dapat memainkan CamPush mulai usia 10 tahun, dengan memperhatikan persyarat
 
 Lindungi kata sandi Anda dan jangan membagikan akses ke akun Anda. Jika Anda menemukan login atau aktivitas yang tidak Anda otorisasi, beritahukan dukungan dan gunakan pemulihan akun jika tersedia. Jaga agar informasi yang diperlukan untuk menggunakan layanan tetap mutakhir.
 
-Membuat akun dan menggunakan semua fitur CamPush gratis. Dilarang membuat akun tambahan atau fiktif untuk mengatasi aturan kompetisi atau untuk menerima hadiah yang sama lebih dari sekali.
+Pembuatan akun gratis. Aplikasi seluler menawarkan langganan berbayar opsional. Dilarang membuat akun tambahan atau fiktif untuk mengatasi aturan kompetisi atau untuk menerima hadiah yang sama lebih dari sekali.
 
 Anda dapat mengirimkan permintaan penghapusan akun di aplikasi. Akun dan data terkaitnya dalam sistem CamPush, termasuk hash kata sandi, rekaman video, serta hasil dan pencapaian di Legacy, dihapus dalam 15 hari kalender sejak permintaan diajukan, kecuali hukum mengharuskan permintaan dipenuhi lebih cepat. Anda dapat membatalkan permintaan di aplikasi sampai penghapusan benar-benar dilakukan. Informasi yang harus disimpan berdasarkan hukum disimpan secara terpisah, sejauh diperlukan dan untuk periode wajib. Untuk pertanyaan tentang penghapusan, koreksi data, atau penarikan persetujuan, hubungi +7 777 953 77 46 atau tulis ke info@campush.online.
 

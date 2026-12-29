@@ -19,7 +19,15 @@ CamPush menawarkan latihan interaktif, mod permainan yang dikawal pergerakan, st
 
 Pengulangan, masa, mata dan petunjuk yang dipaparkan adalah untuk ciri permainan dan latihan. Ia boleh berbeza dalam pencahayaan yang lemah, apabila badan tidak lagi kelihatan atau jika berlaku kegagalan teknikal. CamPush tidak menyediakan perkhidmatan perubatan. Bersenam di ruang yang selamat, pilih tahap keletihan yang sesuai dan berhenti jika anda mengalami kesakitan, kelemahan atau pening.
 
-Pendaftaran dan semua ciri CamPush adalah percuma. CamPush LLP tidak menerima bayaran daripada pengguna dalam aplikasi. Unit dalam permainan digunakan dalam mekanik permainan. Penyertaan dalam pertandingan adalah percuma dan tidak memerlukan pembelian, langganan, yuran atau pertaruhan.
+Pendaftaran adalah percuma. Unit dalam permainan digunakan dalam mekanik permainan. Penyertaan dalam pertandingan adalah percuma dan tidak memerlukan pembelian, langganan, yuran atau pertaruhan.
+
+Langganan pilihan dalam aplikasi mudah alih CamPush berharga $9 sebulan atau $90 setahun. Harga tahunan bersamaan dengan 10 bayaran bulanan. Frasa “2 bulan percuma” di halaman utama merujuk kepada perbandingan harga ini dan tidak menawarkan percubaan percuma.
+
+Kedua-dua pelan memberikan tepat dua manfaat. Iklan dinyahaktifkan untuk pelanggan. Pelanggan boleh melihat kedudukan penuh bagi bilik atau pertandingan yang mereka cipta, termasuk kedudukan selepas 5 teratas.
+
+Anda boleh membatalkan langganan dalam aplikasi mudah alih CamPush. Pembatalan dan bayaran balik ialah proses berasingan. Pembatalan tidak menghasilkan bayaran balik secara automatik. Bayaran langganan tidak dikembalikan kecuali apabila dikehendaki oleh undang-undang yang terpakai atau peraturan platform pembelian.
+
+Sebagai contoh, jika anda membayar langganan bulanan, menggunakannya selama beberapa jam dan membatalkannya sebelum caj bulanan berikutnya, bayaran bagi bulan yang telah dibayar tidak akan dikembalikan, tertakluk pada pengecualian di atas. Anda tidak akan dicaj bagi bulan berikutnya.
 
 ## 3. Pertandingan
 

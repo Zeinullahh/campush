@@ -43,7 +43,7 @@ Genel liderlik tablolarında, erişimi olan diğer katılımcılar görünen ad�
 
 Destek ve yönetim personeli, yetki kapsamları dahilinde verilere erişebilir. Sunucu altyapısı AWS üzerinde barındırılmaktadır. Teslimatı düzenlemek için bot, alıcının adını ve soyadını, telefon numarasını, ülkesini ve ikamet şehrini, seçilen CDEK teslimat noktasını ve belirli gönderi için gerekli diğer bilgileri talep edebilir. Alıcının telefon numarası teslimat için kullanılır ve Telegram hesabının numarasından farklı olabilir. Düzenleyici, CDEK'e; ödülü göndermek ve teslim etmek için gerekli ölçüde, güzergah gerektiğinde zorunlu gümrük bilgileri dahil olmak üzere, yalnızca alıcının adını ve soyadını, telefon numarasını, ülkesini, şehrini, teslimat noktası kodunu veya adresini ve diğer bilgileri verir. CDEK, bilgileri geçerli yasalara ve sözleşmesel yükümlülüklere uygun olarak teslimatı düzenlemek ve gerçekleştirmek amacıyla işler. Veriler, geçerli yasanın gerektirdiği hallerde yetkili makamlara aktarılır.
 
-CamPush, uygulamada kullanıcılardan ödeme kabul etmez ve kayıt, özellik kullanımı veya yarışmaya katılım için onlardan ödeme bilgileri istemez.
+Kayıt, ücretsiz özellikleri kullanma ve yarışmalara katılım için ödeme bilgileri gerekmez. İsteğe bağlı abonelik satın alındığında, satın alma platformunun ödeme bilgilerini işlemesi kendi gizlilik politikasına tabidir.
 
 Veriler, Avrupa Birliği içindeki sunucularda saklanır. CamPush web sitesinde tarayıcının yerel depolama alanı yalnızca seçilen dili ve açık veya koyu temayı hatırlar.
 

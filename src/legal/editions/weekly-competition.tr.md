@@ -19,7 +19,7 @@ Bu kurallar, [Hizmet Şartları](terms-of-service.tr.md)'nı tamamlar ve bu prom
 
 Yarışma tarihleri, denemeler için son saat ve ödül teslim tarihleri uygulamada belirtilir. Bir yarışma birkaç hafta sürebilir. Sonuçların iletilmesi kapandıktan sonra yeni denemeler sayılmaz. Bu süre boyunca çevrimdışı olarak solo antrenmanlara devam edebilirsiniz. Teknik arızalar, kendi başlarına iletim süresini uzatmaz ve kaydedilmemiş bir denemenin sayılması için gerekçe oluşturmaz. Katılımcıların zorunlu hakları korunur.
 
-Kayıt, CamPush özellikleri ve yarışmaya katılım ücretsizdir. Katılım veya ödül hakkı elde etmek için hiçbir ödeme, satın alma, abonelik, ücret veya giriş bedeli gereklidir.
+Kayıt ve yarışmaya katılım ücretsizdir. Katılım veya ödül hakkı elde etmek için ödeme, satın alma, abonelik, ücret ya da giriş bedeli gerekmez.
 
 ## 2. Uygunluk
 

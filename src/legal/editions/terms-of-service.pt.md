@@ -19,7 +19,15 @@ O CamPush oferece treinos interativos, modos de jogo controlados por movimento, 
 
 As repetições, o tempo, os pontos e as indicações apresentadas destinam-se às funcionalidades de jogo e de treino. Podem variar em condições de pouca luz, quando o corpo deixa de estar visível ou em caso de falha técnica. O CamPush não presta serviços médicos. Exercite-se num espaço seguro, escolha um nível de esforço adequado e pare se sentir dor, fraqueza ou tonturas.
 
-O registo e todas as funcionalidades do CamPush são gratuitos. A CamPush LLP não aceita pagamentos dos utilizadores na aplicação. As unidades no jogo são utilizadas dentro da mecânica do jogo. A participação nas competições é gratuita e não exige compra, subscrição, taxa ou aposta.
+O registo é gratuito. As unidades no jogo são utilizadas dentro da mecânica do jogo. A participação nas competições é gratuita e não exige compra, subscrição, taxa ou aposta.
+
+A subscrição opcional na aplicação móvel CamPush custa $9 por mês ou $90 por ano. O preço anual equivale a 10 pagamentos mensais. A expressão «2 meses grátis» na página inicial indica esta comparação de preços e não oferece um período experimental gratuito.
+
+Ambos os planos oferecem exatamente duas vantagens. Os anúncios são desativados para o subscritor. Os subscritores podem consultar a classificação completa das salas ou competições que criarem, incluindo as posições depois das primeiras 5.
+
+Pode cancelar a subscrição na aplicação móvel CamPush. O cancelamento e o reembolso são processos distintos. O cancelamento não dá origem a um reembolso automático. Os pagamentos da subscrição só são reembolsáveis quando o exigirem a lei aplicável ou as regras da plataforma de compra.
+
+Por exemplo, se pagar uma subscrição mensal, a utilizar durante algumas horas e a cancelar antes da cobrança mensal seguinte, o pagamento do mês já pago não será reembolsado, salvo nas situações indicadas acima. O mês seguinte não será cobrado.
 
 ## 3. Competições
 

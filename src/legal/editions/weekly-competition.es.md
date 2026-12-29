@@ -19,7 +19,7 @@ Los premios no se publican en el sitio web de CamPush. Los premios de cada puest
 
 Las fechas del concurso, la hora de cierre de los intentos y las fechas de entrega de los premios se indican en la aplicación. Un concurso puede durar varias semanas. Tras el cierre de la presentación de resultados, los nuevos intentos no cuentan. Durante este tiempo, puedes continuar los entrenamientos en solitario sin conexión. Los fallos técnicos no extienden por sí mismos el periodo de presentación y no son motivo para contabilizar un intento que no fue registrado. Los derechos obligatorios de los participantes se preservan.
 
-El registro, las funciones de CamPush y la participación en el concurso son gratuitos. No se requiere pago, compra, suscripción, cuota ni apuesta para participar ni para tener derecho a un premio.
+El registro y la participación en el concurso son gratuitos. No se requiere pago, compra, suscripción, cuota ni apuesta para participar ni para tener derecho a un premio.
 
 ## 2. Elegibilidad
 

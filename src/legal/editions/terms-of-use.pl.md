@@ -15,7 +15,7 @@ W CamPush można grać od 10. roku życia, z zastrzeżeniem obowiązujących wym
 
 Chroń swoje hasło i nie udostępniaj dostępu do konta. Jeśli wykryjesz logowanie lub aktywność, której nie autoryzowałeś, powiadom obsługę klienta i skorzystaj z odzyskiwania konta, jeśli jest dostępne. Utrzymuj aktualne informacje niezbędne do korzystania z usługi.
 
-Utworzenie konta i korzystanie ze wszystkich funkcji CamPush jest bezpłatne. Zabrania się tworzenia dodatkowych lub fikcyjnych kont w celu ominięcia zasad konkursu lub otrzymania tej samej nagrody więcej niż raz.
+Utworzenie konta jest bezpłatne. Aplikacja mobilna oferuje opcjonalną płatną subskrypcję. Zabrania się tworzenia dodatkowych lub fikcyjnych kont w celu ominięcia zasad konkursu lub otrzymania tej samej nagrody więcej niż raz.
 
 Prośbę o usunięcie konta można złożyć w aplikacji. Konto i powiązane z nim dane w systemach CamPush, w tym skrót hasła, nagrania wideo oraz wyniki i osiągnięcia w Legacy, są usuwane w ciągu 15 dni kalendarzowych od złożenia prośby, chyba że prawo wymaga realizacji prośby wcześniej. Prośbę można anulować w aplikacji do momentu faktycznego usunięcia danych. Informacje, które muszą być zachowane na podstawie prawa, są przechowywane odrębnie, w niezbędnym zakresie i przez obowiązkowy okres. W przypadku pytań o usunięcie danych, ich sprostowanie lub cofnięcie zgody należy zadzwonić pod numer +7 777 953 77 46 lub napisać na adres info@campush.online.
 

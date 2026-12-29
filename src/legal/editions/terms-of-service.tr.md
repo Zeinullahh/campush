@@ -19,7 +19,15 @@ CamPush; etkileşimli antrenmanlar, hareketle kontrol edilen oyun modları, ista
 
 Görüntülenen tekrarlar, süre, puanlar ve ipuçları, oyun ve antrenman özellikleri içindir. Yetersiz aydınlatmada, vücut artık görünmediğinde veya teknik bir arıza halinde farklılık gösterebilirler. CamPush tıbbi hizmet sağlamaz. Güvenli bir alanda egzersiz yapın, uygun bir efor seviyesi seçin ve ağrı, halsizlik veya baş dönmesi hissederseniz durun.
 
-Kayıt ve tüm CamPush özellikleri ücretsizdir. CamPush LLP, uygulamada kullanıcılardan ödeme kabul etmez. Oyun içi birimler, oyun mekaniği kapsamında kullanılır. Yarışmalara katılım ücretsizdir ve bir satın alma, abonelik, ücret ya da giriş bedeli gerektirmez.
+Kayıt ücretsizdir. Oyun içi birimler, oyun mekaniği kapsamında kullanılır. Yarışmalara katılım ücretsizdir ve bir satın alma, abonelik, ücret ya da giriş bedeli gerektirmez.
+
+CamPush mobil uygulamasındaki isteğe bağlı abonelik aylık $9 veya yıllık $90 tutarındadır. Yıllık ücret 10 aylık ödemeye eşittir. Ana sayfadaki “2 ay ücretsiz” ifadesi bu fiyat karşılaştırmasını anlatır ve ücretsiz deneme sunmaz.
+
+İki plan da yalnızca iki avantaj sağlar. Abone için reklamlar devre dışı bırakılır. Aboneler kendi oluşturdukları odaların veya yarışmaların sıralama tablosunun tamamını, ilk 5 sıradan sonrakiler dâhil, görebilir.
+
+Aboneliğinizi CamPush mobil uygulamasından iptal edebilirsiniz. İptal ve para iadesi ayrı işlemlerdir. İptal, otomatik olarak para iadesi sağlamaz. Geçerli yasa veya satın alma platformunun kuralları iadeyi gerektirmedikçe abonelik ödemeleri iade edilmez.
+
+Örneğin aylık abonelik ücretini öder, aboneliği birkaç saat kullanır ve sonraki aylık ücret alınmadan önce iptal ederseniz, yukarıdaki istisnalar dışında ödediğiniz ayın ücreti iade edilmez. Sonraki ayın ücreti sizden alınmaz.
 
 ## 3. Yarışmalar
 

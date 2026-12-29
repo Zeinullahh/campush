@@ -15,7 +15,7 @@ Pode jogar o CamPush a partir dos 10 anos de idade, sujeito aos requisitos aplic
 
 Proteja a sua palavra-passe e não partilhe o acesso à sua conta. Se detetar um início de sessão ou uma atividade que não autorizou, notifique o suporte e utilize a recuperação da conta, se disponível. Mantenha atualizadas as informações necessárias para utilizar o serviço.
 
-A criação de uma conta e a utilização de todas as funcionalidades do CamPush são gratuitas. É proibido criar contas adicionais ou fictícias para contornar as regras da competição ou para receber o mesmo prêmio mais do que uma vez.
+A criação de uma conta é gratuita. A aplicação móvel oferece uma subscrição paga opcional. É proibido criar contas adicionais ou fictícias para contornar as regras da competição ou para receber o mesmo prêmio mais do que uma vez.
 
 Pode apresentar um pedido de eliminação da conta na aplicação. A conta e os dados associados nos sistemas do CamPush, incluindo o hash da palavra-passe, as gravações de vídeo e os resultados e conquistas no Legacy, são eliminados no prazo de 15 dias corridos a partir da apresentação do pedido, salvo se a lei exigir o cumprimento do pedido em prazo mais curto. Pode cancelar o pedido na aplicação até que a eliminação se concretize efetivamente. As informações que devem ser conservadas por lei são armazenadas separadamente, na medida necessária e durante o período obrigatório. Para questões sobre eliminação, retificação de dados ou retirada de consentimento, ligue para +7 777 953 77 46 ou escreva para info@campush.online.
 

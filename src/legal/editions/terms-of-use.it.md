@@ -15,7 +15,7 @@ CamPush LLP («CamPush») fornisce l'app mobile CamPush. BIN 261240017066, con s
 
 Proteggi la tua password e non condividere l'accesso al tuo account. Se scopri un accesso o un'attività che non hai autorizzato, avvisa l'assistenza e utilizza il recupero dell'account se disponibile. Mantieni aggiornate le informazioni necessarie per utilizzare il servizio.
 
-La creazione di un account e l'uso di tutte le funzionalità di CamPush sono gratuiti. È vietato creare account aggiuntivi o fittizi per aggirare le regole del concorso o per ricevere lo stesso premio più di una volta.
+La creazione di un account è gratuita. L’app mobile offre un abbonamento a pagamento facoltativo. È vietato creare account aggiuntivi o fittizi per aggirare le regole del concorso o per ricevere lo stesso premio più di una volta.
 
 Puoi presentare una richiesta di eliminazione dell'account nell'app. L'account e i dati ad esso associati nei sistemi CamPush, inclusi l'hash della password, le registrazioni video e i risultati e i successi in Legacy, sono eliminati entro 15 giorni di calendario dal momento dell'invio della richiesta, salvo che la legge richieda l'adempimento della richiesta in tempi più brevi. Puoi annullare la richiesta nell'app fino a quando l'eliminazione non ha effettivamente luogo. Le informazioni che devono essere conservate per legge sono archiviate separatamente, nella misura necessaria e per il periodo obbligatorio. Per domande sull'eliminazione, la rettifica dei dati o la revoca del consenso, chiama il numero +7 777 953 77 46 o scrivi a info@campush.online.
 

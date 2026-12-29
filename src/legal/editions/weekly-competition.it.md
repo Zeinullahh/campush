@@ -19,7 +19,7 @@ I premi non sono pubblicati sul sito web di CamPush. I premi per ciascun piazzam
 
 Le date del concorso, l'orario di chiusura dei tentativi e le date di consegna dei premi sono indicati nell'app. Un concorso può durare diverse settimane. Dopo la chiusura dell'invio dei risultati, i nuovi tentativi non contano. In questo periodo, puoi continuare gli allenamenti individuali offline. I guasti tecnici non di per sé estendono il periodo di invio e non sono motivo per far contare un tentativo non registrato. I diritti obbligatori dei partecipanti sono preservati.
 
-La registrazione, le funzionalità di CamPush e la partecipazione al concorso sono gratuite. Nessun pagamento, acquisto, abbonamento, tassa o puntata è richiesto per partecipare o per avere diritto a un premio.
+La registrazione e la partecipazione al concorso sono gratuite. Nessun pagamento, acquisto, abbonamento, tassa o puntata è richiesto per partecipare o per avere diritto a un premio.
 
 ## 2. Requisiti di partecipazione
 

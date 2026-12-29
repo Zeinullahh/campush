@@ -19,7 +19,15 @@ CamPush ofrece entrenamientos interactivos, modos de juego controlados por movim
 
 Las repeticiones, el tiempo, los puntos y las indicaciones mostrados están destinados a las funciones de juego y entrenamiento. Pueden variar con poca luz, cuando el cuerpo ya no es visible o en caso de fallo técnico. CamPush no presta servicios médicos. Haz ejercicio en un espacio seguro, elige un nivel de esfuerzo adecuado y detente si experimentas dolor, debilidad o mareo.
 
-El registro y todas las funciones de CamPush son gratuitos. CamPush LLP no acepta pagos de los usuarios en la aplicación. Las unidades dentro del juego se utilizan dentro de la mecánica del juego. La participación en concursos es gratuita y no requiere compra, suscripción, cuota ni apuesta.
+El registro es gratuito. Las unidades dentro del juego se utilizan dentro de la mecánica del juego. La participación en concursos es gratuita y no requiere compra, suscripción, cuota ni apuesta.
+
+La suscripción opcional en la aplicación móvil de CamPush cuesta $9 al mes o $90 al año. El precio anual equivale a 10 pagos mensuales. «2 meses gratis» en la página de inicio expresa esta comparación de precios y no ofrece un periodo de prueba gratuito.
+
+Ambos planes ofrecen exactamente dos ventajas. Se desactivan los anuncios para el suscriptor. Los suscriptores pueden ver la clasificación completa de las salas o competiciones que creen, incluidos los puestos posteriores a los 5 primeros.
+
+Puedes cancelar la suscripción desde la aplicación móvil de CamPush. La cancelación y los reembolsos son procesos separados. Cancelar no genera un reembolso automático. Los pagos de la suscripción no son reembolsables salvo cuando lo exijan la legislación aplicable o las reglas de la plataforma de compra.
+
+Por ejemplo, si pagas una suscripción mensual, la usas durante unas horas y la cancelas antes del siguiente cobro mensual, no se te reembolsará el importe del mes ya pagado, salvo en los casos indicados anteriormente. No se te cobrará el mes siguiente.
 
 ## 3. Concursos
 

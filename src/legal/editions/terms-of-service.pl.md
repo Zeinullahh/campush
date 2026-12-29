@@ -19,7 +19,15 @@ CamPush oferuje interaktywne treningi, sterowane ruchem tryby gry, statystyki, r
 
 Wyświetlane powtórzenia, czas, punkty i wskazówki służą funkcjom gry i treningu. Mogą się różnić w słabym oświetleniu, gdy ciało nie jest już widoczne lub w przypadku awarii technicznej. CamPush nie świadczy usług medycznych. Ćwicz w bezpiecznym miejscu, dobierz odpowiedni poziom wysiłku i przerwij ćwiczenie w przypadku bólu, osłabienia lub zawrotów głowy.
 
-Rejestracja i wszystkie funkcje CamPush są bezpłatne. CamPush LLP nie przyjmuje płatności od użytkowników w aplikacji. Jednostki w grze są wykorzystywane w ramach mechaniki gry. Udział w konkursach jest bezpłatny i nie wymaga zakupu, subskrypcji, opłaty ani stawki.
+Rejestracja jest bezpłatna. Jednostki w grze są wykorzystywane w ramach mechaniki gry. Udział w konkursach jest bezpłatny i nie wymaga zakupu, subskrypcji, opłaty ani stawki.
+
+Opcjonalna subskrypcja w aplikacji mobilnej CamPush kosztuje $9 miesięcznie lub $90 rocznie. Cena roczna odpowiada 10 płatnościom miesięcznym. Hasło „2 miesiące za darmo” na stronie głównej odnosi się do tego porównania cen i nie oznacza bezpłatnego okresu próbnego.
+
+Oba plany dają dokładnie dwie korzyści. Reklamy są wyłączone dla subskrybenta. Subskrybenci mogą wyświetlać pełny ranking utworzonych przez siebie pokojów lub konkursów, w tym miejsca poza pierwszą 5.
+
+Subskrypcję można anulować w aplikacji mobilnej CamPush. Anulowanie i zwrot środków to odrębne procedury. Anulowanie nie powoduje automatycznego zwrotu płatności. Opłaty za subskrypcję nie podlegają zwrotowi, chyba że wymaga tego obowiązujące prawo lub zasady platformy zakupu.
+
+Jeśli na przykład zapłacisz za miesięczną subskrypcję, skorzystasz z niej przez kilka godzin i anulujesz ją przed pobraniem kolejnej miesięcznej opłaty, opłata za już opłacony miesiąc nie zostanie zwrócona, z zastrzeżeniem powyższych wyjątków. Opłata za następny miesiąc nie zostanie pobrana.
 
 ## 3. Konkursy
 

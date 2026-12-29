@@ -15,7 +15,7 @@ You can play CamPush from the age of 10, subject to the applicable requirements 
 
 Protect your password and do not share access to your account. If you discover a login or activity that you did not authorize, notify support and use account recovery if it is available. Keep the information needed to use the service up to date.
 
-Creating an account and using all CamPush features are free of charge. It is prohibited to create additional or fictitious accounts to circumvent competition rules or to receive the same prize more than once.
+Creating an account is free. The mobile app offers an optional paid subscription. It is prohibited to create additional or fictitious accounts to circumvent competition rules or to receive the same prize more than once.
 
 You can submit an account deletion request in the app. The account and its associated data in CamPush systems, including the password hash, video recordings, and results and achievements in Legacy, are deleted within 15 calendar days of the request being submitted, unless the law requires the request to be fulfilled sooner. You can cancel the request in the app until the deletion actually takes place. Information that must be retained by law is stored separately, to the extent necessary and for the mandatory period. For questions about deletion, correction of data or withdrawal of consent, call +7 777 953 77 46 or write to info@campush.online.
 

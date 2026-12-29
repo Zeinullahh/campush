@@ -19,7 +19,7 @@ The prizes are not published on the CamPush website. The prizes for each place f
 
 The competition dates, the closing time for attempts and the prize handover dates are stated in the app. A competition may last several weeks. After the submission of results closes, new attempts do not count. During this time, you can continue solo workouts offline. Technical failures do not in themselves extend the submission period and are not grounds for counting an attempt that was not recorded. Participants’ mandatory rights are preserved.
 
-Registration, CamPush features and participation in the competition are free of charge. No payment, purchase, subscription, fee or stake is required to participate or to become entitled to a prize.
+Registration and participation in the competition are free of charge. No payment, purchase, subscription, fee or stake is required to participate or to become entitled to a prize.
 
 ## 2. Eligibility
 

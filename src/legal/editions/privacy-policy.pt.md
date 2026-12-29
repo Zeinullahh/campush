@@ -43,7 +43,7 @@ Nas classificações gerais, os outros participantes com acesso podem ver o nome
 
 O pessoal de suporte e de administração pode aceder aos dados no âmbito das suas competências. A infraestrutura de servidores está alojada na AWS. Para organizar a entrega, o bot pode solicitar o nome e apelido do destinatário, o número de telefone, o país e a cidade de residência, o ponto de recolha CDEK escolhido e outras informações necessárias para a encomenda específica. O número de telefone do destinatário é utilizado para a entrega e pode ser diferente do número da conta de Telegram do destinatário. O organizador fornece à CDEK o nome e apelido do destinatário, o número de telefone, o país, a cidade, o código ou endereço do ponto de recolha e outras informações apenas na medida necessária para enviar e entregar o prêmio, incluindo as informações obrigatórias alfandegárias, se exigidas no percurso. A CDEK trata as informações para organizar e realizar a entrega em conformidade com a legislação aplicável e as obrigações contratuais. Os dados são transferidos a uma autoridade competente quando a legislação aplicável o exigir.
 
-O CamPush não aceita pagamentos dos utilizadores na aplicação e não lhes pede dados de pagamento para o registo, a utilização das funcionalidades ou a participação numa competição.
+O registo, a utilização das funcionalidades gratuitas e a participação nas competições não exigem dados de pagamento. Na compra da subscrição opcional, o tratamento dos dados de pagamento pela plataforma de compra rege-se pela sua política de privacidade.
 
 Os dados são armazenados em servidores dentro da União Europeia. No site do CamPush, o armazenamento local do navegador regista apenas o idioma selecionado e o tema claro ou escuro.
 

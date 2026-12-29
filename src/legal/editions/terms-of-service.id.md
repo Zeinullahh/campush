@@ -19,7 +19,15 @@ CamPush menawarkan latihan interaktif, mode permainan yang dikendalikan gerakan,
 
 Jumlah pengulangan, waktu, poin, dan petunjuk yang ditampilkan dimaksudkan untuk fitur permainan dan latihan. Angka-angka tersebut dapat berbeda pada pencahayaan yang buruk, saat tubuh tidak lagi terlihat, atau dalam hal terjadi kegagalan teknis. CamPush tidak menyediakan layanan medis. Berolahragalah di ruang yang aman, pilih tingkat intensitas yang sesuai, dan berhenti jika Anda mengalami nyeri, kelemahan, atau pusing.
 
-Pendaftaran dan semua fitur CamPush gratis. CamPush LLP tidak menerima pembayaran dari pengguna dalam aplikasi. Unit dalam permainan digunakan dalam mekanisme permainan. Partisipasi dalam kompetisi gratis dan tidak memerlukan pembelian, langganan, biaya, atau taruhan.
+Pendaftaran gratis. Unit dalam permainan digunakan dalam mekanisme permainan. Partisipasi dalam kompetisi gratis dan tidak memerlukan pembelian, langganan, biaya, atau taruhan.
+
+Langganan opsional di aplikasi seluler CamPush dikenakan biaya $9 per bulan atau $90 per tahun. Harga tahunan setara dengan 10 pembayaran bulanan. Frasa “2 bulan gratis” di beranda mengacu pada perbandingan harga ini dan tidak menawarkan uji coba gratis.
+
+Kedua paket hanya memberikan dua manfaat. Iklan dinonaktifkan bagi pelanggan. Pelanggan dapat melihat papan peringkat lengkap untuk ruang atau kompetisi yang mereka buat, termasuk posisi di luar 5 besar.
+
+Anda dapat membatalkan langganan dari dalam aplikasi seluler CamPush. Pembatalan dan pengembalian dana merupakan proses terpisah. Pembatalan tidak otomatis mengembalikan dana. Pembayaran langganan tidak dapat dikembalikan kecuali jika diwajibkan oleh hukum yang berlaku atau aturan platform pembelian.
+
+Misalnya, jika Anda membayar langganan bulanan, menggunakannya selama beberapa jam, lalu membatalkannya sebelum tagihan bulanan berikutnya, pembayaran untuk bulan yang sudah dibayar tidak akan dikembalikan, kecuali dalam kondisi yang disebutkan di atas. Anda tidak akan ditagih untuk bulan berikutnya.
 
 ## 3. Kompetisi
 

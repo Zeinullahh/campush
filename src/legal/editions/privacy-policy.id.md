@@ -43,7 +43,7 @@ Dalam papan peringkat keseluruhan, peserta lain yang memiliki akses dapat meliha
 
 Staf dukungan dan administrasi dapat mengakses data dalam lingkup kewenangan mereka. Infrastruktur server di-hosting di AWS. Untuk mengatur pengiriman, bot dapat meminta nama depan dan nama belakang penerima, nomor telepon, negara, dan kota tempat tinggal, titik pengambilan CDEK yang dipilih, dan informasi lain yang diperlukan untuk kiriman tertentu. Nomor telepon penerima digunakan untuk pengiriman dan dapat berbeda dari nomor akun Telegram mereka. Penyelenggara memberikan CDEK nama depan dan nama belakang penerima, nomor telepon, negara, kota, kode atau alamat titik pengambilan, dan informasi lain hanya sejauh diperlukan untuk mengirim dan menyerahkan hadiah, termasuk informasi bea cukai wajib jika diperlukan pada rute tersebut. CDEK memproses informasi untuk mengatur dan melakukan pengiriman sesuai dengan hukum yang berlaku dan kewajiban kontraktual. Data ditransfer kepada otoritas yang berwenang apabila hukum yang berlaku mengharuskannya.
 
-CamPush tidak menerima pembayaran dari pengguna dalam aplikasi dan tidak meminta detail pembayaran kepada mereka untuk pendaftaran, penggunaan fitur, atau partisipasi dalam kompetisi.
+Pendaftaran, penggunaan fitur gratis, dan partisipasi dalam kompetisi tidak memerlukan detail pembayaran. Jika langganan opsional dibeli, pemrosesan data pembayaran oleh platform pembelian tunduk pada kebijakan privasi platform tersebut.
 
 Data disimpan di server di dalam Uni Eropa. Pada situs web CamPush, penyimpanan lokal browser hanya mengingat bahasa yang dipilih dan tema terang atau gelap.
 

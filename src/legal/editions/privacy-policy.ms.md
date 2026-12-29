@@ -43,7 +43,7 @@ Dalam carta pendahulu keseluruhan, peserta lain yang mempunyai akses dapat melih
 
 Kakitangan sokongan dan pentadbiran boleh mengakses data dalam lingkungan kuasa mereka. Infrastruktur pelayan dihoskan di AWS. Untuk mengatur penghantaran, bot boleh meminta nama pertama dan nama akhir penerima, nombor telefon, negara dan bandar kediaman, titik pengambilan CDEK yang dipilih dan maklumat lain yang diperlukan untuk penghantaran tertentu. Nombor telefon penerima digunakan untuk penghantaran dan mungkin berbeza daripada nombor akaun Telegram mereka. Penganjur memberikan kepada CDEK nama pertama dan nama akhir penerima, nombor telefon, negara, bandar, kod atau alamat titik pengambilan dan maklumat lain hanya sejauh yang diperlukan untuk menghantar dan menyerahkan hadiah, termasuk maklumat kastam wajib jika diperlukan pada laluan. CDEK memproses maklumat untuk mengatur dan melaksanakan penghantaran selaras dengan undang-undang yang terpakai dan obligasi kontrak. Data dipindahkan kepada pihak berkuasa yang kompeten apabila undang-undang yang terpakai memerlukannya.
 
-CamPush tidak menerima bayaran daripada pengguna dalam aplikasi dan tidak meminta maklumat pembayaran mereka untuk pendaftaran, penggunaan ciri atau penyertaan dalam pertandingan.
+Pendaftaran, penggunaan ciri percuma dan penyertaan dalam pertandingan tidak memerlukan maklumat pembayaran. Apabila langganan pilihan dibeli, pengendalian maklumat pembayaran oleh platform pembelian tertakluk pada dasar privasinya.
 
 Data disimpan di pelayan di dalam Kesatuan Eropah. Di laman web CamPush, storan setempat pelayar hanya mengingati bahasa yang dipilih dan tema cerah atau gelap.
 

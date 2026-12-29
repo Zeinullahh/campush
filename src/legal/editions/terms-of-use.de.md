@@ -15,7 +15,7 @@ CamPush kann ab dem Alter von 10 Jahren genutzt werden, vorbehaltlich der gelten
 
 Schützen Sie Ihr Passwort und geben Sie den Zugang zu Ihrem Konto nicht weiter. Wenn Sie eine Anmeldung oder Aktivität entdecken, die Sie nicht autorisiert haben, benachrichtigen Sie den Support und nutzen Sie, falls verfügbar, die Kontowiederherstellung. Halten Sie die für die Nutzung des Dienstes erforderlichen Angaben aktuell.
 
-Die Erstellung eines Kontos und die Nutzung aller CamPush-Funktionen sind kostenlos. Es ist verboten, zusätzliche oder fiktive Konten zu erstellen, um die Wettbewerbsregeln zu umgehen oder denselben Preis mehr als einmal zu erhalten.
+Die Erstellung eines Kontos ist kostenlos. Die mobile App bietet ein optionales kostenpflichtiges Abonnement. Es ist verboten, zusätzliche oder fiktive Konten zu erstellen, um die Wettbewerbsregeln zu umgehen oder denselben Preis mehr als einmal zu erhalten.
 
 Sie können in der App einen Antrag auf Löschung des Kontos stellen. Das Konto und die zugehörigen Daten in den CamPush-Systemen, einschließlich des Passwort-Hashes, der Videoaufnahmen sowie der Ergebnisse und Erfolge in Legacy, werden innerhalb von 15 Kalendertagen nach Eingang des Antrags gelöscht, es sei denn, das Recht verlangt eine schnellere Erfüllung des Antrags. Sie können den Antrag in der App stornieren, bis die Löschung tatsächlich erfolgt. Informationen, die nach dem Recht aufbewahrt werden müssen, werden gesondert, nur in dem erforderlichen Umfang und für die gesetzliche Frist gespeichert. Bei Fragen zur Löschung, zur Berichtigung von Daten oder zum Widerruf der Einwilligung rufen Sie +7 777 953 77 46 an oder schreiben Sie an info@campush.online.
 

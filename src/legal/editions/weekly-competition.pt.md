@@ -19,7 +19,7 @@ Os prêmios não são publicados no site do CamPush. Os prêmios para cada posi�
 
 As datas da competição, a hora de encerramento das tentativas e as datas de entrega dos prêmios são indicadas na aplicação. Uma competição pode durar várias semanas. Após o encerramento da submissão de resultados, novas tentativas não contam. Durante este período, pode continuar os treinos individuais offline. As falhas técnicas, por si só, não prolongam o período de submissão e não constituem fundamento para contabilizar uma tentativa que não foi registada. Os direitos obrigatórios dos participantes são preservados.
 
-O registo, as funcionalidades do CamPush e a participação na competição são gratuitos. Não é exigido nenhum pagamento, compra, subscrição, taxa ou aposta para participar ou para ter direito a um prêmio.
+O registo e a participação na competição são gratuitos. Não é exigido nenhum pagamento, compra, subscrição, taxa ou aposta para participar ou para ter direito a um prêmio.
 
 ## 2. Elegibilidade
 

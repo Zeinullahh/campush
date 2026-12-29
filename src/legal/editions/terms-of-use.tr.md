@@ -15,7 +15,7 @@ CamPush'u 10 yaş ve üzerinde, reşit olmayanların katılımına ilişkin geç
 
 Parolanızı koruyun ve hesabınıza erişimi paylaşmayın. Yetkilendirmediğiniz bir oturum açma veya etkinlik keşfederseniz, desteğe bildirin ve kullanılabiliyorsa hesap kurtarmayı kullanın. Hizmeti kullanmak için gereken bilgileri güncel tutun.
 
-Hesap oluşturma ve tüm CamPush özelliklerinin kullanımı ücretsizdir. Yarışma kurallarını aşmak veya aynı ödülü birden fazla almak amacıyla ek veya hayali hesap oluşturmak yasaktır.
+Hesap oluşturmak ücretsizdir. Mobil uygulama isteğe bağlı ücretli abonelik sunar. Yarışma kurallarını aşmak veya aynı ödülü birden fazla almak amacıyla ek veya hayali hesap oluşturmak yasaktır.
 
 Hesap silme talebini uygulamada iletebilirsiniz. Hesap ve CamPush sistemlerindeki ilişkili verileri (parola karması, video kayıtları ve Legacy'deki sonuçlar ve başarılar dahil), yasanın talebin daha önce yerine getirilmesini gerektirmediği sürece, talep iletildikten sonra 15 takvim günü içinde silinir. Silme gerçekleşene kadar talebi uygulamada iptal edebilirsiniz. Yasal olarak saklanması zorunlu olan bilgiler, gerekli ölçüde ve zorunlu süre boyunca ayrı olarak saklanır. Silme, veri düzeltme veya rıza geri alma ile ilgili sorularınız için +7 777 953 77 46 numarasını arayın veya info@campush.online adresine yazın.
 

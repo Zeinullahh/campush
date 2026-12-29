@@ -19,7 +19,7 @@ Hadiah tidak diterbitkan di laman web CamPush. Hadiah bagi setiap tempat daripad
 
 Tarikh pertandingan, masa tutup untuk percubaan dan tarikh penyerahan hadiah dinyatakan dalam aplikasi. Sebuah pertandingan mungkin berlangsung beberapa minggu. Selepas penghantaran hasil ditutup, percubaan baharu tidak dikira. Pada masa ini, anda boleh meneruskan latihan solo di luar talian. Kegagalan teknikal dengan sendirinya tidak melanjutkan tempoh penghantaran dan bukan alasan untuk mengira percubaan yang tidak direkodkan. Hak wajib peserta adalah terpelihara.
 
-Pendaftaran, ciri CamPush dan penyertaan dalam pertandingan adalah percuma. Tiada pembayaran, pembelian, langganan, yuran atau pertaruhan diperlukan untuk menyertai atau menjadi layak untuk hadiah.
+Pendaftaran dan penyertaan dalam pertandingan adalah percuma. Tiada pembayaran, pembelian, langganan, yuran atau pertaruhan diperlukan untuk menyertai atau menjadi layak untuk hadiah.
 
 ## 2. Kelayakan
 

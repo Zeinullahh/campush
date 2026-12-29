@@ -1,0 +1,120 @@
+﻿---
+import { Check } from '@lucide/astro';
+import type { Locale } from './i18n/messages';
+import { subscriptions } from './i18n/subscriptions';
+
+interface Props {
+  locale: Locale;
+}
+
+const copy = subscriptions[Astro.props.locale];
+const plans = [
+  { name: copy.monthly[0], interval: copy.monthly[1], price: '$9' },
+  { name: copy.yearly[0], interval: copy.yearly[1], price: '$90', savings: copy.yearly[2] },
+];
+---
+
+<section class="wrap block subscription" id="subscription" aria-labelledby="subscription-title">
+  <div>
+    <h2 id="subscription-title">{copy.title}</h2>
+    <ul class="benefits">
+      {copy.benefits.map((benefit) => (
+        <li>
+          <Check size={20} aria-hidden="true" /> <span>{benefit}</span>
+        </li>
+      ))}
+    </ul>
+  </div>
+  <div class="plans">
+    {plans.map(({ name, price, interval, savings }) => (
+      <article class:list={['plan', { yearly: savings }]}>
+        <h3>{name}</h3>
+        <p class="price">
+          <strong dir="ltr">{price}</strong> <span>{interval}</span>
+        </p>
+        {savings && <p class="savings">{savings}</p>}
+      </article>
+    ))}
+  </div>
+</section>
+
+<style>
+  .subscription {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+    align-items: center;
+    gap: clamp(24px, 5vw, 72px);
+  }
+  h2 {
+    font-size: clamp(32px, 4vw, 64px);
+    line-height: 1.05;
+    margin: 0;
+    overflow-wrap: anywhere;
+  }
+  .benefits {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0 0;
+    display: grid;
+    gap: 12px;
+    color: var(--muted);
+    line-height: 1.5;
+  }
+  .benefits li {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+  }
+  .benefits :global(svg) {
+    flex: none;
+    color: var(--accent);
+    margin-block-start: 2px;
+  }
+  .plans {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .plan {
+    padding: clamp(14px, 2vw, 26px);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    background: var(--surface);
+    overflow-wrap: anywhere;
+  }
+  .yearly {
+    border-color: var(--accent);
+  }
+  .plan h3,
+  .price {
+    margin: 0;
+  }
+  .price {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    column-gap: 8px;
+    margin-block-start: 10px;
+    color: var(--muted);
+  }
+  .price strong {
+    color: var(--text);
+    font-size: clamp(36px, 4vw, 60px);
+    line-height: 1;
+  }
+  .savings {
+    margin: 10px 0 0;
+    color: var(--accent);
+    font-weight: 700;
+  }
+  @media (max-width: 900px) {
+    .subscription {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+  @media (max-width: 375px) {
+    .plans {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+</style>

@@ -19,7 +19,7 @@ Nagrody nie są publikowane na stronie internetowej CamPush. Nagrody dla każdeg
 
 Daty konkursu, godzina zamknięcia zgłaszania prób oraz daty przekazania nagród są podane w aplikacji. Konkurs może trwać kilka tygodni. Po zamknięciu zgłaszania wyników nowe próby nie są liczone. W tym czasie można kontynuować treningi indywidualne offline. Awarie techniczne same w sobie nie przedłużają okresu zgłaszania i nie stanowią podstawy do zaliczenia próby, która nie została zarejestrowana. Bezwzględne prawa uczestników są zachowane.
 
-Rejestracja, funkcje CamPush i udział w konkursie są bezpłatne. Udział w konkursie i nabycie prawa do nagrody nie wymagają płatności, zakupu, subskrypcji, opłaty ani stawki.
+Rejestracja i udział w konkursie są bezpłatne. Udział w konkursie i nabycie prawa do nagrody nie wymagają płatności, zakupu, subskrypcji, opłaty ani stawki.
 
 ## 2. Uprawnienia do udziału
 

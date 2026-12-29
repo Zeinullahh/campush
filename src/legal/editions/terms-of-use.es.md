@@ -15,7 +15,7 @@ Puedes jugar a CamPush desde los 10 años, sujeto a los requisitos aplicables pa
 
 Protege tu contraseña y no compartas el acceso a tu cuenta. Si descubres un inicio de sesión o una actividad que no autorizaste, notifícalo al soporte y utiliza la recuperación de la cuenta si está disponible. Mantén actualizada la información necesaria para usar el servicio.
 
-Crear una cuenta y utilizar todas las funciones de CamPush es gratuito. Está prohibido crear cuentas adicionales o ficticias para eludir las reglas del concurso o para recibir el mismo premio más de una vez.
+Crear una cuenta es gratuito. La aplicación móvil ofrece una suscripción de pago opcional. Está prohibido crear cuentas adicionales o ficticias para eludir las reglas del concurso o para recibir el mismo premio más de una vez.
 
 Puedes enviar una solicitud de eliminación de la cuenta en la aplicación. La cuenta y sus datos asociados en los sistemas de CamPush, incluidos el hash de la contraseña, las grabaciones de vídeo, y los resultados y logros en Legacy, se eliminan en un plazo de 15 días naturales desde la presentación de la solicitud, salvo que la ley exija cumplirla antes. Puedes cancelar la solicitud en la aplicación hasta que la eliminación se produzca realmente. La información que deba conservarse por ley se almacena por separado, en la medida necesaria y durante el periodo obligatorio. Para preguntas sobre la eliminación, la rectificación de datos o la revocación del consentimiento, llama al +7 777 953 77 46 o escribe a info@campush.online.
 

@@ -19,7 +19,7 @@ Hadiah tidak diterbitkan di situs web CamPush. Hadiah untuk setiap peringkat dar
 
 Tanggal kompetisi, waktu penutupan percobaan, dan tanggal penyerahan hadiah dinyatakan di aplikasi. Sebuah kompetisi dapat berlangsung beberapa minggu. Setelah pengiriman hasil ditutup, percobaan baru tidak dihitung. Selama periode ini, Anda dapat melanjutkan latihan solo secara offline. Kegagalan teknis dengan sendirinya tidak memperpanjang periode pengiriman dan bukan alasan untuk menghitung percobaan yang tidak terekam. Hak-hak wajib peserta tetap dipertahankan.
 
-Pendaftaran, fitur CamPush, dan partisipasi dalam kompetisi gratis. Tidak ada pembayaran, pembelian, langganan, biaya, atau taruhan yang diperlukan untuk berpartisipasi atau untuk menjadi berhak atas hadiah.
+Pendaftaran dan partisipasi dalam kompetisi gratis. Tidak ada pembayaran, pembelian, langganan, biaya, atau taruhan yang diperlukan untuk berpartisipasi atau untuk menjadi berhak atas hadiah.
 
 ## 2. Kelayakan
 

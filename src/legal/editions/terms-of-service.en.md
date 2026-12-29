@@ -19,7 +19,15 @@ CamPush offers interactive workouts, movement-controlled game modes, statistics,
 
 The displayed repetitions, time, points and prompts are intended for game and workout features. They may vary in poor lighting, when the body is no longer visible or in the event of a technical failure. CamPush does not provide medical services. Exercise in a safe space, choose a suitable level of exertion and stop if you experience pain, weakness or dizziness.
 
-Registration and all CamPush features are free of charge. CamPush LLP does not accept payments from users in the app. In-game units are used within the game mechanics. Participation in competitions is free and does not require a purchase, subscription, fee or stake.
+Registration is free. In-game units are used within the game mechanics. Participation in competitions is free and does not require a purchase, subscription, fee or stake.
+
+The optional subscription in the CamPush mobile app costs $9 per month or $90 per year. The annual price equals 10 monthly payments. “2 months free” on the homepage describes this price comparison and does not offer a free trial.
+
+Both plans provide exactly two benefits. Ads are disabled for the subscriber. Subscribers can view the full leaderboard for rooms or competitions they create, including positions beyond the top 5.
+
+You can cancel your subscription from within the CamPush mobile app. Cancellation and refunds are separate. Canceling does not automatically refund a payment. Subscription payments are non-refundable except where applicable law or the purchase platform’s rules require a refund.
+
+For example, if you pay for a monthly subscription, use it for a few hours and then cancel before the next monthly charge, the payment for the month you already paid for will not be refunded, subject to the exceptions above. You will not be charged for the next month.
 
 ## 3. Competitions
 

@@ -19,7 +19,15 @@ CamPush bietet interaktive Workouts, bewegungsgesteuerte Spielmodi, Statistiken,
 
 Die angezeigten Wiederholungen, Zeiten, Punkte und Hinweise dienen den Spiel- und Workout-Funktionen. Sie können bei schlechter Beleuchtung abweichen, wenn der Körper nicht mehr sichtbar ist oder bei einem technischen Fehler. CamPush erbringt keine medizinischen Leistungen. Trainieren Sie in einem sicheren Bereich, wählen Sie ein geeignetes Belastungsniveau und stoppen Sie, wenn Sie Schmerzen, Schwäche oder Schwindel verspüren.
 
-Die Registrierung und alle CamPush-Funktionen sind kostenlos. CamPush LLP akzeptiert keine Zahlungen von Nutzern in der App. In-Game-Einheiten werden innerhalb der Spielmechanik verwendet. Die Teilnahme an Wettbewerben ist kostenlos und erfordert keinen Kauf, kein Abonnement, keine Gebühr und keinen Einsatz.
+Die Registrierung ist kostenlos. In-Game-Einheiten werden innerhalb der Spielmechanik verwendet. Die Teilnahme an Wettbewerben ist kostenlos und erfordert keinen Kauf, kein Abonnement, keine Gebühr und keinen Einsatz.
+
+Das optionale Abonnement in der mobilen CamPush-App kostet $9 pro Monat oder $90 pro Jahr. Der Jahrespreis entspricht 10 Monatszahlungen. „2 Monate gratis“ auf der Startseite bezeichnet diesen Preisvergleich und bietet keinen kostenlosen Testzeitraum.
+
+Beide Tarife bieten genau zwei Vorteile. Für Abonnenten wird Werbung deaktiviert. Abonnenten können die vollständige Rangliste der von ihnen erstellten Räume oder Wettbewerbe einsehen, einschließlich der Plätze nach den ersten 5.
+
+Sie können Ihr Abonnement in der mobilen CamPush-App kündigen. Kündigung und Erstattung sind getrennte Vorgänge. Die Kündigung führt nicht automatisch zur Erstattung einer Zahlung. Abonnementzahlungen werden nur erstattet, wenn das geltende Recht oder die Regeln der Kaufplattform dies verlangen.
+
+Wenn Sie beispielsweise ein Monatsabonnement bezahlen, es einige Stunden nutzen und vor der nächsten monatlichen Abbuchung kündigen, wird die Zahlung für den bereits bezahlten Monat vorbehaltlich der oben genannten Ausnahmen nicht erstattet. Für den nächsten Monat wird Ihnen nichts berechnet.
 
 ## 3. Wettbewerbe
 

@@ -19,7 +19,7 @@ Die Preise werden nicht auf der CamPush-Website veröffentlicht. Die Preise für
 
 Die Wettbewerbstermine, die Schlusstime für Versuche und die Termine der Preisübergabe sind in der App angegeben. Ein Wettbewerb kann mehrere Wochen dauern. Nach Ablauf der Ergebniseinreichung zählen neue Versuche nicht. In dieser Zeit können Sie Solo-Workouts offline fortsetzen. Technische Störungen verlängern den Einreichungszeitraum für sich genommen nicht und sind kein Grund, einen nicht aufgezeichneten Versuch zu zählen. Die zwingenden Rechte der Teilnehmer bleiben gewahrt.
 
-Die Registrierung, die CamPush-Funktionen und die Teilnahme am Wettbewerb sind kostenlos. Für die Teilnahme oder die Erlangung eines Preisanspruchs ist keine Zahlung, kein Kauf, kein Abonnement, keine Gebühr und kein Einsatz erforderlich.
+Die Registrierung und die Teilnahme am Wettbewerb sind kostenlos. Für die Teilnahme oder die Erlangung eines Preisanspruchs ist keine Zahlung, kein Kauf, kein Abonnement, keine Gebühr und kein Einsatz erforderlich.
 
 ## 2. Teilnahmeberechtigung
 

@@ -19,7 +19,15 @@ CamPush offre allenamenti interattivi, modalità di gioco controllate dal movime
 
 Le ripetizioni, il tempo, i punti e le indicazioni visualizzati sono destinati alle funzionalità di gioco e di allenamento. Possono variare in caso di scarsa illuminazione, quando il corpo non è più visibile o in caso di guasto tecnico. CamPush non fornisce servizi medici. Esercitati in uno spazio sicuro, scegli un livello di sforzo adeguato e interrompi se avverti dolore, debolezza o vertigini.
 
-La registrazione e tutte le funzionalità di CamPush sono gratuite. CamPush LLP non accetta pagamenti dagli utenti nell'app. Le unità di gioco sono utilizzate all'interno delle meccaniche di gioco. La partecipazione ai concorsi è gratuita e non richiede alcun acquisto, abbonamento, tassa o puntata.
+La registrazione è gratuita. Le unità di gioco sono utilizzate all'interno delle meccaniche di gioco. La partecipazione ai concorsi è gratuita e non richiede alcun acquisto, abbonamento, tassa o puntata.
+
+L’abbonamento facoltativo nell’app mobile CamPush costa $9 al mese o $90 all’anno. Il prezzo annuale equivale a 10 pagamenti mensili. La dicitura «2 mesi gratis» nella pagina iniziale indica questo confronto di prezzi e non offre un periodo di prova gratuito.
+
+Entrambi i piani offrono esattamente due vantaggi. La pubblicità viene disattivata per l’abbonato. Gli abbonati possono visualizzare la classifica completa delle stanze o competizioni che creano, comprese le posizioni successive alle prime 5.
+
+Puoi annullare l’abbonamento dall’app mobile CamPush. L’annullamento e il rimborso sono procedure distinte. L’annullamento non comporta un rimborso automatico. I pagamenti dell’abbonamento non sono rimborsabili salvo quando il rimborso è richiesto dalla legge applicabile o dalle regole della piattaforma di acquisto.
+
+Ad esempio, se paghi un abbonamento mensile, lo usi per qualche ora e lo annulli prima dell’addebito mensile successivo, il pagamento del mese già pagato non verrà rimborsato, salvo le eccezioni indicate sopra. Non ti verrà addebitato il mese successivo.
 
 ## 3. Concorsi
 

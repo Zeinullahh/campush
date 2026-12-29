@@ -43,7 +43,7 @@ In overall leaderboards, other participants with access can see the display name
 
 Support and administration staff may access data within the scope of their authority. The server infrastructure is hosted on AWS. To arrange delivery, the bot may request the recipient’s first and last name, phone number, country and city of residence, chosen CDEK pickup point and other information needed for the specific shipment. The recipient’s phone number is used for delivery and may differ from the number of their Telegram account. The organizer gives CDEK the recipient’s first and last name, phone number, country, city, pickup point code or address and other information only to the extent necessary to send and hand over the prize, including mandatory customs information if required on the route. CDEK processes the information to arrange and perform delivery in accordance with applicable law and contractual obligations. Data is transferred to a competent authority when applicable law requires it.
 
-CamPush does not accept payments from users in the app and does not ask them for payment details for registration, use of features or participation in a competition.
+Registration, use of free features and participation in competitions do not require payment details. Purchases of the optional subscription are subject to the purchase platform’s privacy policy for its handling of payment data.
 
 Data is stored on servers within the European Union. On the CamPush website, the browser’s local storage remembers only the selected language and the light or dark theme.
 

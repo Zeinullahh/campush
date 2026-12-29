@@ -15,7 +15,7 @@ Anda boleh bermain CamPush mulai umur 10 tahun, tertakluk kepada syarat penyerta
 
 Lindungi kata laluan anda dan jangan berkongsi akses kepada akaun anda. Jika anda menemui log masuk atau aktiviti yang anda tidak izinkan, beritahu sokongan dan gunakan pemulihan akaun jika ia tersedia. Kekalkan maklumat yang diperlukan untuk menggunakan perkhidmatan dikemas kini.
 
-Mencipta akaun dan menggunakan semua ciri CamPush adalah percuma. Adalah dilarang mencipta akaun tambahan atau rekaan untuk mengelakkan peraturan pertandingan atau untuk menerima hadiah yang sama lebih daripada sekali.
+Penciptaan akaun adalah percuma. Aplikasi mudah alih menawarkan langganan berbayar pilihan. Adalah dilarang mencipta akaun tambahan atau rekaan untuk mengelakkan peraturan pertandingan atau untuk menerima hadiah yang sama lebih daripada sekali.
 
 Anda boleh menghantar permintaan pemadaman akaun dalam aplikasi. Akaun dan data yang berkaitan dalam sistem CamPush, termasuk hash kata laluan, rakaman video, serta hasil dan pencapaian dalam Legacy, dipadamkan dalam tempoh 15 hari kalendar dari permintaan dihantar, kecuali undang-undang memerlukan permintaan dipenuhi lebih awal. Anda boleh membatalkan permintaan dalam aplikasi sehingga pemadaman benar-benar berlaku. Maklumat yang mesti disimpan mengikut undang-undang disimpan secara berasingan, sejauh yang diperlukan dan untuk tempoh wajib. Untuk soalan mengenai pemadaman, pembetulan data atau penarikan persetujuan, hubungi +7 777 953 77 46 atau tulis kepada info@campush.online.
 
