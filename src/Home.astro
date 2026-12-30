@@ -1,6 +1,7 @@
 ---
 import Layout from './Layout.astro';
 import Prizes from './Prizes.astro';
+import PricingTable from './PricingTable.astro';
 import GameImage from './GameImage.astro';
 import Footer from './Footer.astro';
 import { useMessages, base, type Locale } from './i18n/messages';
@@ -279,6 +280,7 @@ const partnerLogos = ['fitness-formula', 'silence-ai', 'street-workout-kazakhsta
         </details>
       ))}
     </section>
+    <PricingTable locale={locale} />
     <section class="end block">
       <h2>{m.ready}</h2>
       <button class="btn" data-get>

@@ -2,7 +2,7 @@
 import { Check } from '@lucide/astro';
 import Layout from './Layout.astro';
 import type { Locale } from './i18n/messages';
-import { subscriptions } from './i18n/subscriptions';
+import { subscriptionPrices, subscriptions } from './i18n/subscriptions';
 
 interface Props {
   locale: Locale;
@@ -11,8 +11,13 @@ interface Props {
 const { locale } = Astro.props;
 const copy = subscriptions[locale];
 const plans = [
-  { name: copy.monthly[0], interval: copy.monthly[1], price: '$9' },
-  { name: copy.yearly[0], interval: copy.yearly[1], price: '$90', savings: copy.yearly[2] },
+  { name: copy.monthly[0], interval: copy.monthly[1], price: subscriptionPrices.monthly },
+  {
+    name: copy.yearly[0],
+    interval: copy.yearly[1],
+    price: subscriptionPrices.yearly,
+    savings: copy.yearly[2],
+  },
 ];
 ---
 

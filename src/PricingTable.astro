@@ -1,0 +1,62 @@
+﻿---
+import type { Locale } from './i18n/messages';
+import { subscriptionPrices, subscriptions } from './i18n/subscriptions';
+
+interface Props {
+  locale: Locale;
+}
+
+const copy = subscriptions[Astro.props.locale];
+const [monthlyName, monthlyInterval] = copy.monthly;
+const [yearlyName, yearlyInterval, savings] = copy.yearly;
+---
+
+<section class="wrap pricing-summary" aria-labelledby="pricing-summary-title">
+  <h2 id="pricing-summary-title">{copy.pricing}</h2>
+  <table aria-labelledby="pricing-summary-title">
+    <tbody>
+      <tr>
+        <th scope="row">{monthlyName}</th>
+        <td>
+          <strong dir="ltr">{subscriptionPrices.monthly}</strong> {monthlyInterval}
+        </td>
+      </tr>
+      <tr>
+        <th scope="row">{yearlyName}</th>
+        <td>
+          <strong dir="ltr">{subscriptionPrices.yearly}</strong> {yearlyInterval}
+          <span class="savings">{savings}</span>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<style>
+  .pricing-summary {
+    max-width: 560px;
+  }
+  h2 {
+    margin: 0 0 16px;
+    font-size: clamp(28px, 4vw, 42px);
+    overflow-wrap: anywhere;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--surface);
+  }
+  th,
+  td {
+    padding: 14px clamp(10px, 3vw, 20px);
+    border: 1px solid var(--line);
+    text-align: start;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+  }
+  .savings {
+    display: block;
+    margin-top: 4px;
+    color: var(--accent);
+  }
+</style>

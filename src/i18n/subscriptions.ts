@@ -8,6 +8,8 @@ type SubscriptionCopy = {
   yearly: [name: string, interval: string, savings: string];
 };
 
+export const subscriptionPrices = { monthly: '$9', yearly: '$90' } as const;
+
 export const subscriptions: Record<Locale, SubscriptionCopy> = {
   en: {
     pricing: 'Pricing',
