@@ -10,13 +10,13 @@
     "semantic_hash": ""
   },
   "smoke.mjs": {
-    "mtime": 1797440814.4415464,
-    "ast_hash": "5f852456a5eb37cff6b2863e75422b1a",
+    "mtime": 1798188958.338236,
+    "ast_hash": "e3a0a8e3fe928f37cfc3b14f56b3f55b",
     "semantic_hash": ""
   },
   "src/Home.astro": {
-    "mtime": 1797445374.679337,
-    "ast_hash": "ac0ffaa158bfee1526d087414b71931a",
+    "mtime": 1798629311.535203,
+    "ast_hash": "7ec4060cdf4fb01f52a6935abaffca07",
     "semantic_hash": ""
   },
   "src/Info.astro": {
@@ -25,23 +25,23 @@
     "semantic_hash": ""
   },
   "src/Layout.astro": {
-    "mtime": 1797446202.9316719,
-    "ast_hash": "3613bc8924f73f62553c366836894cfd",
+    "mtime": 1798145147.328776,
+    "ast_hash": "40d91ef0b8c3f09b329bd430b03dbc82",
     "semantic_hash": ""
   },
   "src/i18n/messages.ts": {
-    "mtime": 1797445280.225589,
-    "ast_hash": "ed073019a3a4e5d9137e759b51909257",
+    "mtime": 1798542094.279691,
+    "ast_hash": "45d41dc1abca994b4d2e096e69de44eb",
     "semantic_hash": ""
   },
   "src/i18n/translations.ts": {
-    "mtime": 1797445280.227391,
-    "ast_hash": "b5fae608b78e45e4dd1fc868ebfe7ac7",
+    "mtime": 1798542094.2806966,
+    "ast_hash": "cb1fd4792eb19aabc0610335a8d87ff9",
     "semantic_hash": ""
   },
   "src/motion.ts": {
-    "mtime": 1797446525.3025165,
-    "ast_hash": "d6e3ec0f47924f5e694abdbaa8f10d50",
+    "mtime": 1797448321.7908638,
+    "ast_hash": "131da469a788fad935724a004c28e2e1",
     "semantic_hash": ""
   },
   "src/pages/404.astro": {
@@ -50,13 +50,13 @@
     "semantic_hash": ""
   },
   "src/pages/[info].astro": {
-    "mtime": 1797432516.7439914,
-    "ast_hash": "05565421674a42110c20fc1fe3f44a15",
+    "mtime": 1798545542.0166137,
+    "ast_hash": "f2bd094f8e2b4093c075dd239ebd8428",
     "semantic_hash": ""
   },
   "src/pages/[lang]/[info].astro": {
-    "mtime": 1797440771.46759,
-    "ast_hash": "1ffa100ae963bd81fe8265e0b7201fb4",
+    "mtime": 1798545542.017589,
+    "ast_hash": "41f2c99c987250f341f1fe91db08e85f",
     "semantic_hash": ""
   },
   "src/pages/[lang]/index.astro": {
@@ -80,8 +80,8 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1797446797.839929,
-    "ast_hash": "e496c1710dd8a913a89e0ea15309f50d",
+    "mtime": 1798120363.7273805,
+    "ast_hash": "191dae48d7d68ffb9ddaa8c7bc0e0242",
     "semantic_hash": ""
   },
   "public/gold_trophy.png": {
@@ -135,13 +135,13 @@
     "semantic_hash": ""
   },
   "src/Header.astro": {
-    "mtime": 1797445827.6791484,
-    "ast_hash": "2eede96bee7b6b090c986c2fabf30c32",
+    "mtime": 1798549209.3888216,
+    "ast_hash": "8533c58c86f7c11ab18d23a80948870a",
     "semantic_hash": ""
   },
   "src/header.ts": {
-    "mtime": 1797445824.1736486,
-    "ast_hash": "3ef2b39f0113cd5f3bd2cde1eb3c2130",
+    "mtime": 1797498719.7860258,
+    "ast_hash": "6ebce7855718036d4a1183b0d46dcad8",
     "semantic_hash": ""
   },
   "docs/BRANDING.md": {
@@ -190,8 +190,8 @@
     "semantic_hash": ""
   },
   "language-smoke.mjs": {
-    "mtime": 1797444348.6736016,
-    "ast_hash": "defdac0e6d9b07f7e0584d6315d12179",
+    "mtime": 1798542123.581934,
+    "ast_hash": "88149ecac54d7c5020c014caebd5cfbb",
     "semantic_hash": ""
   },
   "src/GameImage.astro": {
@@ -255,13 +255,13 @@
     "semantic_hash": ""
   },
   "legal-smoke.mjs": {
-    "mtime": 1797440917.8233993,
-    "ast_hash": "2881aede20fbee18011869241de5e756",
+    "mtime": 1798563341.838241,
+    "ast_hash": "073d5a2e5f1dccedb3577fc24224134d",
     "semantic_hash": ""
   },
   "legal.test.mjs": {
-    "mtime": 1797440917.7985306,
-    "ast_hash": "e59f860c9abd2e9b77251a4b1a7c1dd3",
+    "mtime": 1798563940.3656075,
+    "ast_hash": "7122a37e860acb70dcf33490fd869459",
     "semantic_hash": ""
   },
   "src/env.d.ts": {
@@ -270,18 +270,18 @@
     "semantic_hash": ""
   },
   "src/legal/documents.mjs": {
-    "mtime": 1797437802.6621182,
-    "ast_hash": "0a248964599cc0d79a1f036088676420",
+    "mtime": 1798563940.361606,
+    "ast_hash": "88be7f40932990abddb82257ea075f4f",
     "semantic_hash": ""
   },
   "src/legal/editions.ts": {
-    "mtime": 1797437769.9066455,
-    "ast_hash": "21dfd3bd41ef289229cef3e6eb1219e9",
+    "mtime": 1798563940.3636944,
+    "ast_hash": "7fc79acca426cf22337bd03237ba2c08",
     "semantic_hash": ""
   },
   "src/pages/legal/[document].astro": {
-    "mtime": 1797440771.4399648,
-    "ast_hash": "5b97e332687e3b36bf7d03ac90e1702b",
+    "mtime": 1798120363.7376373,
+    "ast_hash": "72c9ca6db3c4549917e479386f8beafb",
     "semantic_hash": ""
   },
   "src/pages/legal/index.astro": {
@@ -290,58 +290,58 @@
     "semantic_hash": ""
   },
   "src/partners.ts": {
-    "mtime": 1797424503.7346165,
-    "ast_hash": "21481cd3cd08becb72f798d41aab0457",
+    "mtime": 1797489570.568118,
+    "ast_hash": "196e9bf441db72c8231ae4dd739d6e00",
     "semantic_hash": ""
   },
   "docs/LEGAL.md": {
-    "mtime": 1797440913.4025478,
-    "ast_hash": "eb42c52694d7b6bc987f50a878e5cfb2",
+    "mtime": 1798563940.368658,
+    "ast_hash": "a60bb9a35bbb8ac1b2a5314d25f62a68",
     "semantic_hash": ""
   },
   "src/legal/editions/privacy-policy.ru.md": {
-    "mtime": 1797437769.9102151,
-    "ast_hash": "fdb045f34049076afd850bff0bb5becd",
+    "mtime": 1798544594.943039,
+    "ast_hash": "52b6a6837ff9c2363a0c24d245cf8356",
     "semantic_hash": ""
   },
   "src/legal/editions/terms-of-service.ru.md": {
-    "mtime": 1797437769.9092195,
-    "ast_hash": "b428f51e21ba9d579378d6002059ad1b",
+    "mtime": 1798545287.5288243,
+    "ast_hash": "1ccb897db0a2c6e5db006dff97e23e05",
     "semantic_hash": ""
   },
   "src/legal/editions/terms-of-use.ru.md": {
-    "mtime": 1797437769.9082026,
-    "ast_hash": "a3b6d82a21fad6a9d921b04fb41034c1",
+    "mtime": 1798544594.9402986,
+    "ast_hash": "7c021c32b4ebf3d52a25bdf093b1a906",
     "semantic_hash": ""
   },
   "src/legal/editions/weekly-competition.ru.md": {
-    "mtime": 1797437769.9112122,
-    "ast_hash": "7c3417d7b1fbdf3dcae4d280662983ef",
+    "mtime": 1798544594.9419897,
+    "ast_hash": "c937853e588ec06003873a34671d83e5",
     "semantic_hash": ""
   },
   "src/Footer.astro": {
-    "mtime": 1797442294.6790226,
-    "ast_hash": "0135515cef2b2c0c6eaacb6ac2206b45",
+    "mtime": 1798563597.542887,
+    "ast_hash": "ca65c5b4cdef8a4159b4c6c56b0fe687",
     "semantic_hash": ""
   },
   "src/LegalDocument.astro": {
-    "mtime": 1797442294.6745265,
-    "ast_hash": "859180988fae931182df365fa42a32d8",
+    "mtime": 1798563291.3861473,
+    "ast_hash": "4675503d1412ee68ba81187e944922e8",
     "semantic_hash": ""
   },
   "src/LegalIndex.astro": {
-    "mtime": 1797442294.6770124,
-    "ast_hash": "ed2a601eda0781e2e4280000c58b659a",
+    "mtime": 1798563597.5442958,
+    "ast_hash": "b5ecc24492bd3e2e6fd951578a72ebf2",
     "semantic_hash": ""
   },
   "src/i18n/legal-messages.ts": {
-    "mtime": 1797440771.503815,
-    "ast_hash": "ad563adb0b6a267afb8a40fe3161b87f",
+    "mtime": 1798145075.8426812,
+    "ast_hash": "ee5d91bd7f372eadf637780b0e8f2a48",
     "semantic_hash": ""
   },
   "src/pages/[lang]/legal/[document].astro": {
-    "mtime": 1797440771.4530563,
-    "ast_hash": "c1d6e6eb3ce33ddb1c0fc34d5c1065df",
+    "mtime": 1798120363.7376373,
+    "ast_hash": "a7771760ff8541b243ef514cf0aa69b5",
     "semantic_hash": ""
   },
   "src/pages/[lang]/legal/index.astro": {
@@ -350,13 +350,13 @@
     "semantic_hash": ""
   },
   "src/Prizes.astro": {
-    "mtime": 1797447010.4274738,
-    "ast_hash": "25db12f7c152865710437b85ebb911fc",
+    "mtime": 1798542094.310388,
+    "ast_hash": "b89ef592e601f541bd890b3a0bdfbb30",
     "semantic_hash": ""
   },
   "docs/PRIZES.md": {
-    "mtime": 1797447010.427991,
-    "ast_hash": "15dc9e715e8d16fca8e425fa6770c6df",
+    "mtime": 1798542123.582839,
+    "ast_hash": "74f792723016339f17d48f630f773abe",
     "semantic_hash": ""
   },
   "src/assets/brand/campush-original.png": {
@@ -420,8 +420,8 @@
     "semantic_hash": ""
   },
   "hero-smoke.mjs": {
-    "mtime": 1797446622.8968914,
-    "ast_hash": "c9de42cd454c397574744304e57db395",
+    "mtime": 1797448390.0707307,
+    "ast_hash": "996b6bcd9058a897d3f4c3df83b6ea88",
     "semantic_hash": ""
   },
   ".data/hero-before-en.png": {
@@ -512,6 +512,671 @@
   ".data/hero-ru-2560.png": {
     "mtime": 1797446773.6457143,
     "ast_hash": "c4fc4374e2d845ebda849082348712a3",
+    "semantic_hash": ""
+  },
+  "src/PricingTable.astro": {
+    "mtime": 1798634543.2685077,
+    "ast_hash": "8719de13868c3d71c38a226c967fb58d",
+    "semantic_hash": ""
+  },
+  "src/Subscription.astro": {
+    "mtime": 1798629315.9230115,
+    "ast_hash": "a2e9becf16a2779c74e9354d63fe30d6",
+    "semantic_hash": ""
+  },
+  "src/i18n/locales/ar.ts": {
+    "mtime": 1798542094.2832906,
+    "ast_hash": "d9b5d35ef5a64908e7cd5a160da6ea36",
+    "semantic_hash": ""
+  },
+  "src/i18n/locales/de.ts": {
+    "mtime": 1798542094.2843127,
+    "ast_hash": "c4f8ca7ebdbe5ca61ea3c8f6c8117823",
+    "semantic_hash": ""
+  },
+  "src/i18n/locales/es.ts": {
+    "mtime": 1798542094.2853155,
+    "ast_hash": "9c8493e2dc544e6120eae06975284596",
+    "semantic_hash": ""
+  },
+  "src/i18n/locales/id.ts": {
+    "mtime": 1798542094.286311,
+    "ast_hash": "5344288ad7e9c1ec0ab55d0e7df9174d",
+    "semantic_hash": ""
+  },
+  "src/i18n/locales/it.ts": {
+    "mtime": 1798542094.2873178,
+    "ast_hash": "081fc7b986a85184526fb5e4c2fba111",
+    "semantic_hash": ""
+  },
+  "src/i18n/locales/ja.ts": {
+    "mtime": 1798542094.2873178,
+    "ast_hash": "cc6ee530428b5628274b35b5550a07d7",
+    "semantic_hash": ""
+  },
+  "src/i18n/locales/ko.ts": {
+    "mtime": 1798542094.288823,
+    "ast_hash": "aa192f3f9153e0bfca4a52865161e334",
+    "semantic_hash": ""
+  },
+  "src/i18n/locales/ms.ts": {
+    "mtime": 1798542094.2898355,
+    "ast_hash": "856565db4c73aff2834ad3e27439d047",
+    "semantic_hash": ""
+  },
+  "src/i18n/locales/pl.ts": {
+    "mtime": 1798542094.2908413,
+    "ast_hash": "f4a843a52b7758b5b74570d2ba7ed79f",
+    "semantic_hash": ""
+  },
+  "src/i18n/locales/pt.ts": {
+    "mtime": 1798542094.2919059,
+    "ast_hash": "03ff7f3a426c907d6e5f2e661ffb523d",
+    "semantic_hash": ""
+  },
+  "src/i18n/locales/tr.ts": {
+    "mtime": 1798542094.2929173,
+    "ast_hash": "ae28fe79da8391ce247950b7d8f166ac",
+    "semantic_hash": ""
+  },
+  "src/i18n/subscriptions.ts": {
+    "mtime": 1798634543.1125014,
+    "ast_hash": "2fd4a268cd57db078c16b513e845a592",
+    "semantic_hash": ""
+  },
+  "src/info-redirects.ts": {
+    "mtime": 1798549209.3888216,
+    "ast_hash": "e5b298e3f1d56347e92bc3b513960db9",
+    "semantic_hash": ""
+  },
+  "src/pages/[lang]/price.astro": {
+    "mtime": 1798549211.3705177,
+    "ast_hash": "a41eb9dfd558c3ba2f1ef95601c5d434",
+    "semantic_hash": ""
+  },
+  "src/pages/price.astro": {
+    "mtime": 1798549211.354995,
+    "ast_hash": "32b79e3dd1c3bc58f01c55aba0a46b65",
+    "semantic_hash": ""
+  },
+  "docs/privacy-policy.review.ru.html": {
+    "mtime": 1798544594.943616,
+    "ast_hash": "829e7ff3367a5197062850ccc33b2c7b",
+    "semantic_hash": ""
+  },
+  "docs/privacy-policy.review.ru.md": {
+    "mtime": 1798289355.8256426,
+    "ast_hash": "4bc522111830492fc46ab8dc7635d263",
+    "semantic_hash": ""
+  },
+  "docs/privacy-policy.ru.md": {
+    "mtime": 1798544594.943039,
+    "ast_hash": "0e1d1c2059dbfd503d9acdfdd8639d1d",
+    "semantic_hash": ""
+  },
+  "docs/refund-policy.ar.md": {
+    "mtime": 1798563597.5276504,
+    "ast_hash": "92c6ebe272957662c50ab446c8ae1d74",
+    "semantic_hash": ""
+  },
+  "docs/refund-policy.be.md": {
+    "mtime": 1798563597.519028,
+    "ast_hash": "4905b6195676a18d985a67c5f43cedcc",
+    "semantic_hash": ""
+  },
+  "docs/refund-policy.de.md": {
+    "mtime": 1798563597.5265274,
+    "ast_hash": "f29dfe60002a63c782306d59934280b7",
+    "semantic_hash": ""
+  },
+  "docs/refund-policy.en.md": {
+    "mtime": 1798563291.3778882,
+    "ast_hash": "f547e6d27748e2fe8660a0759de0c239",
+    "semantic_hash": ""
+  },
+  "docs/refund-policy.es.md": {
+    "mtime": 1798563597.5213108,
+    "ast_hash": "d750d0618edb0156ffb239c1c380c50d",
+    "semantic_hash": ""
+  },
+  "docs/refund-policy.hy.md": {
+    "mtime": 1798563597.520305,
+    "ast_hash": "0e3c66c91c110e3655e4982396af5eaa",
+    "semantic_hash": ""
+  },
+  "docs/refund-policy.id.md": {
+    "mtime": 1798563597.5363743,
+    "ast_hash": "d784680f0e78fd60a13c721721e9923f",
+    "semantic_hash": ""
+  },
+  "docs/refund-policy.it.md": {
+    "mtime": 1798563597.523469,
+    "ast_hash": "3103a4288b866735043f436d655f98e5",
+    "semantic_hash": ""
+  },
+  "docs/refund-policy.ja.md": {
+    "mtime": 1798563597.5244675,
+    "ast_hash": "3628b1e42e648936d4dc7e81e44979a6",
+    "semantic_hash": ""
+  },
+  "docs/refund-policy.kk.md": {
+    "mtime": 1798563597.5363743,
+    "ast_hash": "e291f767f0ad007f4c7ed8828dca71a1",
+    "semantic_hash": ""
+  },
+  "docs/refund-policy.ko.md": {
+    "mtime": 1798563597.5255203,
+    "ast_hash": "16a66fc6ba7c6e3b155716b37835415e",
+    "semantic_hash": ""
+  },
+  "docs/refund-policy.ky.md": {
+    "mtime": 1798563597.5363743,
+    "ast_hash": "67810f5fd4dfb3a9c0446b8142b494b5",
+    "semantic_hash": ""
+  },
+  "docs/refund-policy.ms.md": {
+    "mtime": 1798563597.533896,
+    "ast_hash": "b514c3eeaa52f18c627399537440b131",
+    "semantic_hash": ""
+  },
+  "docs/refund-policy.pl.md": {
+    "mtime": 1798563597.5324469,
+    "ast_hash": "07a733fa7687d8b4745aa811308a4d4c",
+    "semantic_hash": ""
+  },
+  "docs/refund-policy.pt.md": {
+    "mtime": 1798563597.522461,
+    "ast_hash": "9764117050a92e65349cbdfbe4d629e7",
+    "semantic_hash": ""
+  },
+  "docs/refund-policy.ru.md": {
+    "mtime": 1798563597.5180597,
+    "ast_hash": "46a40551cd5e2653e2f8fbbc2dd5183a",
+    "semantic_hash": ""
+  },
+  "docs/refund-policy.tr.md": {
+    "mtime": 1798563597.5309625,
+    "ast_hash": "e457ba585e76ffc1638877fd6d1df429",
+    "semantic_hash": ""
+  },
+  "docs/terms-of-service.review.ru.html": {
+    "mtime": 1798545287.5288243,
+    "ast_hash": "02688dd247a4b03fbdf6795d48ef71e3",
+    "semantic_hash": ""
+  },
+  "docs/terms-of-service.review.ru.md": {
+    "mtime": 1798544633.9197516,
+    "ast_hash": "e9d88a63110ad38b302d034080a58d72",
+    "semantic_hash": ""
+  },
+  "docs/terms-of-service.ru.md": {
+    "mtime": 1798545287.5288243,
+    "ast_hash": "197fc2179059e84f0ae4b1fdc16e94b9",
+    "semantic_hash": ""
+  },
+  "docs/terms-of-use.review.ru.html": {
+    "mtime": 1798544594.9414256,
+    "ast_hash": "d82f7f7d147db7a10ee5eb887e0730d7",
+    "semantic_hash": ""
+  },
+  "docs/terms-of-use.review.ru.md": {
+    "mtime": 1798544633.9187646,
+    "ast_hash": "b925ce25cc20f3e23d70aaa957ec5919",
+    "semantic_hash": ""
+  },
+  "docs/terms-of-use.ru.md": {
+    "mtime": 1798544594.9408934,
+    "ast_hash": "4762d6235a8d8efea11250c3a2183130",
+    "semantic_hash": ""
+  },
+  "docs/weekly-competition.review.ru.md": {
+    "mtime": 1798112599.682211,
+    "ast_hash": "4b5f95dbfd6fea213476e0064ce9e850",
+    "semantic_hash": ""
+  },
+  "docs/weekly-competition.ru.html": {
+    "mtime": 1798544594.9425068,
+    "ast_hash": "0c5d5d8b0c63c6f5c8df53b35d34ce57",
+    "semantic_hash": ""
+  },
+  "docs/weekly-competition.ru.md": {
+    "mtime": 1798544594.9419897,
+    "ast_hash": "ba0f603bcacf7c947e14f137b3ee87f3",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/privacy-policy.ar.md": {
+    "mtime": 1798544594.9539857,
+    "ast_hash": "9021ebe03d8f61ed9b5f4a4b9a9ce853",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/privacy-policy.be.md": {
+    "mtime": 1798544594.9468071,
+    "ast_hash": "7c3f01742cc08be03a0cbb28abe37f1c",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/privacy-policy.de.md": {
+    "mtime": 1798544594.9498076,
+    "ast_hash": "586fab5b7fef60709392900e8365d164",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/privacy-policy.en.md": {
+    "mtime": 1798544594.9387164,
+    "ast_hash": "555909203a75e604d4232f62825eb049",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/privacy-policy.es.md": {
+    "mtime": 1798544594.950807,
+    "ast_hash": "696d42877c42e42360d702a266f10618",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/privacy-policy.hy.md": {
+    "mtime": 1798544594.9488091,
+    "ast_hash": "38a986abe5085289a56d19e329c92d7a",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/privacy-policy.id.md": {
+    "mtime": 1798544594.9613929,
+    "ast_hash": "3a61650fd4ca2d758004249ffffaf287",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/privacy-policy.it.md": {
+    "mtime": 1798544594.9528108,
+    "ast_hash": "ee515d8c64ae81cd3f890dc9d08ebda1",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/privacy-policy.ja.md": {
+    "mtime": 1798544594.9563947,
+    "ast_hash": "d0c11bfac50f8bc76e0e6b7da985512d",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/privacy-policy.kk.md": {
+    "mtime": 1798563925.669392,
+    "ast_hash": "011b09e02116ad56f0140405036c9f9f",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/privacy-policy.ko.md": {
+    "mtime": 1798544594.9573953,
+    "ast_hash": "119c3e94077c6aec8e05aeaf0b1d41d5",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/privacy-policy.ms.md": {
+    "mtime": 1798544594.9603908,
+    "ast_hash": "ea4bfa32af85fa18f4066c2bbf38a0a5",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/privacy-policy.pl.md": {
+    "mtime": 1798544594.9593906,
+    "ast_hash": "0c71fcf00795bba5bd7345faf478a32c",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/privacy-policy.pt.md": {
+    "mtime": 1798544594.9518075,
+    "ast_hash": "8abc2cf2710720c54a8ce540c6f4f53e",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/privacy-policy.tr.md": {
+    "mtime": 1798544594.9583924,
+    "ast_hash": "57db5078297cdd4930421aa022a17c7a",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/terms-of-service.ar.md": {
+    "mtime": 1798545287.5308022,
+    "ast_hash": "6ae5ff9069573f6efcb6df749d57944c",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/terms-of-service.be.md": {
+    "mtime": 1798545287.5298083,
+    "ast_hash": "a1ceda0c58b757c674865e0082d016f3",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/terms-of-service.de.md": {
+    "mtime": 1798545287.5298083,
+    "ast_hash": "7d34e075a91fb4fcf4b8da0f92a22dca",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/terms-of-service.en.md": {
+    "mtime": 1798545287.5288243,
+    "ast_hash": "adf67194ed38333fc38258c33d4460a4",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/terms-of-service.es.md": {
+    "mtime": 1798545287.5298083,
+    "ast_hash": "cb85cf7f2ced5ab368808c4015e7200c",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/terms-of-service.hy.md": {
+    "mtime": 1798545287.5298083,
+    "ast_hash": "935d13ee62eacc8d397601cf311c619e",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/terms-of-service.id.md": {
+    "mtime": 1798545287.5323098,
+    "ast_hash": "bf6d6ab10aa02250cf478014ab215d61",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/terms-of-service.it.md": {
+    "mtime": 1798545287.5308022,
+    "ast_hash": "d3a3c9692164a220af2d79e062cd2258",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/terms-of-service.ja.md": {
+    "mtime": 1798545287.5308022,
+    "ast_hash": "c005c1639a8c2f6e7b1b8eeca081bc57",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/terms-of-service.kk.md": {
+    "mtime": 1798563925.7539346,
+    "ast_hash": "d7d0b209a9076f24cbd149538b59fe50",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/terms-of-service.ko.md": {
+    "mtime": 1798545287.5308022,
+    "ast_hash": "361e07cd3b15252134c13749e2085bc2",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/terms-of-service.ms.md": {
+    "mtime": 1798545287.5323098,
+    "ast_hash": "c35d945dc62d9805128b34acf93b7d0c",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/terms-of-service.pl.md": {
+    "mtime": 1798545287.5308022,
+    "ast_hash": "a80caff171845ce2589c57074ed554e3",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/terms-of-service.pt.md": {
+    "mtime": 1798545287.5308022,
+    "ast_hash": "830bdceaa9820c2d88e4fdcefe919649",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/terms-of-service.tr.md": {
+    "mtime": 1798545287.5308022,
+    "ast_hash": "cbd55672301995c0ec4ca15e6a493bd9",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/terms-of-use.ar.md": {
+    "mtime": 1798544594.9528108,
+    "ast_hash": "a48f4bc7f51b82045ddf50d89cf1c4c8",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/terms-of-use.be.md": {
+    "mtime": 1798544594.9459243,
+    "ast_hash": "2b1b2e9b91b3e2e11de2d4eea88b871b",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/terms-of-use.de.md": {
+    "mtime": 1798544594.9488091,
+    "ast_hash": "47d2765659485709e9a058f83b78ddb4",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/terms-of-use.en.md": {
+    "mtime": 1798544594.9377613,
+    "ast_hash": "e6906a4a140cd8cbdb6154ce6a47354e",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/terms-of-use.es.md": {
+    "mtime": 1798544594.9498076,
+    "ast_hash": "4ec3d74f060e42cc10e4629066c900f7",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/terms-of-use.hy.md": {
+    "mtime": 1798544594.9478087,
+    "ast_hash": "096b2669db848d97939a4f894fcce85e",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/terms-of-use.id.md": {
+    "mtime": 1798544594.9603908,
+    "ast_hash": "c6e71eb0de011d555ea49ca20eacf7bf",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/terms-of-use.it.md": {
+    "mtime": 1798544594.9518075,
+    "ast_hash": "712d5032d86689a2978de0afa91b47b8",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/terms-of-use.ja.md": {
+    "mtime": 1798544594.955384,
+    "ast_hash": "08fdeb478ae633f0463dd454e23eccbf",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/terms-of-use.kk.md": {
+    "mtime": 1798563924.0968492,
+    "ast_hash": "eeb8c2332896fbe7896bbc704d013c6a",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/terms-of-use.ko.md": {
+    "mtime": 1798544594.9563947,
+    "ast_hash": "7a5e6e5bb65779217465ffd4c9de4b11",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/terms-of-use.ms.md": {
+    "mtime": 1798544594.9593906,
+    "ast_hash": "9bb3a6f5059ac213dc7f59eaa2fedcbe",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/terms-of-use.pl.md": {
+    "mtime": 1798544594.9583924,
+    "ast_hash": "5ab8c3bdca8ae3548420012bf31cfcd8",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/terms-of-use.pt.md": {
+    "mtime": 1798544594.9518075,
+    "ast_hash": "bc4a62f6c1f8e2bd7480d8862f9380a8",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/terms-of-use.tr.md": {
+    "mtime": 1798544594.9573953,
+    "ast_hash": "6f7df8039386a0f20cc1102c07c35d1c",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/weekly-competition.ar.md": {
+    "mtime": 1798544594.9528108,
+    "ast_hash": "df3633a82dde27f80d288f6ea659f5c2",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/weekly-competition.be.md": {
+    "mtime": 1798544594.9459243,
+    "ast_hash": "3633fee13b12cc99e460050a0e893a36",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/weekly-competition.de.md": {
+    "mtime": 1798544594.9498076,
+    "ast_hash": "d024b87e9bebc88af6424b12b2817576",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/weekly-competition.en.md": {
+    "mtime": 1798544594.9382937,
+    "ast_hash": "7d8d27fb62af67da84f250f03b58e671",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/weekly-competition.es.md": {
+    "mtime": 1798544594.950807,
+    "ast_hash": "cd6ddc5eabef1ff437f3d2173cadc869",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/weekly-competition.hy.md": {
+    "mtime": 1798544594.9478087,
+    "ast_hash": "41f05fbe452536e86e8389a712f6d6e9",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/weekly-competition.id.md": {
+    "mtime": 1798544594.9613929,
+    "ast_hash": "e4035353acc0e72ae10a52d82674f37d",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/weekly-competition.it.md": {
+    "mtime": 1798544594.9528108,
+    "ast_hash": "90f1b87aa32bbcaaad05773f6cd827d2",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/weekly-competition.ja.md": {
+    "mtime": 1798544594.955384,
+    "ast_hash": "990da140d51f3bbd1b06962c81196f66",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/weekly-competition.kk.md": {
+    "mtime": 1798563925.6485808,
+    "ast_hash": "e19f4bfd773163999d8bc28748352bc2",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/weekly-competition.ko.md": {
+    "mtime": 1798544594.9573953,
+    "ast_hash": "575080659ce02eb620d33c5a5c40dd45",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/weekly-competition.ms.md": {
+    "mtime": 1798544594.9603908,
+    "ast_hash": "1783879d4c896c5c072cdffb7cfe8a13",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/weekly-competition.pl.md": {
+    "mtime": 1798544594.9593906,
+    "ast_hash": "017a2e7854ae292b90bdf59cd35f351b",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/weekly-competition.pt.md": {
+    "mtime": 1798544594.9518075,
+    "ast_hash": "9a00bb3a90d9f78f91b1fb11867d220a",
+    "semantic_hash": ""
+  },
+  "src/legal/editions/weekly-competition.tr.md": {
+    "mtime": 1798544594.9583924,
+    "ast_hash": "c488335f775bf94f9b145c254ccd61fe",
+    "semantic_hash": ""
+  },
+  ".data/prizes-dark.png": {
+    "mtime": 1797447054.1382554,
+    "ast_hash": "416502fb19d85d87932f93dc25bc8373",
+    "semantic_hash": ""
+  },
+  ".data/prizes-light.png": {
+    "mtime": 1797447055.0694783,
+    "ast_hash": "c1427e0a40ab040bf35019aae24d737c",
+    "semantic_hash": ""
+  },
+  "new/Fitness Formula Gift Box with Caffeine Kick-4.png": {
+    "mtime": 1798541772.0554934,
+    "ast_hash": "7fbf1cc2dd293f021d554e3926b8c54b",
+    "semantic_hash": ""
+  },
+  "new/Fitness Formula Taurine Gift Box-5.png": {
+    "mtime": 1798541772.9106045,
+    "ast_hash": "ec0403f3e9ff5d8b582fc5dcaecf146d",
+    "semantic_hash": ""
+  },
+  "new/Luxury fitness supplement gift set-2.png": {
+    "mtime": 1798541770.183356,
+    "ast_hash": "ed0e76660d6f4ddd252162643fdfe7e3",
+    "semantic_hash": ""
+  },
+  "new/Luxury supplement gift box with free consultations-1.png": {
+    "mtime": 1798541769.1892147,
+    "ast_hash": "722ebedb1506fa8c8031570addbeb069",
+    "semantic_hash": ""
+  },
+  "new/Premium fitness gift box with wellness services-3.png": {
+    "mtime": 1798541770.9941924,
+    "ast_hash": "ab19a6271b379bff942a8dec89a0af05",
+    "semantic_hash": ""
+  },
+  "new/Premium open protein gift box.png": {
+    "mtime": 1798539058.4585037,
+    "ast_hash": "4e7c6d76c38bbba8a5c249a0df8d234d",
+    "semantic_hash": ""
+  },
+  "public/flags/de.svg": {
+    "mtime": 1798190815.6383333,
+    "ast_hash": "ba5be8ec47f1951ed760e5259d4cb3db",
+    "semantic_hash": ""
+  },
+  "public/flags/es.svg": {
+    "mtime": 1798190815.6355023,
+    "ast_hash": "5949286dd5daa3e9f7b1e54ade14be89",
+    "semantic_hash": ""
+  },
+  "public/flags/id.svg": {
+    "mtime": 1798190815.6433434,
+    "ast_hash": "52c73a71f8056b58ef2faae63bdd860f",
+    "semantic_hash": ""
+  },
+  "public/flags/it.svg": {
+    "mtime": 1798190815.6355023,
+    "ast_hash": "13199f14f1133bf383006fd87c0fb38e",
+    "semantic_hash": ""
+  },
+  "public/flags/jp.svg": {
+    "mtime": 1798190815.637324,
+    "ast_hash": "77ccc80ef2eb2a7c4d77958f0345f3ee",
+    "semantic_hash": ""
+  },
+  "public/flags/kr.svg": {
+    "mtime": 1798190815.6383333,
+    "ast_hash": "0810e115f16dddc738ab71775a359b4f",
+    "semantic_hash": ""
+  },
+  "public/flags/my.svg": {
+    "mtime": 1798190815.6403346,
+    "ast_hash": "f878f07ff952c828c57968bc45775ef7",
+    "semantic_hash": ""
+  },
+  "public/flags/pl.svg": {
+    "mtime": 1798190815.6403346,
+    "ast_hash": "316b630c4cb2a9bff41ddd19ab16db76",
+    "semantic_hash": ""
+  },
+  "public/flags/pt.svg": {
+    "mtime": 1798190815.6355023,
+    "ast_hash": "81e426c1cb7c2fec1945facfbc5a9a2c",
+    "semantic_hash": ""
+  },
+  "public/flags/sa.svg": {
+    "mtime": 1798190815.6383333,
+    "ast_hash": "7fafd779a7fe375ab3f4da14534d0e72",
+    "semantic_hash": ""
+  },
+  "public/flags/tr.svg": {
+    "mtime": 1798190815.6393352,
+    "ast_hash": "f682e096d0be012de7783c789c225512",
+    "semantic_hash": ""
+  },
+  "public/partners/street-workout-kazakhstan-dark.png": {
+    "mtime": 1798116843.78,
+    "ast_hash": "f0b4a849dde9e01db30f386af39c79b6",
+    "semantic_hash": ""
+  },
+  "public/partners/street-workout-kazakhstan-light.png": {
+    "mtime": 1798116843.72,
+    "ast_hash": "f06ba79e4110fb955c3e021cc3e6cf45",
+    "semantic_hash": ""
+  },
+  "src/assets/prizes/fifth-place.png": {
+    "mtime": 1798541770.9941924,
+    "ast_hash": "ab19a6271b379bff942a8dec89a0af05",
+    "semantic_hash": ""
+  },
+  "src/assets/prizes/first-place.png": {
+    "mtime": 1798541770.183356,
+    "ast_hash": "ed0e76660d6f4ddd252162643fdfe7e3",
+    "semantic_hash": ""
+  },
+  "src/assets/prizes/fourth-place.png": {
+    "mtime": 1798541772.0554934,
+    "ast_hash": "7fbf1cc2dd293f021d554e3926b8c54b",
+    "semantic_hash": ""
+  },
+  "src/assets/prizes/second-place.png": {
+    "mtime": 1798541769.1892147,
+    "ast_hash": "722ebedb1506fa8c8031570addbeb069",
+    "semantic_hash": ""
+  },
+  "src/assets/prizes/third-place.png": {
+    "mtime": 1798541772.9106045,
+    "ast_hash": "ec0403f3e9ff5d8b582fc5dcaecf146d",
+    "semantic_hash": ""
+  },
+  "street-workout-logo.jpeg": {
+    "mtime": 1798116730.3480642,
+    "ast_hash": "be2e355d50ac93d6a3c2c36f7b7e4737",
     "semantic_hash": ""
   }
 }

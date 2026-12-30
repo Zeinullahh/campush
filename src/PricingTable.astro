@@ -7,12 +7,19 @@ interface Props {
 }
 
 const copy = subscriptions[Astro.props.locale];
+const [freeName, freeDescription] = copy.free;
 const [monthlyName, monthlyInterval] = copy.monthly;
 const [yearlyName, yearlyInterval, savings] = copy.yearly;
 ---
 
 <section class="wrap pricing-summary" aria-labelledby="pricing-summary-title">
   <h2 id="pricing-summary-title">{copy.pricing}</h2>
+  <h3>{freeName}</h3>
+  <p class="free-description">{freeDescription}</p>
+  <h3>{copy.title}</h3>
+  <ul class="benefits">
+    {copy.benefits.map((benefit) => <li>{benefit}</li>)}
+  </ul>
   <table aria-labelledby="pricing-summary-title">
     <tbody>
       <tr>
@@ -40,6 +47,18 @@ const [yearlyName, yearlyInterval, savings] = copy.yearly;
     margin: 0 0 16px;
     font-size: clamp(28px, 4vw, 42px);
     overflow-wrap: anywhere;
+  }
+  h3 {
+    margin: 0 0 8px;
+  }
+  .free-description,
+  .benefits {
+    margin: 0 0 16px;
+    color: var(--muted);
+    line-height: 1.5;
+  }
+  .benefits {
+    padding-inline-start: 1.25em;
   }
   table {
     width: 100%;

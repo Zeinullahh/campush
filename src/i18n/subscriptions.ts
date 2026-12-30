@@ -3,6 +3,7 @@
 type SubscriptionCopy = {
   pricing: string;
   title: string;
+  free: [name: string, description: string];
   benefits: [string, string];
   monthly: [name: string, interval: string];
   yearly: [name: string, interval: string, savings: string];
@@ -12,6 +13,7 @@ export const subscriptionPrices = { monthly: '$9', yearly: '$90' } as const;
 
 export const subscriptions: Record<Locale, SubscriptionCopy> = {
   en: {
+    free: ['Free access', 'Use CamPush for free with ads. In rooms and competitions you create, you can see the top five on the leaderboard.'],
     pricing: 'Pricing',
     title: 'Subscription',
     benefits: [
@@ -22,6 +24,7 @@ export const subscriptions: Record<Locale, SubscriptionCopy> = {
     yearly: ['Yearly', 'per year', '2 months free'],
   },
   kk: {
+    free: ['Тегін қолжетімділік', 'CamPush қолданбасын жарнамамен тегін пайдаланыңыз. Өзіңіз құрған бөлмелер мен жарыстарда рейтингтегі үздік бестікті көре аласыз.'],
     pricing: 'Бағалар',
     title: 'Жазылым',
     benefits: [
@@ -32,6 +35,7 @@ export const subscriptions: Record<Locale, SubscriptionCopy> = {
     yearly: ['Жылдық', 'жылына', '2 ай тегін'],
   },
   ru: {
+    free: ['Бесплатный доступ', 'Пользуйтесь CamPush бесплатно с рекламой. В комнатах и соревнованиях, которые вы создаёте, видны первые пять мест в таблице лидеров.'],
     pricing: 'Цены',
     title: 'Подписка',
     benefits: [
@@ -42,6 +46,7 @@ export const subscriptions: Record<Locale, SubscriptionCopy> = {
     yearly: ['Годовая', 'в год', '2 месяца бесплатно'],
   },
   hy: {
+    free: ['Անվճար հասանելիություն', 'Օգտվեք CamPush-ից անվճար՝ գովազդով։ Ձեր ստեղծած սենյակներում և մրցումներում կարող եք տեսնել վարկանիշի առաջին հնգյակը։'],
     pricing: 'Գներ',
     title: 'Բաժանորդագրություն',
     benefits: [
@@ -52,6 +57,7 @@ export const subscriptions: Record<Locale, SubscriptionCopy> = {
     yearly: ['Տարեկան', 'տարեկան', '2 ամիս անվճար'],
   },
   be: {
+    free: ['Бясплатны доступ', 'Карыстайцеся CamPush бясплатна з рэкламай. У створаных вамі пакоях і спаборніцтвах бачныя першыя пяць месцаў у табліцы лідараў.'],
     pricing: 'Цэны',
     title: 'Падпіска',
     benefits: [
@@ -62,6 +68,7 @@ export const subscriptions: Record<Locale, SubscriptionCopy> = {
     yearly: ['Гадавая', 'у год', '2 месяцы бясплатна'],
   },
   ky: {
+    free: ['Акысыз мүмкүнчүлүк', 'CamPush колдонмосун жарнама менен акысыз колдонуңуз. Өзүңүз түзгөн бөлмөлөрдө жана мелдештерде рейтингдеги алдыңкы бештикти көрө аласыз.'],
     pricing: 'Баалар',
     title: 'Жазылуу',
     benefits: [
@@ -72,6 +79,7 @@ export const subscriptions: Record<Locale, SubscriptionCopy> = {
     yearly: ['Жылдык', 'жылына', '2 ай акысыз'],
   },
   es: {
+    free: ['Acceso gratuito', 'Usa CamPush gratis con anuncios. En las salas y competiciones que crees, puedes ver los cinco primeros puestos de la clasificación.'],
     pricing: 'Precios',
     title: 'Suscripción',
     benefits: [
@@ -82,6 +90,7 @@ export const subscriptions: Record<Locale, SubscriptionCopy> = {
     yearly: ['Anual', 'al año', '2 meses gratis'],
   },
   pt: {
+    free: ['Acesso gratuito', 'Usa o CamPush gratuitamente com anúncios. Nas salas e competições que criares, podes ver os cinco primeiros lugares da classificação.'],
     pricing: 'Preços',
     title: 'Subscrição',
     benefits: [
@@ -92,6 +101,7 @@ export const subscriptions: Record<Locale, SubscriptionCopy> = {
     yearly: ['Anual', 'por ano', '2 meses grátis'],
   },
   it: {
+    free: ['Accesso gratuito', 'Usa CamPush gratis con pubblicità. Nelle stanze e nelle competizioni che crei puoi vedere le prime cinque posizioni in classifica.'],
     pricing: 'Prezzi',
     title: 'Abbonamento',
     benefits: [
@@ -102,6 +112,7 @@ export const subscriptions: Record<Locale, SubscriptionCopy> = {
     yearly: ['Annuale', 'all’anno', '2 mesi gratis'],
   },
   ja: {
+    free: ['無料で利用', 'CamPushは広告付きで無料で利用できます。自分で作成したルームや大会では、ランキングの上位5人を確認できます。'],
     pricing: '料金',
     title: 'サブスクリプション',
     benefits: [
@@ -112,6 +123,7 @@ export const subscriptions: Record<Locale, SubscriptionCopy> = {
     yearly: ['年額プラン', '年額', '2か月分無料'],
   },
   ko: {
+    free: ['무료 이용', 'CamPush를 광고와 함께 무료로 이용할 수 있습니다. 직접 만든 방과 대회에서는 순위표의 상위 5명을 볼 수 있습니다.'],
     pricing: '요금',
     title: '구독',
     benefits: [
@@ -122,6 +134,7 @@ export const subscriptions: Record<Locale, SubscriptionCopy> = {
     yearly: ['연간', '연', '2개월 무료'],
   },
   de: {
+    free: ['Kostenloser Zugang', 'Nutze CamPush kostenlos mit Werbung. In deinen eigenen Räumen und Wettbewerben siehst du die ersten fünf Plätze der Rangliste.'],
     pricing: 'Preise',
     title: 'Abonnement',
     benefits: [
@@ -132,6 +145,7 @@ export const subscriptions: Record<Locale, SubscriptionCopy> = {
     yearly: ['Jährlich', 'pro Jahr', '2 Monate gratis'],
   },
   ar: {
+    free: ['استخدام مجاني', 'استخدم CamPush مجانًا مع الإعلانات. يمكنك رؤية المراكز الخمسة الأولى في لوحة ترتيب الغرف والمسابقات التي تنشئها.'],
     pricing: 'الأسعار',
     title: 'الاشتراك',
     benefits: [
@@ -142,6 +156,7 @@ export const subscriptions: Record<Locale, SubscriptionCopy> = {
     yearly: ['سنوي', 'سنويًا', 'شهران مجانًا'],
   },
   tr: {
+    free: ['Ücretsiz erişim', 'CamPush’u reklamlarla ücretsiz kullan. Oluşturduğun oda ve yarışmalarda sıralamadaki ilk beş kişiyi görebilirsin.'],
     pricing: 'Fiyatlar',
     title: 'Abonelik',
     benefits: [
@@ -152,6 +167,7 @@ export const subscriptions: Record<Locale, SubscriptionCopy> = {
     yearly: ['Yıllık', 'yılda', '2 ay ücretsiz'],
   },
   pl: {
+    free: ['Bezpłatny dostęp', 'Korzystaj z CamPush bezpłatnie z reklamami. W tworzonych przez siebie pokojach i zawodach możesz zobaczyć pierwsze pięć miejsc w rankingu.'],
     pricing: 'Cennik',
     title: 'Subskrypcja',
     benefits: [
@@ -162,6 +178,7 @@ export const subscriptions: Record<Locale, SubscriptionCopy> = {
     yearly: ['Roczna', 'rocznie', '2 miesiące gratis'],
   },
   ms: {
+    free: ['Akses percuma', 'Gunakan CamPush secara percuma dengan iklan. Dalam bilik dan pertandingan yang kamu cipta, kamu boleh melihat lima kedudukan teratas.'],
     pricing: 'Harga',
     title: 'Langganan',
     benefits: [
@@ -172,6 +189,7 @@ export const subscriptions: Record<Locale, SubscriptionCopy> = {
     yearly: ['Tahunan', 'setahun', '2 bulan percuma'],
   },
   id: {
+    free: ['Akses gratis', 'Gunakan CamPush secara gratis dengan iklan. Di ruang dan kompetisi yang kamu buat, kamu bisa melihat lima peringkat teratas.'],
     pricing: 'Harga',
     title: 'Langganan',
     benefits: [
